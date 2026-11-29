@@ -10,9 +10,9 @@ window.DRAFT_DATA = {
     "previousSeasonAdpSource": "https://fantasydata.com/nfl/ppr-adp?season=2025",
     "injurySource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
     "injuryHistorySource": "https://www.playerprofiler.com/nfl/",
-    "injuryHistoryUpdatedAt": "2026-11-28T22:09:34.1559881Z",
-    "injuryUpdatedAt": "2026-11-28T22:09:17Z",
-    "updatedAt": "2026-11-28T22:10:57.9544842Z",
+    "injuryHistoryUpdatedAt": "2026-11-29T22:10:52.3926464Z",
+    "injuryUpdatedAt": "2026-11-29T22:10:44Z",
+    "updatedAt": "2026-11-29T22:11:26.0899912Z",
     "playerCount": 420
   },
   "players": [
@@ -24,10 +24,10 @@ window.DRAFT_DATA = {
       "boardRank": 1,
       "espnRank": 1,
       "draftRank": 1.0,
-      "adp": 1.49,
+      "adp": 1.47,
       "positionRank": "RB1",
       "auctionValue": 57.0,
-      "percentOwned": 99.94,
+      "percentOwned": 99.95,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "649995",
@@ -93,7 +93,7 @@ window.DRAFT_DATA = {
       "boardRank": 2,
       "espnRank": 2,
       "draftRank": 3.0,
-      "adp": 4.31,
+      "adp": 4.36,
       "positionRank": "WR1",
       "auctionValue": 56.0,
       "percentOwned": 99.92,
@@ -212,16 +212,16 @@ window.DRAFT_DATA = {
       "boardRank": 3,
       "espnRank": 3,
       "draftRank": 2.0,
-      "adp": 4.69,
+      "adp": 4.68,
       "positionRank": "RB2",
       "auctionValue": 56.0,
-      "percentOwned": 99.89,
+      "percentOwned": 99.9,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
-        "id": "647979",
+        "id": "650504",
         "status": "Active",
-        "date": "2026-11-15T22:00Z",
-        "headline": "Robinson rushed 16 times for 71 yards and a touchdown and brought in four of five targets for six yards in the Chiefs' 35-13...",
+        "date": "2026-11-29T21:23Z",
+        "headline": "Robinson rushed 27 times for 151 yards and a touchdown and brought in both targets for 32 yards in the Falcons' 28-14 loss to...",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4430807/bijan-robinson",
         "type": null,
@@ -281,7 +281,7 @@ window.DRAFT_DATA = {
       "boardRank": 4,
       "espnRank": 4,
       "draftRank": 6.0,
-      "adp": 4.72,
+      "adp": 4.74,
       "positionRank": "WR2",
       "auctionValue": 53.0,
       "percentOwned": 99.92,
@@ -370,7 +370,7 @@ window.DRAFT_DATA = {
       "boardRank": 5,
       "espnRank": 5,
       "draftRank": 7.0,
-      "adp": 6.78,
+      "adp": 6.84,
       "positionRank": "RB3",
       "auctionValue": 52.0,
       "percentOwned": 99.92,
@@ -587,7 +587,7 @@ window.DRAFT_DATA = {
       "boardRank": 6,
       "espnRank": 6,
       "draftRank": 8.0,
-      "adp": 8.87,
+      "adp": 8.83,
       "positionRank": "WR3",
       "auctionValue": 52.0,
       "percentOwned": 99.92,
@@ -706,7 +706,7 @@ window.DRAFT_DATA = {
       "boardRank": 7,
       "espnRank": 7,
       "draftRank": 10.0,
-      "adp": 9.21,
+      "adp": 9.13,
       "positionRank": "WR4",
       "auctionValue": 50.0,
       "percentOwned": 99.92,
@@ -865,10 +865,10 @@ window.DRAFT_DATA = {
       "boardRank": 8,
       "espnRank": 8,
       "draftRank": 9.0,
-      "adp": 11.35,
+      "adp": 11.41,
       "positionRank": "RB4",
       "auctionValue": 51.0,
-      "percentOwned": 99.89,
+      "percentOwned": 99.9,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "650066",
@@ -944,16 +944,16 @@ window.DRAFT_DATA = {
       "boardRank": 9,
       "espnRank": 9,
       "draftRank": 11.0,
-      "adp": 13.2,
+      "adp": 13.31,
       "positionRank": "WR5",
       "auctionValue": 48.0,
-      "percentOwned": 99.85,
+      "percentOwned": 99.86,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
-        "id": "649315",
+        "id": "650509",
         "status": "Active",
-        "date": "2026-11-23T04:43Z",
-        "headline": "Jefferson caught seven of nine targets for 86 yards and lost a fumble in Sunday's 35-10 loss to the 49ers.",
+        "date": "2026-11-29T21:36Z",
+        "headline": "Jefferson brought in eight of 10 targets for 74 yards in the Vikings' 28-14 win over the Falcons on Sunday.",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4262921/justin-jefferson",
         "type": null,
@@ -1043,10 +1043,10 @@ window.DRAFT_DATA = {
       "boardRank": 10,
       "espnRank": 10,
       "draftRank": 26.0,
-      "adp": 15.29,
+      "adp": 15.55,
       "positionRank": "QB1",
       "auctionValue": 30.0,
-      "percentOwned": 99.9,
+      "percentOwned": 99.91,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "650067",
@@ -1162,10 +1162,10 @@ window.DRAFT_DATA = {
       "boardRank": 11,
       "espnRank": 11,
       "draftRank": 5.0,
-      "adp": 15.87,
+      "adp": 15.85,
       "positionRank": "RB5",
       "auctionValue": 54.0,
-      "percentOwned": 99.42,
+      "percentOwned": 99.4,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "649703",
@@ -1301,16 +1301,16 @@ window.DRAFT_DATA = {
       "boardRank": 12,
       "espnRank": 12,
       "draftRank": 28.0,
-      "adp": 18.56,
+      "adp": 18.84,
       "positionRank": "RB6",
       "auctionValue": 29.0,
       "percentOwned": 99.84,
       "injuryStatus": "OUT",
       "injuryReport": {
-        "id": "-2085093",
+        "id": "650470",
         "status": "Out",
-        "date": "2026-11-27T00:01Z",
-        "headline": "inactive",
+        "date": "2026-11-29T20:10Z",
+        "headline": "Walker (groin) participated in Sunday's practice, according to Pete Sweeney of the Kansas City Star.",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4567048/kenneth-walker-iii",
         "type": "Groin",
@@ -1323,7 +1323,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/kenneth-walker/",
         "available": true,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
         "items": [
           {
             "injury": "Groin Injury",
@@ -1500,24 +1500,12 @@ window.DRAFT_DATA = {
       "boardRank": 13,
       "espnRank": 13,
       "draftRank": 21.0,
-      "adp": 21.55,
+      "adp": 21.52,
       "positionRank": "TE1",
       "auctionValue": 34.0,
-      "percentOwned": 99.87,
+      "percentOwned": 99.88,
       "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649208",
-        "status": "Active",
-        "date": "2026-11-22T23:39Z",
-        "headline": "McBride caught nine of 14 targets for 54 yards in Sunday's 34-7 loss to Kansas City. He added four yards on his only carry.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4361307/trey-mcbride",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
+      "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/trey-mcbride/",
@@ -1582,126 +1570,47 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4362238,
-      "name": "Chase Brown",
-      "position": "RB",
-      "team": "CIN",
-      "boardRank": 14,
-      "espnRank": 14,
-      "draftRank": 14.0,
-      "adp": 24.98,
-      "positionRank": "RB7",
-      "auctionValue": 43.0,
-      "percentOwned": 98.59,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649572",
-        "status": "Active",
-        "date": "2026-11-24T04:56Z",
-        "headline": "Brown rushed six times for six yards and brought in five of eight targets for 30 yards in the Bengals' 22-20 loss to the...",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4362238/chase-brown",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/chase-brown/",
-        "available": true,
-        "fetchedAt": "2026-08-02T01:57:39.0878476Z",
-        "items": [
-          {
-            "injury": "Ankle Injury",
-            "period": "Week 17 (2024)",
-            "week": "Week 17",
-            "season": 2024,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 1,
-            "injuryReports": 1
-          },
-          {
-            "injury": "Quad Strain",
-            "period": "Week 5 (2024)",
-            "week": "Week 5",
-            "season": 2024,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 1
-          },
-          {
-            "injury": "Hamstring Strain",
-            "period": "Week 11 (2023)",
-            "week": "Week 11",
-            "season": 2023,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 1,
-            "injuryReports": 3
-          }
-        ]
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
-          "overallRank": 17,
-          "positionRank": "RB9",
-          "average": 17.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 12.8,
-            "total": 115.1,
-            "games": 9,
-            "positionRank": "RB18"
-          },
-          "finish": {
-            "ppg": 20.7,
-            "total": 186.7,
-            "games": 9,
-            "positionRank": "RB4"
-          }
-        }
-      }
-    },
-    {
       "id": 3915511,
       "name": "Joe Burrow",
       "position": "QB",
       "team": "CIN",
-      "boardRank": 15,
-      "espnRank": 15,
+      "boardRank": 14,
+      "espnRank": 14,
       "draftRank": 70.0,
-      "adp": 25.17,
+      "adp": 25.24,
       "positionRank": "QB2",
       "auctionValue": 7.0,
-      "percentOwned": 99.62,
-      "injuryStatus": "ACTIVE",
+      "percentOwned": 99.64,
+      "injuryStatus": "QUESTIONABLE",
       "injuryReport": {
-        "id": "649560",
-        "status": "Active",
-        "date": "2026-11-24T04:33Z",
-        "headline": "Burrow completed 28 of 40 passes for 300 yards with two touchdowns and no interceptions and rushed twice for minus-1 yard in the Bengals'...",
+        "id": "650507",
+        "status": "Questionable",
+        "date": "2026-11-29T21:33Z",
+        "headline": "Bengals coach Zac Taylor noted following Sunday's 19-9 win over the Saints that Burrow is dealing with some ankle soreness in the wake of...",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/3915511/joe-burrow",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
+        "type": "Ankle",
+        "location": "Leg",
+        "detail": "Not Specified",
+        "side": "Not Specified",
+        "returnDate": "2026-12-06"
       },
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/joe-burrow/",
         "available": true,
-        "fetchedAt": "2026-09-19T17:18:38.1308938Z",
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
         "items": [
+          {
+            "injury": "Back Injury",
+            "period": "Week 1 (2026)",
+            "week": "Week 1",
+            "season": 2026,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 1
+          },
           {
             "injury": "Turf Toe",
             "period": "Week 2 (2025)",
@@ -1810,6 +1719,95 @@ window.DRAFT_DATA = {
       }
     },
     {
+      "id": 4362238,
+      "name": "Chase Brown",
+      "position": "RB",
+      "team": "CIN",
+      "boardRank": 15,
+      "espnRank": 15,
+      "draftRank": 14.0,
+      "adp": 25.34,
+      "positionRank": "RB7",
+      "auctionValue": 43.0,
+      "percentOwned": 98.6,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "649572",
+        "status": "Active",
+        "date": "2026-11-24T04:56Z",
+        "headline": "Brown rushed six times for six yards and brought in five of eight targets for 30 yards in the Bengals' 22-20 loss to the...",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4362238/chase-brown",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/chase-brown/",
+        "available": true,
+        "fetchedAt": "2026-08-02T01:57:39.0878476Z",
+        "items": [
+          {
+            "injury": "Ankle Injury",
+            "period": "Week 17 (2024)",
+            "week": "Week 17",
+            "season": 2024,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 1,
+            "injuryReports": 1
+          },
+          {
+            "injury": "Quad Strain",
+            "period": "Week 5 (2024)",
+            "week": "Week 5",
+            "season": 2024,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 1
+          },
+          {
+            "injury": "Hamstring Strain",
+            "period": "Week 11 (2023)",
+            "week": "Week 11",
+            "season": 2023,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 1,
+            "injuryReports": 3
+          }
+        ]
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
+          "overallRank": 17,
+          "positionRank": "RB9",
+          "average": 17.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 12.8,
+            "total": 115.1,
+            "games": 9,
+            "positionRank": "RB18"
+          },
+          "finish": {
+            "ppg": 20.7,
+            "total": 186.7,
+            "games": 9,
+            "positionRank": "RB4"
+          }
+        }
+      }
+    },
+    {
       "id": 4432665,
       "name": "Brock Bowers",
       "position": "TE",
@@ -1817,16 +1815,16 @@ window.DRAFT_DATA = {
       "boardRank": 16,
       "espnRank": 16,
       "draftRank": 22.0,
-      "adp": 26.68,
+      "adp": 26.9,
       "positionRank": "TE2",
       "auctionValue": 33.0,
-      "percentOwned": 99.85,
+      "percentOwned": 99.81,
       "injuryStatus": "QUESTIONABLE",
       "injuryReport": {
-        "id": "650126",
+        "id": "650380",
         "status": "Questionable",
-        "date": "2026-11-27T20:47Z",
-        "headline": "Bowers (ankle) will be listed as questionable for Sunday night's game against the Browns, Adam Hill of the Las Vegas Review-Journal reports.",
+        "date": "2026-11-29T15:58Z",
+        "headline": "Bowers (ankle/quadriceps) remains listed as questionable but is viewed as \"unlikely\" to play Sunday against the Browns, Ian Rapoport of NFL Network reports.",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4432665/brock-bowers",
         "type": "Ankle",
@@ -1839,7 +1837,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/brock-bowers/",
         "available": true,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
         "items": [
           {
             "injury": "Ankle Injury",
@@ -1926,16 +1924,16 @@ window.DRAFT_DATA = {
       "boardRank": 17,
       "espnRank": 17,
       "draftRank": 18.0,
-      "adp": 29.26,
+      "adp": 29.31,
       "positionRank": "WR6",
       "auctionValue": 37.0,
-      "percentOwned": 99.0,
+      "percentOwned": 99.02,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
-        "id": "648151",
+        "id": "650506",
         "status": "Active",
-        "date": "2026-11-16T18:18Z",
-        "headline": "Head coach Kevin Stefanski said Monday that London was cleared of a concussion near the end of Sunday's 35-13 loss to the Chiefs, Will...",
+        "date": "2026-11-29T21:27Z",
+        "headline": "London secured six of 10 targets for 108 yards in the Falcons' 28-14 loss to the Vikings on Sunday.",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4426502/drake-london",
         "type": null,
@@ -2065,7 +2063,7 @@ window.DRAFT_DATA = {
       "boardRank": 18,
       "espnRank": 18,
       "draftRank": 16.0,
-      "adp": 29.69,
+      "adp": 29.68,
       "positionRank": "RB8",
       "auctionValue": 40.0,
       "percentOwned": 99.4,
@@ -2167,17 +2165,106 @@ window.DRAFT_DATA = {
       }
     },
     {
+      "id": 4361579,
+      "name": "Javonte Williams",
+      "position": "RB",
+      "team": "DAL",
+      "boardRank": 19,
+      "espnRank": 19,
+      "draftRank": 31.0,
+      "adp": 30.7,
+      "positionRank": "RB9",
+      "auctionValue": 26.0,
+      "percentOwned": 99.46,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "650051",
+        "status": "Active",
+        "date": "2026-11-27T02:13Z",
+        "headline": "Williams carried the ball 29 times for 101 yards and two touchdowns while catching all three of his targets for 22 yards and a...",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4361579/javonte-williams",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/javonte-williams/",
+        "available": true,
+        "fetchedAt": "2026-08-02T01:57:39.0878476Z",
+        "items": [
+          {
+            "injury": "Quad Strain",
+            "period": "Week 4 (2023)",
+            "week": "Week 4",
+            "season": 2023,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 1,
+            "injuryReports": 1
+          },
+          {
+            "injury": "ACL, LCL, and PLC ligament tears",
+            "period": "Week 4 (2022)",
+            "week": "Week 4",
+            "season": 2022,
+            "severity": "high",
+            "severityColor": "#F35757",
+            "gamesMissed": 13,
+            "injuryReports": 13
+          },
+          {
+            "injury": "Knee injury",
+            "period": "Week 14 (2021)",
+            "week": "Week 14",
+            "season": 2021,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 2
+          }
+        ]
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
+          "overallRank": 98,
+          "positionRank": "RB35",
+          "average": 98.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 17.3,
+            "total": 155.9,
+            "games": 9,
+            "positionRank": "RB8"
+          },
+          "finish": {
+            "ppg": 10.5,
+            "total": 94.2,
+            "games": 9,
+            "positionRank": "RB27"
+          }
+        }
+      }
+    },
+    {
       "id": 4595348,
       "name": "Malik Nabers",
       "position": "WR",
       "team": "NYG",
-      "boardRank": 19,
-      "espnRank": 19,
+      "boardRank": 20,
+      "espnRank": 20,
       "draftRank": 33.0,
-      "adp": 31.36,
+      "adp": 31.11,
       "positionRank": "WR7",
       "auctionValue": 24.0,
-      "percentOwned": 99.45,
+      "percentOwned": 99.47,
       "injuryStatus": "ACTIVE",
       "injuryReport": null,
       "injuryHistory": {
@@ -2278,13 +2365,13 @@ window.DRAFT_DATA = {
       "name": "George Pickens",
       "position": "WR",
       "team": "DAL",
-      "boardRank": 20,
-      "espnRank": 20,
+      "boardRank": 21,
+      "espnRank": 21,
       "draftRank": 27.0,
-      "adp": 31.55,
+      "adp": 31.57,
       "positionRank": "WR8",
       "auctionValue": 30.0,
-      "percentOwned": 99.19,
+      "percentOwned": 99.2,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "650054",
@@ -2363,95 +2450,6 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4361579,
-      "name": "Javonte Williams",
-      "position": "RB",
-      "team": "DAL",
-      "boardRank": 21,
-      "espnRank": 21,
-      "draftRank": 31.0,
-      "adp": 31.77,
-      "positionRank": "RB9",
-      "auctionValue": 26.0,
-      "percentOwned": 99.45,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "650051",
-        "status": "Active",
-        "date": "2026-11-27T02:13Z",
-        "headline": "Williams carried the ball 29 times for 101 yards and two touchdowns while catching all three of his targets for 22 yards and a...",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4361579/javonte-williams",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/javonte-williams/",
-        "available": true,
-        "fetchedAt": "2026-08-02T01:57:39.0878476Z",
-        "items": [
-          {
-            "injury": "Quad Strain",
-            "period": "Week 4 (2023)",
-            "week": "Week 4",
-            "season": 2023,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 1,
-            "injuryReports": 1
-          },
-          {
-            "injury": "ACL, LCL, and PLC ligament tears",
-            "period": "Week 4 (2022)",
-            "week": "Week 4",
-            "season": 2022,
-            "severity": "high",
-            "severityColor": "#F35757",
-            "gamesMissed": 13,
-            "injuryReports": 13
-          },
-          {
-            "injury": "Knee injury",
-            "period": "Week 14 (2021)",
-            "week": "Week 14",
-            "season": 2021,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 2
-          }
-        ]
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
-          "overallRank": 98,
-          "positionRank": "RB35",
-          "average": 98.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 17.3,
-            "total": 155.9,
-            "games": 9,
-            "positionRank": "RB8"
-          },
-          "finish": {
-            "ppg": 10.5,
-            "total": 94.2,
-            "games": 9,
-            "positionRank": "RB27"
-          }
-        }
-      }
-    },
-    {
       "id": 4258173,
       "name": "Nico Collins",
       "position": "WR",
@@ -2459,24 +2457,12 @@ window.DRAFT_DATA = {
       "boardRank": 22,
       "espnRank": 22,
       "draftRank": 23.0,
-      "adp": 31.98,
+      "adp": 32.27,
       "positionRank": "WR9",
       "auctionValue": 32.0,
-      "percentOwned": 99.17,
+      "percentOwned": 99.21,
       "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "648761",
-        "status": "Active",
-        "date": "2026-11-20T04:41Z",
-        "headline": "Collins secured three of five targets for 58 yards and a touchdown in the Texans' 26-3 win over the Colts on Thursday.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4258173/nico-collins",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
+      "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/nico-collins/",
@@ -2638,10 +2624,10 @@ window.DRAFT_DATA = {
       "boardRank": 23,
       "espnRank": 23,
       "draftRank": 17.0,
-      "adp": 33.25,
+      "adp": 32.99,
       "positionRank": "RB10",
       "auctionValue": 38.0,
-      "percentOwned": 98.85,
+      "percentOwned": 98.84,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "649265",
@@ -2700,36 +2686,310 @@ window.DRAFT_DATA = {
       }
     },
     {
+      "id": 4361370,
+      "name": "Chris Olave",
+      "position": "WR",
+      "team": "NO",
+      "boardRank": 24,
+      "espnRank": 24,
+      "draftRank": 24.0,
+      "adp": 33.82,
+      "positionRank": "WR10",
+      "auctionValue": 32.0,
+      "percentOwned": 99.21,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/chris-olave/",
+        "available": true,
+        "fetchedAt": "2026-10-17T17:16:28.2709879Z",
+        "items": [
+          {
+            "injury": "Hamstring injury",
+            "period": "Week 1 (2026)",
+            "week": "Week 1",
+            "season": 2026,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 1
+          },
+          {
+            "injury": "Blood Clot",
+            "period": "Week 17 (2025)",
+            "week": "Week 17",
+            "season": 2025,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 1,
+            "injuryReports": 1
+          },
+          {
+            "injury": "Back Spasms",
+            "period": "Week 12 (2025)",
+            "week": "Week 12",
+            "season": 2025,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 4
+          },
+          {
+            "injury": "Concussion",
+            "period": "Week 9 (2024)",
+            "week": "Week 9",
+            "season": 2024,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 9,
+            "injuryReports": 3
+          },
+          {
+            "injury": "Concussion",
+            "period": "Week 6 (2024)",
+            "week": "Week 6",
+            "season": 2024,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 1,
+            "injuryReports": 2
+          },
+          {
+            "injury": "Hamstring Strain",
+            "period": "Week 4 (2024)",
+            "week": "Week 4",
+            "season": 2024,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 1
+          },
+          {
+            "injury": "Bruised Ankle",
+            "period": "Week 14 (2023)",
+            "week": "Week 14",
+            "season": 2023,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 1,
+            "injuryReports": 3
+          },
+          {
+            "injury": "Illness",
+            "period": "Week 13 (2023)",
+            "week": "Week 13",
+            "season": 2023,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 1
+          },
+          {
+            "injury": "Concussion",
+            "period": "Week 12 (2023)",
+            "week": "Week 12",
+            "season": 2023,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 1
+          },
+          {
+            "injury": "Turf Toe",
+            "period": "Week 5 (2023)",
+            "week": "Week 5",
+            "season": 2023,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 2
+          },
+          {
+            "injury": "Hamstring strain",
+            "period": "Week 15 (2022)",
+            "week": "Week 15",
+            "season": 2022,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 1,
+            "injuryReports": 2
+          },
+          {
+            "injury": "Concussion",
+            "period": "Week 5 (2022)",
+            "week": "Week 5",
+            "season": 2022,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 1,
+            "injuryReports": 1
+          }
+        ]
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/wr?season=2025",
+          "overallRank": 76,
+          "positionRank": "WR34",
+          "average": 76.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 14.1,
+            "total": 126.7,
+            "games": 9,
+            "positionRank": "WR12"
+          },
+          "finish": {
+            "ppg": 16.7,
+            "total": 150.0,
+            "games": 9,
+            "positionRank": "WR5"
+          }
+        }
+      }
+    },
+    {
+      "id": 4596448,
+      "name": "Bucky Irving",
+      "position": "RB",
+      "team": "TB",
+      "boardRank": 25,
+      "espnRank": 25,
+      "draftRank": 50.0,
+      "adp": 34.41,
+      "positionRank": "RB11",
+      "auctionValue": 13.0,
+      "percentOwned": 98.67,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/bucky-irving/",
+        "available": true,
+        "fetchedAt": "2026-10-22T18:36:02.0400948Z",
+        "items": [
+          {
+            "injury": "Foot Sprain",
+            "period": "Week 4 (2025)",
+            "week": "Week 4",
+            "season": 2025,
+            "severity": "medium",
+            "severityColor": "#feea5e",
+            "gamesMissed": 7,
+            "injuryReports": 7
+          },
+          {
+            "injury": "Shoulder Injury",
+            "period": "Week 4 (2025)",
+            "week": "Week 4",
+            "season": 2025,
+            "severity": "medium",
+            "severityColor": "#feea5e",
+            "gamesMissed": 7,
+            "injuryReports": 7
+          },
+          {
+            "injury": "Shoulder/Shin Injuries",
+            "period": "Week 17 (2024)",
+            "week": "Week 17",
+            "season": 2024,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 1
+          },
+          {
+            "injury": "Hip/Back injuries",
+            "period": "Week 13 (2024)",
+            "week": "Week 13",
+            "season": 2024,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 3
+          },
+          {
+            "injury": "Toe Injury",
+            "period": "Week 7 (2024)",
+            "week": "Week 7",
+            "season": 2024,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 3
+          },
+          {
+            "injury": "Hamstring Strain",
+            "period": "Week 4 (2024)",
+            "week": "Week 4",
+            "season": 2024,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 1
+          }
+        ]
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
+          "overallRank": 20,
+          "positionRank": "RB11",
+          "average": 20.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 9.0,
+            "total": 72.0,
+            "games": 8,
+            "positionRank": "RB33"
+          },
+          "finish": {
+            "ppg": 7.4,
+            "total": 66.5,
+            "games": 9,
+            "positionRank": "RB40"
+          }
+        }
+      }
+    },
+    {
       "id": 4239993,
       "name": "Tee Higgins",
       "position": "WR",
       "team": "CIN",
-      "boardRank": 24,
-      "espnRank": 24,
+      "boardRank": 26,
+      "espnRank": 26,
       "draftRank": 42.0,
-      "adp": 33.83,
-      "positionRank": "WR10",
+      "adp": 35.23,
+      "positionRank": "WR11",
       "auctionValue": 19.0,
-      "percentOwned": 99.05,
-      "injuryStatus": "QUESTIONABLE",
+      "percentOwned": 98.91,
+      "injuryStatus": "OUT",
       "injuryReport": {
-        "id": "650122",
-        "status": "Questionable",
-        "date": "2026-11-27T20:21Z",
-        "headline": "After not practicing Friday, Higgins (hamstring) is listed as questionable for Sunday's game against the Saints, Katherine Terrell of ESPN.com reports.",
+        "id": "650382",
+        "status": "Out",
+        "date": "2026-11-29T16:21Z",
+        "headline": "Higgins (hamstring) wasn't spotted warming up with the rest of the Bengals offense ahead of Sunday's game against the Saints, Kelsey Conway of ESPN...",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4239993/tee-higgins",
         "type": "Hamstring",
         "location": "Leg",
         "detail": "Not Specified",
         "side": "Not Specified",
-        "returnDate": "2026-11-29"
+        "returnDate": "2026-12-06"
       },
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/tee-higgins/",
         "available": true,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
         "items": [
           {
             "injury": "Adductor Injury",
@@ -2919,292 +3179,6 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4361370,
-      "name": "Chris Olave",
-      "position": "WR",
-      "team": "NO",
-      "boardRank": 25,
-      "espnRank": 25,
-      "draftRank": 24.0,
-      "adp": 34.05,
-      "positionRank": "WR11",
-      "auctionValue": 32.0,
-      "percentOwned": 99.2,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649198",
-        "status": "Active",
-        "date": "2026-11-22T23:19Z",
-        "headline": "Olave caught nine of 15 targets for 102 yards in Sunday's 21-13 loss to the Bears.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4361370/chris-olave",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/chris-olave/",
-        "available": true,
-        "fetchedAt": "2026-10-17T17:16:28.2709879Z",
-        "items": [
-          {
-            "injury": "Hamstring injury",
-            "period": "Week 1 (2026)",
-            "week": "Week 1",
-            "season": 2026,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 1
-          },
-          {
-            "injury": "Blood Clot",
-            "period": "Week 17 (2025)",
-            "week": "Week 17",
-            "season": 2025,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 1,
-            "injuryReports": 1
-          },
-          {
-            "injury": "Back Spasms",
-            "period": "Week 12 (2025)",
-            "week": "Week 12",
-            "season": 2025,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 4
-          },
-          {
-            "injury": "Concussion",
-            "period": "Week 9 (2024)",
-            "week": "Week 9",
-            "season": 2024,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 9,
-            "injuryReports": 3
-          },
-          {
-            "injury": "Concussion",
-            "period": "Week 6 (2024)",
-            "week": "Week 6",
-            "season": 2024,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 1,
-            "injuryReports": 2
-          },
-          {
-            "injury": "Hamstring Strain",
-            "period": "Week 4 (2024)",
-            "week": "Week 4",
-            "season": 2024,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 1
-          },
-          {
-            "injury": "Bruised Ankle",
-            "period": "Week 14 (2023)",
-            "week": "Week 14",
-            "season": 2023,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 1,
-            "injuryReports": 3
-          },
-          {
-            "injury": "Illness",
-            "period": "Week 13 (2023)",
-            "week": "Week 13",
-            "season": 2023,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 1
-          },
-          {
-            "injury": "Concussion",
-            "period": "Week 12 (2023)",
-            "week": "Week 12",
-            "season": 2023,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 1
-          },
-          {
-            "injury": "Turf Toe",
-            "period": "Week 5 (2023)",
-            "week": "Week 5",
-            "season": 2023,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 2
-          },
-          {
-            "injury": "Hamstring strain",
-            "period": "Week 15 (2022)",
-            "week": "Week 15",
-            "season": 2022,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 1,
-            "injuryReports": 2
-          },
-          {
-            "injury": "Concussion",
-            "period": "Week 5 (2022)",
-            "week": "Week 5",
-            "season": 2022,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 1,
-            "injuryReports": 1
-          }
-        ]
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/wr?season=2025",
-          "overallRank": 76,
-          "positionRank": "WR34",
-          "average": 76.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 14.1,
-            "total": 126.7,
-            "games": 9,
-            "positionRank": "WR12"
-          },
-          "finish": {
-            "ppg": 16.7,
-            "total": 150.0,
-            "games": 9,
-            "positionRank": "WR5"
-          }
-        }
-      }
-    },
-    {
-      "id": 4596448,
-      "name": "Bucky Irving",
-      "position": "RB",
-      "team": "TB",
-      "boardRank": 26,
-      "espnRank": 26,
-      "draftRank": 50.0,
-      "adp": 34.94,
-      "positionRank": "RB11",
-      "auctionValue": 13.0,
-      "percentOwned": 98.63,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": null,
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/bucky-irving/",
-        "available": true,
-        "fetchedAt": "2026-10-22T18:36:02.0400948Z",
-        "items": [
-          {
-            "injury": "Foot Sprain",
-            "period": "Week 4 (2025)",
-            "week": "Week 4",
-            "season": 2025,
-            "severity": "medium",
-            "severityColor": "#feea5e",
-            "gamesMissed": 7,
-            "injuryReports": 7
-          },
-          {
-            "injury": "Shoulder Injury",
-            "period": "Week 4 (2025)",
-            "week": "Week 4",
-            "season": 2025,
-            "severity": "medium",
-            "severityColor": "#feea5e",
-            "gamesMissed": 7,
-            "injuryReports": 7
-          },
-          {
-            "injury": "Shoulder/Shin Injuries",
-            "period": "Week 17 (2024)",
-            "week": "Week 17",
-            "season": 2024,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 1
-          },
-          {
-            "injury": "Hip/Back injuries",
-            "period": "Week 13 (2024)",
-            "week": "Week 13",
-            "season": 2024,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 3
-          },
-          {
-            "injury": "Toe Injury",
-            "period": "Week 7 (2024)",
-            "week": "Week 7",
-            "season": 2024,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 3
-          },
-          {
-            "injury": "Hamstring Strain",
-            "period": "Week 4 (2024)",
-            "week": "Week 4",
-            "season": 2024,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 1
-          }
-        ]
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
-          "overallRank": 20,
-          "positionRank": "RB11",
-          "average": 20.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 9.0,
-            "total": 72.0,
-            "games": 8,
-            "positionRank": "RB33"
-          },
-          "finish": {
-            "ppg": 7.4,
-            "total": 66.5,
-            "games": 9,
-            "positionRank": "RB40"
-          }
-        }
-      }
-    },
-    {
       "id": 3929630,
       "name": "Saquon Barkley",
       "position": "RB",
@@ -3212,7 +3186,7 @@ window.DRAFT_DATA = {
       "boardRank": 27,
       "espnRank": 27,
       "draftRank": 15.0,
-      "adp": 37.63,
+      "adp": 38.77,
       "positionRank": "RB12",
       "auctionValue": 42.0,
       "percentOwned": 96.86,
@@ -3234,7 +3208,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/saquon-barkley/",
         "available": true,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
         "items": [
           {
             "injury": "Shoulder Injury",
@@ -3401,7 +3375,7 @@ window.DRAFT_DATA = {
       "boardRank": 28,
       "espnRank": 28,
       "draftRank": 4.0,
-      "adp": 41.71,
+      "adp": 42.76,
       "positionRank": "WR12",
       "auctionValue": 55.0,
       "percentOwned": 77.64,
@@ -3411,7 +3385,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/puka-nacua/",
         "available": true,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
         "items": [
           {
             "injury": "MCL/PCL Sprain",
@@ -3548,24 +3522,12 @@ window.DRAFT_DATA = {
       "boardRank": 29,
       "espnRank": 29,
       "draftRank": 13.0,
-      "adp": 44.2,
+      "adp": 44.96,
       "positionRank": "RB13",
       "auctionValue": 45.0,
-      "percentOwned": 91.91,
+      "percentOwned": 91.84,
       "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649251",
-        "status": "Active",
-        "date": "2026-11-23T01:15Z",
-        "headline": "Hampton carried the ball 14 times for 89 yards and caught his only target for four yards in Sunday's 27-24 loss to the Jets.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4685382/omarion-hampton",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
+      "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/omarion-hampton/",
@@ -3617,10 +3579,10 @@ window.DRAFT_DATA = {
       "boardRank": 30,
       "espnRank": 30,
       "draftRank": 32.0,
-      "adp": 48.04,
+      "adp": 47.16,
       "positionRank": "RB14",
       "auctionValue": 25.0,
-      "percentOwned": 98.64,
+      "percentOwned": 98.65,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "649902",
@@ -3706,10 +3668,10 @@ window.DRAFT_DATA = {
       "boardRank": 31,
       "espnRank": 31,
       "draftRank": 79.0,
-      "adp": 49.27,
+      "adp": 48.88,
       "positionRank": "TE3",
       "auctionValue": 6.0,
-      "percentOwned": 98.94,
+      "percentOwned": 98.96,
       "injuryStatus": "ACTIVE",
       "injuryReport": null,
       "injuryHistory": {
@@ -3956,126 +3918,17 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4428331,
-      "name": "Rashee Rice",
-      "position": "WR",
-      "team": "KC",
-      "boardRank": 32,
-      "espnRank": 32,
-      "draftRank": 25.0,
-      "adp": 49.96,
-      "positionRank": "WR13",
-      "auctionValue": 31.0,
-      "percentOwned": 95.62,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "650073",
-        "status": "Active",
-        "date": "2026-11-27T05:22Z",
-        "headline": "Rice brought in two of five targets for 19 yards in the Chiefs' 13-10 loss to the Bills on Thursday.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4428331/rashee-rice",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/rashee-rice/",
-        "available": true,
-        "fetchedAt": "2026-11-05T21:29:07.545044Z",
-        "items": [
-          {
-            "injury": "Hamstring Injury",
-            "period": "Week 4 (2026)",
-            "week": "Week 4",
-            "season": 2026,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 2,
-            "injuryReports": 2
-          },
-          {
-            "injury": "Concussion",
-            "period": "Week 15 (2025)",
-            "week": "Week 15",
-            "season": 2025,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 1,
-            "injuryReports": 1
-          },
-          {
-            "injury": "Hamstring Strain",
-            "period": "Week 12 (2025)",
-            "week": "Week 12",
-            "season": 2025,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 1
-          },
-          {
-            "injury": "Torn LCL",
-            "period": "Week 4 (2024)",
-            "week": "Week 4",
-            "season": 2024,
-            "severity": "high",
-            "severityColor": "#F35757",
-            "gamesMissed": 13,
-            "injuryReports": 0
-          },
-          {
-            "injury": "Hamstring Tightness",
-            "period": "Week 17 (2023)",
-            "week": "Week 17",
-            "season": 2023,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 1,
-            "injuryReports": 3
-          }
-        ]
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/wr?season=2025",
-          "overallRank": 73,
-          "positionRank": "WR33",
-          "average": 73.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 7.5,
-            "total": 67.3,
-            "games": 9,
-            "positionRank": "WR54"
-          },
-          "finish": {
-            "ppg": 11.3,
-            "total": 101.4,
-            "games": 9,
-            "positionRank": "WR24"
-          }
-        }
-      }
-    },
-    {
       "id": 4241416,
       "name": "Chuba Hubbard",
       "position": "RB",
       "team": "CAR",
-      "boardRank": 33,
-      "espnRank": 33,
+      "boardRank": 32,
+      "espnRank": 32,
       "draftRank": 110.0,
-      "adp": 49.99,
+      "adp": 49.65,
       "positionRank": "RB15",
       "auctionValue": 3.0,
-      "percentOwned": 98.19,
+      "percentOwned": 98.22,
       "injuryStatus": "ACTIVE",
       "injuryReport": null,
       "injuryHistory": {
@@ -4166,13 +4019,13 @@ window.DRAFT_DATA = {
       "name": "D'Andre Swift",
       "position": "RB",
       "team": "CHI",
-      "boardRank": 34,
-      "espnRank": 34,
+      "boardRank": 33,
+      "espnRank": 33,
       "draftRank": 47.0,
-      "adp": 50.5,
+      "adp": 49.91,
       "positionRank": "RB16",
       "auctionValue": 15.0,
-      "percentOwned": 97.49,
+      "percentOwned": 97.51,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "650011",
@@ -4351,6 +4204,115 @@ window.DRAFT_DATA = {
       }
     },
     {
+      "id": 4428331,
+      "name": "Rashee Rice",
+      "position": "WR",
+      "team": "KC",
+      "boardRank": 34,
+      "espnRank": 34,
+      "draftRank": 25.0,
+      "adp": 50.5,
+      "positionRank": "WR13",
+      "auctionValue": 31.0,
+      "percentOwned": 95.63,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "650073",
+        "status": "Active",
+        "date": "2026-11-27T05:22Z",
+        "headline": "Rice brought in two of five targets for 19 yards in the Chiefs' 13-10 loss to the Bills on Thursday.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4428331/rashee-rice",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/rashee-rice/",
+        "available": true,
+        "fetchedAt": "2026-11-05T21:29:07.545044Z",
+        "items": [
+          {
+            "injury": "Hamstring Injury",
+            "period": "Week 4 (2026)",
+            "week": "Week 4",
+            "season": 2026,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 2,
+            "injuryReports": 2
+          },
+          {
+            "injury": "Concussion",
+            "period": "Week 15 (2025)",
+            "week": "Week 15",
+            "season": 2025,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 1,
+            "injuryReports": 1
+          },
+          {
+            "injury": "Hamstring Strain",
+            "period": "Week 12 (2025)",
+            "week": "Week 12",
+            "season": 2025,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 1
+          },
+          {
+            "injury": "Torn LCL",
+            "period": "Week 4 (2024)",
+            "week": "Week 4",
+            "season": 2024,
+            "severity": "high",
+            "severityColor": "#F35757",
+            "gamesMissed": 13,
+            "injuryReports": 0
+          },
+          {
+            "injury": "Hamstring Tightness",
+            "period": "Week 17 (2023)",
+            "week": "Week 17",
+            "season": 2023,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 1,
+            "injuryReports": 3
+          }
+        ]
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/wr?season=2025",
+          "overallRank": 73,
+          "positionRank": "WR33",
+          "average": 73.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 7.5,
+            "total": 67.3,
+            "games": 9,
+            "positionRank": "WR54"
+          },
+          "finish": {
+            "ppg": 11.3,
+            "total": 101.4,
+            "games": 9,
+            "positionRank": "WR24"
+          }
+        }
+      }
+    },
+    {
       "id": 4569618,
       "name": "Garrett Wilson",
       "position": "WR",
@@ -4358,10 +4320,10 @@ window.DRAFT_DATA = {
       "boardRank": 35,
       "espnRank": 35,
       "draftRank": 29.0,
-      "adp": 53.16,
+      "adp": 53.71,
       "positionRank": "WR14",
       "auctionValue": 28.0,
-      "percentOwned": 97.66,
+      "percentOwned": 97.69,
       "injuryStatus": "ACTIVE",
       "injuryReport": null,
       "injuryHistory": {
@@ -4448,203 +4410,17 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4429160,
-      "name": "De'Von Achane",
-      "position": "RB",
-      "team": "MIA",
-      "boardRank": 36,
-      "espnRank": 36,
-      "draftRank": 12.0,
-      "adp": 54.17,
-      "positionRank": "RB17",
-      "auctionValue": 46.0,
-      "percentOwned": 25.99,
-      "injuryStatus": "INJURY_RESERVE",
-      "injuryReport": null,
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/devon-achane/",
-        "available": true,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
-        "items": [
-          {
-            "injury": "Knee Injury",
-            "period": "Week 3 (2026)",
-            "week": "Week 3",
-            "season": 2026,
-            "severity": "high",
-            "severityColor": "#F35757",
-            "gamesMissed": 14,
-            "injuryReports": 0
-          },
-          {
-            "injury": "Shoulder Injury",
-            "period": "Week 17 (2025)",
-            "week": "Week 17",
-            "season": 2025,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 1,
-            "injuryReports": 1
-          },
-          {
-            "injury": "Rib Injury",
-            "period": "Week 14 (2025)",
-            "week": "Week 14",
-            "season": 2025,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 0
-          },
-          {
-            "injury": "Rib Injury",
-            "period": "Week 14 (2025)",
-            "week": "Week 14",
-            "season": 2025,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 1
-          },
-          {
-            "injury": "Toe Soreness/Bruised Ribs",
-            "period": "Week 14 (2023)",
-            "week": "Week 14",
-            "season": 2023,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 3
-          },
-          {
-            "injury": "Knee Sprain",
-            "period": "Week 5 (2023)",
-            "week": "Week 5",
-            "season": 2023,
-            "severity": "medium",
-            "severityColor": "#feea5e",
-            "gamesMissed": 5,
-            "injuryReports": 7
-          },
-          {
-            "injury": "Shoulder Sprain",
-            "period": "Preseason (2023)",
-            "week": "Preseason",
-            "season": 2023,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 1,
-            "injuryReports": 1
-          }
-        ]
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
-          "overallRank": 16,
-          "positionRank": "RB8",
-          "average": 16.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 19.2,
-            "total": 173.0,
-            "games": 9,
-            "positionRank": "RB5"
-          },
-          "finish": {
-            "ppg": 18.5,
-            "total": 166.4,
-            "games": 9,
-            "positionRank": "RB6"
-          }
-        }
-      }
-    },
-    {
-      "id": 4723086,
-      "name": "Colston Loveland",
-      "position": "TE",
-      "team": "CHI",
-      "boardRank": 37,
-      "espnRank": 37,
-      "draftRank": 43.0,
-      "adp": 56.0,
-      "positionRank": "TE4",
-      "auctionValue": 19.0,
-      "percentOwned": 96.71,
-      "injuryStatus": "DOUBTFUL",
-      "injuryReport": {
-        "id": "650295",
-        "status": "Doubtful",
-        "date": "2026-11-28T18:18Z",
-        "headline": "Loveland (knee) is expected to avoid being placed on injured reserve and is considered week-to-week, Adam Schefter of ESPN reports.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4723086/colston-loveland",
-        "type": "Knee",
-        "location": "Leg",
-        "detail": "Not Specified",
-        "side": "Left",
-        "returnDate": "2026-12-06"
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/colston-loveland/",
-        "available": true,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
-        "items": [
-          {
-            "injury": "Hip Injury",
-            "period": "Week 3 (2025)",
-            "week": "Week 3",
-            "season": 2025,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 1,
-            "injuryReports": 1
-          }
-        ]
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/te?season=2025",
-          "overallRank": 113,
-          "positionRank": "TE12",
-          "average": 113.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 6.6,
-            "total": 52.4,
-            "games": 8,
-            "positionRank": "TE28"
-          },
-          "finish": {
-            "ppg": 14.2,
-            "total": 142.5,
-            "games": 10,
-            "positionRank": "TE3"
-          }
-        }
-      }
-    },
-    {
       "id": 4241478,
       "name": "DeVonta Smith",
       "position": "WR",
       "team": "PHI",
-      "boardRank": 38,
-      "espnRank": 38,
+      "boardRank": 36,
+      "espnRank": 36,
       "draftRank": 34.0,
-      "adp": 56.22,
+      "adp": 54.65,
       "positionRank": "WR15",
       "auctionValue": 23.0,
-      "percentOwned": 95.57,
+      "percentOwned": 95.58,
       "injuryStatus": "QUESTIONABLE",
       "injuryReport": {
         "id": "650059",
@@ -4663,7 +4439,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/devonta-smith/",
         "available": true,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
         "items": [
           {
             "injury": "Hamstring Injury",
@@ -4783,17 +4559,134 @@ window.DRAFT_DATA = {
       }
     },
     {
+      "id": 4429160,
+      "name": "De'Von Achane",
+      "position": "RB",
+      "team": "MIA",
+      "boardRank": 37,
+      "espnRank": 37,
+      "draftRank": 12.0,
+      "adp": 54.7,
+      "positionRank": "RB17",
+      "auctionValue": 46.0,
+      "percentOwned": 25.92,
+      "injuryStatus": "INJURY_RESERVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/devon-achane/",
+        "available": true,
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
+        "items": [
+          {
+            "injury": "Knee Injury",
+            "period": "Week 3 (2026)",
+            "week": "Week 3",
+            "season": 2026,
+            "severity": "high",
+            "severityColor": "#F35757",
+            "gamesMissed": 14,
+            "injuryReports": 0
+          },
+          {
+            "injury": "Shoulder Injury",
+            "period": "Week 17 (2025)",
+            "week": "Week 17",
+            "season": 2025,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 1,
+            "injuryReports": 1
+          },
+          {
+            "injury": "Rib Injury",
+            "period": "Week 14 (2025)",
+            "week": "Week 14",
+            "season": 2025,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 0
+          },
+          {
+            "injury": "Rib Injury",
+            "period": "Week 14 (2025)",
+            "week": "Week 14",
+            "season": 2025,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 1
+          },
+          {
+            "injury": "Toe Soreness/Bruised Ribs",
+            "period": "Week 14 (2023)",
+            "week": "Week 14",
+            "season": 2023,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 3
+          },
+          {
+            "injury": "Knee Sprain",
+            "period": "Week 5 (2023)",
+            "week": "Week 5",
+            "season": 2023,
+            "severity": "medium",
+            "severityColor": "#feea5e",
+            "gamesMissed": 5,
+            "injuryReports": 7
+          },
+          {
+            "injury": "Shoulder Sprain",
+            "period": "Preseason (2023)",
+            "week": "Preseason",
+            "season": 2023,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 1,
+            "injuryReports": 1
+          }
+        ]
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
+          "overallRank": 16,
+          "positionRank": "RB8",
+          "average": 16.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 19.2,
+            "total": 173.0,
+            "games": 9,
+            "positionRank": "RB5"
+          },
+          "finish": {
+            "ppg": 18.5,
+            "total": 166.4,
+            "games": 9,
+            "positionRank": "RB6"
+          }
+        }
+      }
+    },
+    {
       "id": 4429615,
       "name": "Zay Flowers",
       "position": "WR",
       "team": "BAL",
-      "boardRank": 39,
-      "espnRank": 39,
+      "boardRank": 38,
+      "espnRank": 38,
       "draftRank": 38.0,
-      "adp": 56.4,
+      "adp": 56.0,
       "positionRank": "WR16",
       "auctionValue": 22.0,
-      "percentOwned": 98.61,
+      "percentOwned": 98.65,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "649968",
@@ -4916,13 +4809,13 @@ window.DRAFT_DATA = {
       "name": "Jayden Daniels",
       "position": "QB",
       "team": "WSH",
-      "boardRank": 40,
-      "espnRank": 40,
+      "boardRank": 39,
+      "espnRank": 39,
       "draftRank": 56.0,
-      "adp": 56.75,
+      "adp": 56.44,
       "positionRank": "QB3",
       "auctionValue": 10.0,
-      "percentOwned": 96.08,
+      "percentOwned": 96.27,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "649565",
@@ -5021,6 +4914,75 @@ window.DRAFT_DATA = {
       }
     },
     {
+      "id": 4723086,
+      "name": "Colston Loveland",
+      "position": "TE",
+      "team": "CHI",
+      "boardRank": 40,
+      "espnRank": 40,
+      "draftRank": 43.0,
+      "adp": 57.58,
+      "positionRank": "TE4",
+      "auctionValue": 19.0,
+      "percentOwned": 96.72,
+      "injuryStatus": "DOUBTFUL",
+      "injuryReport": {
+        "id": "650295",
+        "status": "Doubtful",
+        "date": "2026-11-28T18:18Z",
+        "headline": "Loveland (knee) is expected to avoid being placed on injured reserve and is considered week-to-week, Adam Schefter of ESPN reports.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4723086/colston-loveland",
+        "type": "Knee",
+        "location": "Leg",
+        "detail": "Not Specified",
+        "side": "Left",
+        "returnDate": "2026-12-06"
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/colston-loveland/",
+        "available": true,
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
+        "items": [
+          {
+            "injury": "Hip Injury",
+            "period": "Week 3 (2025)",
+            "week": "Week 3",
+            "season": 2025,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 1,
+            "injuryReports": 1
+          }
+        ]
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/te?season=2025",
+          "overallRank": 113,
+          "positionRank": "TE12",
+          "average": 113.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 6.6,
+            "total": 52.4,
+            "games": 8,
+            "positionRank": "TE28"
+          },
+          "finish": {
+            "ppg": 14.2,
+            "total": 142.5,
+            "games": 10,
+            "positionRank": "TE3"
+          }
+        }
+      }
+    },
+    {
       "id": 4248528,
       "name": "Christian Watson",
       "position": "WR",
@@ -5028,16 +4990,16 @@ window.DRAFT_DATA = {
       "boardRank": 41,
       "espnRank": 41,
       "draftRank": 81.0,
-      "adp": 57.34,
+      "adp": 57.71,
       "positionRank": "WR17",
       "auctionValue": 5.0,
-      "percentOwned": 97.28,
+      "percentOwned": 97.3,
       "injuryStatus": "QUESTIONABLE",
       "injuryReport": {
-        "id": "649878",
+        "id": "650379",
         "status": "Questionable",
-        "date": "2026-11-26T03:09Z",
-        "headline": "Watson (concussion) has been ruled out for the rest of Wednesday's game against the Rams.",
+        "date": "2026-11-29T15:56Z",
+        "headline": "Ian Rapoport of NFL Network reported Sunday that \"there's some hope\" that Watson (concussion) plays next Sunday at New Orleans.",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4248528/christian-watson",
         "type": "Concussion",
@@ -5050,7 +5012,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/christian-watson/",
         "available": true,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
         "items": [
           {
             "injury": "Rib Injury",
@@ -5214,170 +5176,19 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4361741,
-      "name": "Brock Purdy",
-      "position": "QB",
-      "team": "SF",
-      "boardRank": 42,
-      "espnRank": 42,
-      "draftRank": 118.0,
-      "adp": 58.66,
-      "positionRank": "QB4",
-      "auctionValue": 2.0,
-      "percentOwned": 98.15,
-      "injuryStatus": "OUT",
-      "injuryReport": {
-        "id": "650155",
-        "status": "Out",
-        "date": "2026-11-27T22:25Z",
-        "headline": "Head coach Kyle Shanahan said Friday that Purdy (ankle) has been ruled out for Sunday's game versus the Seahawks, Jennifer Lee Chan of NBC...",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4361741/brock-purdy",
-        "type": "Ankle",
-        "location": "Leg",
-        "detail": "Not Specified",
-        "side": "Not Specified",
-        "returnDate": "2026-12-06"
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/brock-purdy/",
-        "available": true,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
-        "items": [
-          {
-            "injury": "Shoulder/Toe Injury",
-            "period": "Week 1 (2025)",
-            "week": "Week 1",
-            "season": 2025,
-            "severity": "medium",
-            "severityColor": "#feea5e",
-            "gamesMissed": 8,
-            "injuryReports": 8
-          },
-          {
-            "injury": "Elbow Injury",
-            "period": "Week 17 (2024)",
-            "week": "Week 17",
-            "season": 2024,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 1,
-            "injuryReports": 1
-          },
-          {
-            "injury": "Shoulder Injury",
-            "period": "Week 11 (2024)",
-            "week": "Week 11",
-            "season": 2024,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 1,
-            "injuryReports": 2
-          },
-          {
-            "injury": "Back Soreness",
-            "period": "Week 4 (2024)",
-            "week": "Week 4",
-            "season": 2024,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 1
-          },
-          {
-            "injury": "Shoulder Stinger",
-            "period": "Week 16 (2023)",
-            "week": "Week 16",
-            "season": 2023,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 1
-          },
-          {
-            "injury": "Concussion",
-            "period": "Week 8 (2023)",
-            "week": "Week 8",
-            "season": 2023,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 1
-          },
-          {
-            "injury": "Rib & oblique strain",
-            "period": "Week 14 (2022)",
-            "week": "Week 14",
-            "season": 2022,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 1
-          },
-          {
-            "injury": "UCL sprain",
-            "period": "Preseason (2022)",
-            "week": "Preseason",
-            "season": 2022,
-            "severity": "high",
-            "severityColor": "#F35757",
-            "gamesMissed": 0,
-            "injuryReports": 0
-          }
-        ]
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/qb?season=2025",
-          "overallRank": 105,
-          "positionRank": "QB11",
-          "average": 105.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 3.8,
-            "total": 34.4,
-            "games": 9,
-            "positionRank": "QB39"
-          },
-          "finish": {
-            "ppg": 15.9,
-            "total": 142.9,
-            "games": 9,
-            "positionRank": "QB11"
-          }
-        }
-      }
-    },
-    {
       "id": 4696981,
       "name": "Cam Skattebo",
       "position": "RB",
       "team": "NYG",
-      "boardRank": 43,
-      "espnRank": 43,
+      "boardRank": 42,
+      "espnRank": 42,
       "draftRank": 46.0,
-      "adp": 59.68,
+      "adp": 59.61,
       "positionRank": "RB18",
       "auctionValue": 17.0,
-      "percentOwned": 95.92,
+      "percentOwned": 96.03,
       "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649281",
-        "status": "Active",
-        "date": "2026-11-23T02:32Z",
-        "headline": "Skattebo rushed 14 times for 34 yards and brought in three of seven targets for 14 yards in the Giants' 23-18 win over the...",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4696981/cam-skattebo",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
+      "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/cam-skattebo/",
@@ -5422,96 +5233,17 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4701936,
-      "name": "Matthew Golden",
-      "position": "WR",
-      "team": "GB",
-      "boardRank": 44,
-      "espnRank": 44,
-      "draftRank": 123.0,
-      "adp": 59.81,
-      "positionRank": "WR18",
-      "auctionValue": 2.0,
-      "percentOwned": 96.98,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649904",
-        "status": "Active",
-        "date": "2026-11-26T05:11Z",
-        "headline": "Golden secured one of five targets for 39 yards in the Packers' 26-13 loss to the Rams on Wednesday night.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4701936/matthew-golden",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/matthew-golden/",
-        "available": true,
-        "fetchedAt": "2026-10-29T19:41:33.941078Z",
-        "items": [
-          {
-            "injury": "Wrist Injury",
-            "period": "Week 12 (2025)",
-            "week": "Week 12",
-            "season": 2025,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 1,
-            "injuryReports": 1
-          },
-          {
-            "injury": "Shoulder Injury",
-            "period": "Week 9 (2025)",
-            "week": "Week 9",
-            "season": 2025,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 1,
-            "injuryReports": 3
-          }
-        ]
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/wr?season=2025",
-          "overallRank": 85,
-          "positionRank": "WR40",
-          "average": 85.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 6.7,
-            "total": 53.7,
-            "games": 8,
-            "positionRank": "WR64"
-          },
-          "finish": {
-            "ppg": 1.9,
-            "total": 19.2,
-            "games": 10,
-            "positionRank": "WR123"
-          }
-        }
-      }
-    },
-    {
       "id": 4427366,
       "name": "Breece Hall",
       "position": "RB",
       "team": "NYJ",
-      "boardRank": 45,
-      "espnRank": 45,
+      "boardRank": 43,
+      "espnRank": 43,
       "draftRank": 30.0,
-      "adp": 59.86,
+      "adp": 59.78,
       "positionRank": "RB19",
       "auctionValue": 27.0,
-      "percentOwned": 95.72,
+      "percentOwned": 95.71,
       "injuryStatus": "ACTIVE",
       "injuryReport": null,
       "injuryHistory": {
@@ -5622,13 +5354,13 @@ window.DRAFT_DATA = {
       "name": "Tetairoa McMillan",
       "position": "WR",
       "team": "CAR",
-      "boardRank": 46,
-      "espnRank": 46,
+      "boardRank": 44,
+      "espnRank": 44,
       "draftRank": 36.0,
-      "adp": 60.51,
-      "positionRank": "WR19",
+      "adp": 59.81,
+      "positionRank": "WR18",
       "auctionValue": 22.0,
-      "percentOwned": 97.95,
+      "percentOwned": 97.93,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "650292",
@@ -5687,17 +5419,96 @@ window.DRAFT_DATA = {
       }
     },
     {
+      "id": 4701936,
+      "name": "Matthew Golden",
+      "position": "WR",
+      "team": "GB",
+      "boardRank": 45,
+      "espnRank": 45,
+      "draftRank": 123.0,
+      "adp": 60.2,
+      "positionRank": "WR19",
+      "auctionValue": 2.0,
+      "percentOwned": 97.0,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "649904",
+        "status": "Active",
+        "date": "2026-11-26T05:11Z",
+        "headline": "Golden secured one of five targets for 39 yards in the Packers' 26-13 loss to the Rams on Wednesday night.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4701936/matthew-golden",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/matthew-golden/",
+        "available": true,
+        "fetchedAt": "2026-10-29T19:41:33.941078Z",
+        "items": [
+          {
+            "injury": "Wrist Injury",
+            "period": "Week 12 (2025)",
+            "week": "Week 12",
+            "season": 2025,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 1,
+            "injuryReports": 1
+          },
+          {
+            "injury": "Shoulder Injury",
+            "period": "Week 9 (2025)",
+            "week": "Week 9",
+            "season": 2025,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 1,
+            "injuryReports": 3
+          }
+        ]
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/wr?season=2025",
+          "overallRank": 85,
+          "positionRank": "WR40",
+          "average": 85.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 6.7,
+            "total": 53.7,
+            "games": 8,
+            "positionRank": "WR64"
+          },
+          "finish": {
+            "ppg": 1.9,
+            "total": 19.2,
+            "games": 10,
+            "positionRank": "WR123"
+          }
+        }
+      }
+    },
+    {
       "id": 2577417,
       "name": "Dak Prescott",
       "position": "QB",
       "team": "DAL",
-      "boardRank": 47,
-      "espnRank": 47,
+      "boardRank": 46,
+      "espnRank": 46,
       "draftRank": 85.0,
-      "adp": 63.7,
-      "positionRank": "QB5",
+      "adp": 61.27,
+      "positionRank": "QB4",
       "auctionValue": 5.0,
-      "percentOwned": 95.7,
+      "percentOwned": 95.72,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "650048",
@@ -5796,66 +5607,116 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4882093,
-      "name": "Bhayshul Tuten",
-      "position": "RB",
-      "team": "JAX",
-      "boardRank": 48,
-      "espnRank": 48,
-      "draftRank": 48.0,
-      "adp": 64.98,
-      "positionRank": "RB20",
-      "auctionValue": 15.0,
-      "percentOwned": 95.56,
+      "id": 4361741,
+      "name": "Brock Purdy",
+      "position": "QB",
+      "team": "SF",
+      "boardRank": 47,
+      "espnRank": 47,
+      "draftRank": 118.0,
+      "adp": 61.36,
+      "positionRank": "QB5",
+      "auctionValue": 2.0,
+      "percentOwned": 97.74,
       "injuryStatus": "OUT",
       "injuryReport": {
-        "id": "650088",
+        "id": "650376",
         "status": "Out",
-        "date": "2026-11-27T17:16Z",
-        "headline": "Tuten (ankle) wasn't spotted at Friday's practice, Demetrius Harvey of the Florida Times-Union reports.",
+        "date": "2026-11-29T15:14Z",
+        "headline": "Adam Schefter of ESPN reported on Sunday NFL Countdown that Purdy (ankle) \"is not guaranteed to make it back\" for a Week 13 road...",
         "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4882093/bhayshul-tuten",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4361741/brock-purdy",
         "type": "Ankle",
         "location": "Leg",
         "detail": "Not Specified",
-        "side": "Right",
+        "side": "Not Specified",
         "returnDate": "2026-12-06"
       },
       "injuryHistory": {
         "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/bhayshul-tuten/",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/brock-purdy/",
         "available": true,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
         "items": [
           {
-            "injury": "Ankle/Foot Injury",
-            "period": "Week 8 (2026)",
-            "week": "Week 8",
-            "season": 2026,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 0
-          },
-          {
-            "injury": "Finger Injury",
-            "period": "Week 14 (2025)",
-            "week": "Week 14",
+            "injury": "Shoulder/Toe Injury",
+            "period": "Week 1 (2025)",
+            "week": "Week 1",
             "season": 2025,
             "severity": "medium",
             "severityColor": "#feea5e",
-            "gamesMissed": 3,
+            "gamesMissed": 8,
+            "injuryReports": 8
+          },
+          {
+            "injury": "Elbow Injury",
+            "period": "Week 17 (2024)",
+            "week": "Week 17",
+            "season": 2024,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 1,
+            "injuryReports": 1
+          },
+          {
+            "injury": "Shoulder Injury",
+            "period": "Week 11 (2024)",
+            "week": "Week 11",
+            "season": 2024,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 1,
             "injuryReports": 2
           },
           {
-            "injury": "Ankle Injury",
-            "period": "Week 11 (2025)",
-            "week": "Week 11",
-            "season": 2025,
+            "injury": "Back Soreness",
+            "period": "Week 4 (2024)",
+            "week": "Week 4",
+            "season": 2024,
             "severity": "low",
             "severityColor": "#72CF6B",
             "gamesMissed": 0,
             "injuryReports": 1
+          },
+          {
+            "injury": "Shoulder Stinger",
+            "period": "Week 16 (2023)",
+            "week": "Week 16",
+            "season": 2023,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 1
+          },
+          {
+            "injury": "Concussion",
+            "period": "Week 8 (2023)",
+            "week": "Week 8",
+            "season": 2023,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 1
+          },
+          {
+            "injury": "Rib & oblique strain",
+            "period": "Week 14 (2022)",
+            "week": "Week 14",
+            "season": 2022,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 1
+          },
+          {
+            "injury": "UCL sprain",
+            "period": "Preseason (2022)",
+            "week": "Preseason",
+            "season": 2022,
+            "severity": "high",
+            "severityColor": "#F35757",
+            "gamesMissed": 0,
+            "injuryReports": 0
           }
         ]
       },
@@ -5863,23 +5724,23 @@ window.DRAFT_DATA = {
         "season": 2025,
         "adp": {
           "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
-          "overallRank": 138,
-          "positionRank": "RB51",
-          "average": 138.0
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/qb?season=2025",
+          "overallRank": 105,
+          "positionRank": "QB11",
+          "average": 105.0
         },
         "splits": {
           "start": {
-            "ppg": 5.8,
-            "total": 46.5,
-            "games": 8,
-            "positionRank": "RB47"
+            "ppg": 3.8,
+            "total": 34.4,
+            "games": 9,
+            "positionRank": "QB39"
           },
           "finish": {
-            "ppg": 5.2,
-            "total": 51.7,
-            "games": 10,
-            "positionRank": "RB53"
+            "ppg": 15.9,
+            "total": 142.9,
+            "games": 9,
+            "positionRank": "QB11"
           }
         }
       }
@@ -5889,19 +5750,19 @@ window.DRAFT_DATA = {
       "name": "Parker Washington",
       "position": "WR",
       "team": "JAX",
-      "boardRank": 49,
-      "espnRank": 49,
+      "boardRank": 48,
+      "espnRank": 48,
       "draftRank": 87.0,
-      "adp": 65.36,
+      "adp": 67.37,
       "positionRank": "WR20",
       "auctionValue": 5.0,
-      "percentOwned": 97.11,
+      "percentOwned": 96.91,
       "injuryStatus": "OUT",
       "injuryReport": {
-        "id": "650082",
+        "id": "-2086130",
         "status": "Out",
-        "date": "2026-11-27T15:44Z",
-        "headline": "Washington (shoulder) will be out for Sunday's game against the Titans and is considered week-to-week moving forward, Demetrius Harvey of the Florida Times-Union reports.",
+        "date": "2026-11-29T16:34Z",
+        "headline": "inactive",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4432620/parker-washington",
         "type": "Shoulder",
@@ -5914,7 +5775,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/parker-washington/",
         "available": true,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
         "items": [
           {
             "injury": "Hip Injury",
@@ -5962,13 +5823,13 @@ window.DRAFT_DATA = {
       "name": "A.J. Brown",
       "position": "WR",
       "team": "NE",
-      "boardRank": 50,
-      "espnRank": 50,
+      "boardRank": 49,
+      "espnRank": 49,
       "draftRank": 20.0,
-      "adp": 66.59,
+      "adp": 67.43,
       "positionRank": "WR21",
       "auctionValue": 35.0,
-      "percentOwned": 79.35,
+      "percentOwned": 76.51,
       "injuryStatus": "INJURY_RESERVE",
       "injuryReport": {
         "id": "650304",
@@ -5987,7 +5848,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/aj-brown/",
         "available": true,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
         "items": [
           {
             "injury": "Hamstring Injury",
@@ -6167,6 +6028,95 @@ window.DRAFT_DATA = {
       }
     },
     {
+      "id": 4882093,
+      "name": "Bhayshul Tuten",
+      "position": "RB",
+      "team": "JAX",
+      "boardRank": 50,
+      "espnRank": 50,
+      "draftRank": 48.0,
+      "adp": 67.78,
+      "positionRank": "RB20",
+      "auctionValue": 15.0,
+      "percentOwned": 95.34,
+      "injuryStatus": "OUT",
+      "injuryReport": {
+        "id": "-2086129",
+        "status": "Out",
+        "date": "2026-11-29T16:34Z",
+        "headline": "inactive",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4882093/bhayshul-tuten",
+        "type": "Ankle",
+        "location": "Leg",
+        "detail": "Not Specified",
+        "side": "Right",
+        "returnDate": "2026-12-06"
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/bhayshul-tuten/",
+        "available": true,
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
+        "items": [
+          {
+            "injury": "Ankle/Foot Injury",
+            "period": "Week 8 (2026)",
+            "week": "Week 8",
+            "season": 2026,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 0
+          },
+          {
+            "injury": "Finger Injury",
+            "period": "Week 14 (2025)",
+            "week": "Week 14",
+            "season": 2025,
+            "severity": "medium",
+            "severityColor": "#feea5e",
+            "gamesMissed": 3,
+            "injuryReports": 2
+          },
+          {
+            "injury": "Ankle Injury",
+            "period": "Week 11 (2025)",
+            "week": "Week 11",
+            "season": 2025,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 1
+          }
+        ]
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
+          "overallRank": 138,
+          "positionRank": "RB51",
+          "average": 138.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 5.8,
+            "total": 46.5,
+            "games": 8,
+            "positionRank": "RB47"
+          },
+          "finish": {
+            "ppg": 5.2,
+            "total": 51.7,
+            "games": 10,
+            "positionRank": "RB53"
+          }
+        }
+      }
+    },
+    {
       "id": 4361050,
       "name": "Isaiah Likely",
       "position": "TE",
@@ -6174,10 +6124,10 @@ window.DRAFT_DATA = {
       "boardRank": 51,
       "espnRank": 51,
       "draftRank": 142.0,
-      "adp": 68.36,
+      "adp": 68.61,
       "positionRank": "TE5",
       "auctionValue": 2.0,
-      "percentOwned": 97.19,
+      "percentOwned": 97.25,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "650134",
@@ -6273,10 +6223,10 @@ window.DRAFT_DATA = {
       "boardRank": 52,
       "espnRank": 52,
       "draftRank": 19.0,
-      "adp": 68.99,
+      "adp": 69.52,
       "positionRank": "RB21",
       "auctionValue": 36.0,
-      "percentOwned": 80.19,
+      "percentOwned": 79.92,
       "injuryStatus": "INJURY_RESERVE",
       "injuryReport": {
         "id": "650095",
@@ -6295,7 +6245,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/jeremiyah-love/",
         "available": true,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
         "items": [
           {
             "injury": "Ankle Injury",
@@ -6336,10 +6286,10 @@ window.DRAFT_DATA = {
       "boardRank": 53,
       "espnRank": 53,
       "draftRank": 131.0,
-      "adp": 71.84,
+      "adp": 71.8,
       "positionRank": "QB6",
       "auctionValue": 2.0,
-      "percentOwned": 95.47,
+      "percentOwned": 95.49,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "650071",
@@ -6495,10 +6445,10 @@ window.DRAFT_DATA = {
       "boardRank": 54,
       "espnRank": 54,
       "draftRank": 52.0,
-      "adp": 75.8,
+      "adp": 75.91,
       "positionRank": "WR22",
       "auctionValue": 12.0,
-      "percentOwned": 93.99,
+      "percentOwned": 94.0,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "650076",
@@ -6617,84 +6567,17 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4431459,
-      "name": "Tyler Warren",
-      "position": "TE",
-      "team": "IND",
-      "boardRank": 55,
-      "espnRank": 55,
-      "draftRank": 53.0,
-      "adp": 77.77,
-      "positionRank": "TE6",
-      "auctionValue": 11.0,
-      "percentOwned": 90.97,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": null,
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/tyler-warren/",
-        "available": true,
-        "fetchedAt": "2026-10-29T19:41:33.941078Z",
-        "items": [
-          {
-            "injury": "Groin Injury",
-            "period": "Week 5 (2026)",
-            "week": "Week 5",
-            "season": 2026,
-            "severity": "medium",
-            "severityColor": "#feea5e",
-            "gamesMissed": 2,
-            "injuryReports": 2
-          },
-          {
-            "injury": "Groin Strain",
-            "period": "Preseason (2026)",
-            "week": "Preseason",
-            "season": 2026,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 0
-          }
-        ]
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/te?season=2025",
-          "overallRank": 89,
-          "positionRank": "TE10",
-          "average": 89.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 13.2,
-            "total": 118.4,
-            "games": 9,
-            "positionRank": "TE4"
-          },
-          "finish": {
-            "ppg": 8.6,
-            "total": 77.7,
-            "games": 9,
-            "positionRank": "TE13"
-          }
-        }
-      }
-    },
-    {
       "id": 15847,
       "name": "Travis Kelce",
       "position": "TE",
       "team": "KC",
-      "boardRank": 56,
-      "espnRank": 56,
+      "boardRank": 55,
+      "espnRank": 55,
       "draftRank": 122.0,
-      "adp": 78.38,
-      "positionRank": "TE7",
+      "adp": 77.09,
+      "positionRank": "TE6",
       "auctionValue": 2.0,
-      "percentOwned": 95.01,
+      "percentOwned": 95.04,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "650069",
@@ -6853,24 +6736,190 @@ window.DRAFT_DATA = {
       }
     },
     {
+      "id": 4431459,
+      "name": "Tyler Warren",
+      "position": "TE",
+      "team": "IND",
+      "boardRank": 56,
+      "espnRank": 56,
+      "draftRank": 53.0,
+      "adp": 78.13,
+      "positionRank": "TE7",
+      "auctionValue": 11.0,
+      "percentOwned": 90.65,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/tyler-warren/",
+        "available": true,
+        "fetchedAt": "2026-10-29T19:41:33.941078Z",
+        "items": [
+          {
+            "injury": "Groin Injury",
+            "period": "Week 5 (2026)",
+            "week": "Week 5",
+            "season": 2026,
+            "severity": "medium",
+            "severityColor": "#feea5e",
+            "gamesMissed": 2,
+            "injuryReports": 2
+          },
+          {
+            "injury": "Groin Strain",
+            "period": "Preseason (2026)",
+            "week": "Preseason",
+            "season": 2026,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 0
+          }
+        ]
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/te?season=2025",
+          "overallRank": 89,
+          "positionRank": "TE10",
+          "average": 89.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 13.2,
+            "total": 118.4,
+            "games": 9,
+            "positionRank": "TE4"
+          },
+          "finish": {
+            "ppg": 8.6,
+            "total": 77.7,
+            "games": 9,
+            "positionRank": "TE13"
+          }
+        }
+      }
+    },
+    {
+      "id": 4567750,
+      "name": "Emeka Egbuka",
+      "position": "WR",
+      "team": "TB",
+      "boardRank": 57,
+      "espnRank": 57,
+      "draftRank": 39.0,
+      "adp": 79.01,
+      "positionRank": "WR23",
+      "auctionValue": 21.0,
+      "percentOwned": 90.02,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "649240",
+        "status": "Active",
+        "date": "2026-11-23T00:37Z",
+        "headline": "Egbuka brought in two of five targets for 18 yards in the Buccaneers' 31-21 loss to the Lions on Sunday.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4567750/emeka-egbuka",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/emeka-egbuka/",
+        "available": true,
+        "fetchedAt": "2026-11-08T19:44:20.4726496Z",
+        "items": [
+          {
+            "injury": "Concussion",
+            "period": "Week 6 (2026)",
+            "week": "Week 6",
+            "season": 2026,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 1,
+            "injuryReports": 1
+          },
+          {
+            "injury": "Toe Injury",
+            "period": "Preseason (2026)",
+            "week": "Preseason",
+            "season": 2026,
+            "severity": "medium",
+            "severityColor": "#feea5e",
+            "gamesMissed": 0,
+            "injuryReports": 0
+          },
+          {
+            "injury": "Hamstring Strain",
+            "period": "Week 6 (2025)",
+            "week": "Week 6",
+            "season": 2025,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 1
+          },
+          {
+            "injury": "Hip/Groin Injuries",
+            "period": "Week 2 (2025)",
+            "week": "Week 2",
+            "season": 2025,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 1
+          }
+        ]
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/wr?season=2025",
+          "overallRank": 80,
+          "positionRank": "WR37",
+          "average": 80.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 15.4,
+            "total": 123.1,
+            "games": 8,
+            "positionRank": "WR10"
+          },
+          "finish": {
+            "ppg": 8.1,
+            "total": 72.6,
+            "games": 9,
+            "positionRank": "WR44"
+          }
+        }
+      }
+    },
+    {
       "id": 3916387,
       "name": "Lamar Jackson",
       "position": "QB",
       "team": "BAL",
-      "boardRank": 57,
-      "espnRank": 57,
+      "boardRank": 58,
+      "espnRank": 58,
       "draftRank": 44.0,
-      "adp": 78.82,
+      "adp": 79.35,
       "positionRank": "QB7",
       "auctionValue": 18.0,
-      "percentOwned": 73.52,
+      "percentOwned": 73.19,
       "injuryStatus": "INJURY_RESERVE",
       "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/lamar-jackson/",
         "available": true,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
         "items": [
           {
             "injury": "Hand Injury",
@@ -7000,217 +7049,31 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4567750,
-      "name": "Emeka Egbuka",
-      "position": "WR",
-      "team": "TB",
-      "boardRank": 58,
-      "espnRank": 58,
-      "draftRank": 39.0,
-      "adp": 79.09,
-      "positionRank": "WR23",
-      "auctionValue": 21.0,
-      "percentOwned": 90.31,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649240",
-        "status": "Active",
-        "date": "2026-11-23T00:37Z",
-        "headline": "Egbuka brought in two of five targets for 18 yards in the Buccaneers' 31-21 loss to the Lions on Sunday.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4567750/emeka-egbuka",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/emeka-egbuka/",
-        "available": true,
-        "fetchedAt": "2026-11-08T19:44:20.4726496Z",
-        "items": [
-          {
-            "injury": "Concussion",
-            "period": "Week 6 (2026)",
-            "week": "Week 6",
-            "season": 2026,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 1,
-            "injuryReports": 1
-          },
-          {
-            "injury": "Toe Injury",
-            "period": "Preseason (2026)",
-            "week": "Preseason",
-            "season": 2026,
-            "severity": "medium",
-            "severityColor": "#feea5e",
-            "gamesMissed": 0,
-            "injuryReports": 0
-          },
-          {
-            "injury": "Hamstring Strain",
-            "period": "Week 6 (2025)",
-            "week": "Week 6",
-            "season": 2025,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 1
-          },
-          {
-            "injury": "Hip/Groin Injuries",
-            "period": "Week 2 (2025)",
-            "week": "Week 2",
-            "season": 2025,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 1
-          }
-        ]
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/wr?season=2025",
-          "overallRank": 80,
-          "positionRank": "WR37",
-          "average": 80.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 15.4,
-            "total": 123.1,
-            "games": 8,
-            "positionRank": "WR10"
-          },
-          "finish": {
-            "ppg": 8.1,
-            "total": 72.6,
-            "games": 9,
-            "positionRank": "WR44"
-          }
-        }
-      }
-    },
-    {
-      "id": 4685278,
-      "name": "Luther Burden III",
-      "position": "WR",
-      "team": "CHI",
-      "boardRank": 59,
-      "espnRank": 59,
-      "draftRank": 64.0,
-      "adp": 80.43,
-      "positionRank": "WR24",
-      "auctionValue": 9.0,
-      "percentOwned": 94.43,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "650014",
-        "status": "Active",
-        "date": "2026-11-26T23:42Z",
-        "headline": "Burden caught three of seven targets for 44 yards in Thursday's 39-35 win over the Lions.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4685278/luther-burden-iii",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/luther-burden/",
-        "available": true,
-        "fetchedAt": "2026-11-16T23:45:39.3561965Z",
-        "items": [
-          {
-            "injury": "Concussion",
-            "period": "Week 9 (2026)",
-            "week": "Week 9",
-            "season": 2026,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 0
-          },
-          {
-            "injury": "Groin Strain",
-            "period": "Preseason (2026)",
-            "week": "Preseason",
-            "season": 2026,
-            "severity": "medium",
-            "severityColor": "#feea5e",
-            "gamesMissed": 0,
-            "injuryReports": 0
-          },
-          {
-            "injury": "Ankle Injury",
-            "period": "Week 15 (2025)",
-            "week": "Week 15",
-            "season": 2025,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 1,
-            "injuryReports": 1
-          },
-          {
-            "injury": "Concussion",
-            "period": "Week 7 (2025)",
-            "week": "Week 7",
-            "season": 2025,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 1,
-            "injuryReports": 1
-          }
-        ]
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/wr?season=2025",
-          "overallRank": 163,
-          "positionRank": "WR58",
-          "average": 163.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 4.6,
-            "total": 36.7,
-            "games": 8,
-            "positionRank": "WR87"
-          },
-          "finish": {
-            "ppg": 9.1,
-            "total": 91.2,
-            "games": 10,
-            "positionRank": "WR32"
-          }
-        }
-      }
-    },
-    {
       "id": 4360310,
       "name": "Trevor Lawrence",
       "position": "QB",
       "team": "JAX",
-      "boardRank": 60,
-      "espnRank": 60,
+      "boardRank": 59,
+      "espnRank": 59,
       "draftRank": 113.0,
-      "adp": 81.07,
+      "adp": 80.82,
       "positionRank": "QB8",
       "auctionValue": 3.0,
-      "percentOwned": 96.12,
+      "percentOwned": 96.29,
       "injuryStatus": "ACTIVE",
-      "injuryReport": null,
+      "injuryReport": {
+        "id": "650515",
+        "status": "Active",
+        "date": "2026-11-29T21:51Z",
+        "headline": "Lawrence completed 25 of 31 passes for 258 yards with no touchdowns or interceptions and rushed twice for a one-yard touchdown in the Jaguars'...",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4360310/trevor-lawrence",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/trevor-lawrence/",
@@ -7319,13 +7182,13 @@ window.DRAFT_DATA = {
       "name": "Jameson Williams",
       "position": "WR",
       "team": "DET",
-      "boardRank": 61,
-      "espnRank": 61,
+      "boardRank": 60,
+      "espnRank": 60,
       "draftRank": 54.0,
-      "adp": 81.91,
-      "positionRank": "WR25",
+      "adp": 81.3,
+      "positionRank": "WR24",
       "auctionValue": 11.0,
-      "percentOwned": 93.18,
+      "percentOwned": 93.2,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "650004",
@@ -7404,6 +7267,73 @@ window.DRAFT_DATA = {
       }
     },
     {
+      "id": 4685702,
+      "name": "Quinshon Judkins",
+      "position": "RB",
+      "team": "CLE",
+      "boardRank": 61,
+      "espnRank": 61,
+      "draftRank": 40.0,
+      "adp": 81.98,
+      "positionRank": "RB22",
+      "auctionValue": 21.0,
+      "percentOwned": 93.27,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/quinshon-judkins/",
+        "available": true,
+        "fetchedAt": "2026-10-22T18:36:02.0400948Z",
+        "items": [
+          {
+            "injury": "Foot Injury",
+            "period": "Week 5 (2026)",
+            "week": "Week 5",
+            "season": 2026,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 1,
+            "injuryReports": 1
+          },
+          {
+            "injury": "Leg/Ankle Injury",
+            "period": "Week 16 (2025)",
+            "week": "Week 16",
+            "season": 2025,
+            "severity": "high",
+            "severityColor": "#F35757",
+            "gamesMissed": 2,
+            "injuryReports": 2
+          }
+        ]
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
+          "overallRank": 122,
+          "positionRank": "RB44",
+          "average": 122.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 12.1,
+            "total": 96.6,
+            "games": 8,
+            "positionRank": "RB20"
+          },
+          "finish": {
+            "ppg": 8.1,
+            "total": 73.2,
+            "games": 9,
+            "positionRank": "RB37"
+          }
+        }
+      }
+    },
+    {
       "id": 3916148,
       "name": "Tony Pollard",
       "position": "RB",
@@ -7411,10 +7341,10 @@ window.DRAFT_DATA = {
       "boardRank": 62,
       "espnRank": 62,
       "draftRank": 75.0,
-      "adp": 81.97,
-      "positionRank": "RB22",
+      "adp": 82.05,
+      "positionRank": "RB23",
       "auctionValue": 6.0,
-      "percentOwned": 92.96,
+      "percentOwned": 92.94,
       "injuryStatus": "ACTIVE",
       "injuryReport": null,
       "injuryHistory": {
@@ -7531,25 +7461,25 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4685702,
-      "name": "Quinshon Judkins",
-      "position": "RB",
-      "team": "CLE",
+      "id": 4685278,
+      "name": "Luther Burden III",
+      "position": "WR",
+      "team": "CHI",
       "boardRank": 63,
       "espnRank": 63,
-      "draftRank": 40.0,
-      "adp": 82.03,
-      "positionRank": "RB23",
-      "auctionValue": 21.0,
-      "percentOwned": 93.22,
+      "draftRank": 64.0,
+      "adp": 82.15,
+      "positionRank": "WR25",
+      "auctionValue": 9.0,
+      "percentOwned": 94.45,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
-        "id": "648007",
+        "id": "650014",
         "status": "Active",
-        "date": "2026-11-15T23:37Z",
-        "headline": "Judkins rushed 10 times for 38 yards and a touchdown and brought in three of five targets for 33 yards in the Browns' 27-24...",
+        "date": "2026-11-26T23:42Z",
+        "headline": "Burden caught three of seven targets for 44 yards in Thursday's 39-35 win over the Lions.",
         "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4685702/quinshon-judkins",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4685278/luther-burden-iii",
         "type": null,
         "location": null,
         "detail": null,
@@ -7558,29 +7488,49 @@ window.DRAFT_DATA = {
       },
       "injuryHistory": {
         "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/quinshon-judkins/",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/luther-burden/",
         "available": true,
-        "fetchedAt": "2026-10-22T18:36:02.0400948Z",
+        "fetchedAt": "2026-11-16T23:45:39.3561965Z",
         "items": [
           {
-            "injury": "Foot Injury",
-            "period": "Week 5 (2026)",
-            "week": "Week 5",
+            "injury": "Concussion",
+            "period": "Week 9 (2026)",
+            "week": "Week 9",
             "season": 2026,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 0
+          },
+          {
+            "injury": "Groin Strain",
+            "period": "Preseason (2026)",
+            "week": "Preseason",
+            "season": 2026,
+            "severity": "medium",
+            "severityColor": "#feea5e",
+            "gamesMissed": 0,
+            "injuryReports": 0
+          },
+          {
+            "injury": "Ankle Injury",
+            "period": "Week 15 (2025)",
+            "week": "Week 15",
+            "season": 2025,
             "severity": "low",
             "severityColor": "#72CF6B",
             "gamesMissed": 1,
             "injuryReports": 1
           },
           {
-            "injury": "Leg/Ankle Injury",
-            "period": "Week 16 (2025)",
-            "week": "Week 16",
+            "injury": "Concussion",
+            "period": "Week 7 (2025)",
+            "week": "Week 7",
             "season": 2025,
-            "severity": "high",
-            "severityColor": "#F35757",
-            "gamesMissed": 2,
-            "injuryReports": 2
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 1,
+            "injuryReports": 1
           }
         ]
       },
@@ -7588,23 +7538,23 @@ window.DRAFT_DATA = {
         "season": 2025,
         "adp": {
           "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
-          "overallRank": 122,
-          "positionRank": "RB44",
-          "average": 122.0
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/wr?season=2025",
+          "overallRank": 163,
+          "positionRank": "WR58",
+          "average": 163.0
         },
         "splits": {
           "start": {
-            "ppg": 12.1,
-            "total": 96.6,
+            "ppg": 4.6,
+            "total": 36.7,
             "games": 8,
-            "positionRank": "RB20"
+            "positionRank": "WR87"
           },
           "finish": {
-            "ppg": 8.1,
-            "total": 73.2,
-            "games": 9,
-            "positionRank": "RB37"
+            "ppg": 9.1,
+            "total": 91.2,
+            "games": 10,
+            "positionRank": "WR32"
           }
         }
       }
@@ -7617,10 +7567,10 @@ window.DRAFT_DATA = {
       "boardRank": 64,
       "espnRank": 64,
       "draftRank": 175.0,
-      "adp": 83.28,
+      "adp": 82.72,
       "positionRank": "RB24",
       "auctionValue": 0.0,
-      "percentOwned": 92.63,
+      "percentOwned": 92.66,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "650172",
@@ -7652,158 +7602,30 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4431611,
-      "name": "Caleb Williams",
-      "position": "QB",
-      "team": "CHI",
+      "id": 16737,
+      "name": "Mike Evans",
+      "position": "WR",
+      "team": "SF",
       "boardRank": 65,
       "espnRank": 65,
-      "draftRank": 104.0,
-      "adp": 84.06,
-      "positionRank": "QB9",
-      "auctionValue": 3.0,
-      "percentOwned": 90.73,
-      "injuryStatus": "QUESTIONABLE",
-      "injuryReport": {
-        "id": "649989",
-        "status": "Questionable",
-        "date": "2026-11-26T22:41Z",
-        "headline": "Williams said after Thursday's 39-35 win in Detroit that he's \"fine\" and likely just has \"a bruise on his abdomen,\" Jason Lieser of the...",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4431611/caleb-williams",
-        "type": "Abdomen",
-        "location": "Torso",
-        "detail": "Bruise",
-        "side": "Not Specified",
-        "returnDate": "2026-12-06"
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/caleb-williams/",
-        "available": true,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
-        "items": [
-          {
-            "injury": "Hamstring injury",
-            "period": "Week 2 (2026)",
-            "week": "Week 2",
-            "season": 2026,
-            "severity": "medium",
-            "severityColor": "#feea5e",
-            "gamesMissed": 3,
-            "injuryReports": 3
-          }
-        ]
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/qb?season=2025",
-          "overallRank": 111,
-          "positionRank": "QB13",
-          "average": 111.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 19.6,
-            "total": 157.1,
-            "games": 8,
-            "positionRank": "QB9"
-          },
-          "finish": {
-            "ppg": 20.0,
-            "total": 199.7,
-            "games": 10,
-            "positionRank": "QB4"
-          }
-        }
-      }
-    },
-    {
-      "id": 3953687,
-      "name": "Brandon Aubrey",
-      "position": "K",
-      "team": "DAL",
-      "boardRank": 66,
-      "espnRank": 66,
-      "draftRank": 255.0,
-      "adp": 85.1,
-      "positionRank": "K1",
-      "auctionValue": 1.0,
-      "percentOwned": 98.31,
+      "draftRank": 68.0,
+      "adp": 83.56,
+      "positionRank": "WR26",
+      "auctionValue": 8.0,
+      "percentOwned": 93.17,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
-        "id": "650060",
+        "id": "650461",
         "status": "Active",
-        "date": "2026-11-27T02:39Z",
-        "headline": "Aubrey converted one of his two field-goal attempts and all five of his extra-point tries during Dallas' 39-38 loss to the Eagles on Thursday.",
+        "date": "2026-11-29T19:58Z",
+        "headline": "Evans (Achilles) is listed as active Sunday against the Seahawks.",
         "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/3953687/brandon-aubrey",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/16737/mike-evans",
         "type": null,
         "location": null,
         "detail": null,
         "side": null,
         "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/brandon-aubrey/",
-        "available": false,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
-        "error": "History unavailable",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/k?season=2025",
-          "overallRank": 125,
-          "positionRank": "K1",
-          "average": 125.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 10.4,
-            "total": 94.0,
-            "games": 9,
-            "positionRank": "K4"
-          },
-          "finish": {
-            "ppg": 10.5,
-            "total": 94.6,
-            "games": 9,
-            "positionRank": "K4"
-          }
-        }
-      }
-    },
-    {
-      "id": 16737,
-      "name": "Mike Evans",
-      "position": "WR",
-      "team": "SF",
-      "boardRank": 67,
-      "espnRank": 67,
-      "draftRank": 68.0,
-      "adp": 85.26,
-      "positionRank": "WR26",
-      "auctionValue": 8.0,
-      "percentOwned": 93.19,
-      "injuryStatus": "QUESTIONABLE",
-      "injuryReport": {
-        "id": "650157",
-        "status": "Questionable",
-        "date": "2026-11-27T22:32Z",
-        "headline": "Evans (Achilles) is listed as questionable for Sunday's contest against the Seahawks, Matt Maiocco of NBC Sports Bay Area reports.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/16737/mike-evans",
-        "type": "Achilles",
-        "location": "Leg",
-        "detail": "Tendinitis",
-        "side": "Right",
-        "returnDate": "2026-11-29"
       },
       "injuryHistory": {
         "source": "PlayerProfiler",
@@ -8019,25 +7841,94 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4239996,
-      "name": "Travis Etienne Jr.",
-      "position": "RB",
-      "team": "NO",
-      "boardRank": 68,
-      "espnRank": 68,
-      "draftRank": 35.0,
-      "adp": 85.53,
-      "positionRank": "RB25",
-      "auctionValue": 22.0,
-      "percentOwned": 85.47,
+      "id": 4431611,
+      "name": "Caleb Williams",
+      "position": "QB",
+      "team": "CHI",
+      "boardRank": 66,
+      "espnRank": 66,
+      "draftRank": 104.0,
+      "adp": 83.82,
+      "positionRank": "QB9",
+      "auctionValue": 3.0,
+      "percentOwned": 90.75,
+      "injuryStatus": "QUESTIONABLE",
+      "injuryReport": {
+        "id": "649989",
+        "status": "Questionable",
+        "date": "2026-11-26T22:41Z",
+        "headline": "Williams said after Thursday's 39-35 win in Detroit that he's \"fine\" and likely just has \"a bruise on his abdomen,\" Jason Lieser of the...",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4431611/caleb-williams",
+        "type": "Abdomen",
+        "location": "Torso",
+        "detail": "Bruise",
+        "side": "Not Specified",
+        "returnDate": "2026-12-06"
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/caleb-williams/",
+        "available": true,
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
+        "items": [
+          {
+            "injury": "Hamstring injury",
+            "period": "Week 2 (2026)",
+            "week": "Week 2",
+            "season": 2026,
+            "severity": "medium",
+            "severityColor": "#feea5e",
+            "gamesMissed": 3,
+            "injuryReports": 3
+          }
+        ]
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/qb?season=2025",
+          "overallRank": 111,
+          "positionRank": "QB13",
+          "average": 111.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 19.6,
+            "total": 157.1,
+            "games": 8,
+            "positionRank": "QB9"
+          },
+          "finish": {
+            "ppg": 20.0,
+            "total": 199.7,
+            "games": 10,
+            "positionRank": "QB4"
+          }
+        }
+      }
+    },
+    {
+      "id": 3953687,
+      "name": "Brandon Aubrey",
+      "position": "K",
+      "team": "DAL",
+      "boardRank": 67,
+      "espnRank": 67,
+      "draftRank": 255.0,
+      "adp": 84.54,
+      "positionRank": "K1",
+      "auctionValue": 1.0,
+      "percentOwned": 98.31,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
-        "id": "649204",
+        "id": "650060",
         "status": "Active",
-        "date": "2026-11-22T23:30Z",
-        "headline": "Etienne carried the ball 14 times for 76 yards and failed to catch his only target in Sunday's 21-13 loss to Chicago.",
+        "date": "2026-11-27T02:39Z",
+        "headline": "Aubrey converted one of his two field-goal attempts and all five of his extra-point tries during Dallas' 39-38 loss to the Eagles on Thursday.",
         "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4239996/travis-etienne-jr",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/3953687/brandon-aubrey",
         "type": null,
         "location": null,
         "detail": null,
@@ -8046,93 +7937,33 @@ window.DRAFT_DATA = {
       },
       "injuryHistory": {
         "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/travis-etienne/",
-        "available": true,
-        "fetchedAt": "2026-11-14T19:57:37.4639686Z",
-        "items": [
-          {
-            "injury": "Hamstring Injury",
-            "period": "Week 3 (2026)",
-            "week": "Week 3",
-            "season": 2026,
-            "severity": "medium",
-            "severityColor": "#feea5e",
-            "gamesMissed": 4,
-            "injuryReports": 0
-          },
-          {
-            "injury": "Hamstring Strain",
-            "period": "Week 6 (2024)",
-            "week": "Week 6",
-            "season": 2024,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 2,
-            "injuryReports": 2
-          },
-          {
-            "injury": "Shoulder Injury",
-            "period": "Week 4 (2024)",
-            "week": "Week 4",
-            "season": 2024,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 2
-          },
-          {
-            "injury": "Bruised Ribs",
-            "period": "Week 12 (2023)",
-            "week": "Week 12",
-            "season": 2023,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 1
-          },
-          {
-            "injury": "Foot sprain",
-            "period": "Week 12 (2022)",
-            "week": "Week 12",
-            "season": 2022,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 1
-          },
-          {
-            "injury": "Mid-foot (Lisfranc) injury",
-            "period": "Preseason (2021)",
-            "week": "Preseason",
-            "season": 2021,
-            "severity": "high",
-            "severityColor": "#F35757",
-            "gamesMissed": 17,
-            "injuryReports": 17
-          }
-        ]
+        "sourceUrl": "https://www.playerprofiler.com/nfl/brandon-aubrey/",
+        "available": false,
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
+        "error": "History unavailable",
+        "items": []
       },
       "previousSeason": {
         "season": 2025,
         "adp": {
           "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
-          "overallRank": 91,
-          "positionRank": "RB31",
-          "average": 91.0
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/k?season=2025",
+          "overallRank": 125,
+          "positionRank": "K1",
+          "average": 125.0
         },
         "splits": {
           "start": {
-            "ppg": 13.5,
-            "total": 107.9,
-            "games": 8,
-            "positionRank": "RB16"
+            "ppg": 10.4,
+            "total": 94.0,
+            "games": 9,
+            "positionRank": "K4"
           },
           "finish": {
-            "ppg": 16.2,
-            "total": 162.5,
-            "games": 10,
-            "positionRank": "RB9"
+            "ppg": 10.5,
+            "total": 94.6,
+            "games": 9,
+            "positionRank": "K4"
           }
         }
       }
@@ -8142,13 +7973,13 @@ window.DRAFT_DATA = {
       "name": "Sam LaPorta",
       "position": "TE",
       "team": "DET",
-      "boardRank": 69,
-      "espnRank": 69,
+      "boardRank": 68,
+      "espnRank": 68,
       "draftRank": 89.0,
-      "adp": 86.37,
+      "adp": 85.31,
       "positionRank": "TE8",
       "auctionValue": 4.0,
-      "percentOwned": 95.19,
+      "percentOwned": 95.21,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "650006",
@@ -8247,17 +8078,203 @@ window.DRAFT_DATA = {
       }
     },
     {
+      "id": 4239996,
+      "name": "Travis Etienne Jr.",
+      "position": "RB",
+      "team": "NO",
+      "boardRank": 69,
+      "espnRank": 69,
+      "draftRank": 35.0,
+      "adp": 86.12,
+      "positionRank": "RB25",
+      "auctionValue": 22.0,
+      "percentOwned": 85.29,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/travis-etienne/",
+        "available": true,
+        "fetchedAt": "2026-11-14T19:57:37.4639686Z",
+        "items": [
+          {
+            "injury": "Hamstring Injury",
+            "period": "Week 3 (2026)",
+            "week": "Week 3",
+            "season": 2026,
+            "severity": "medium",
+            "severityColor": "#feea5e",
+            "gamesMissed": 4,
+            "injuryReports": 0
+          },
+          {
+            "injury": "Hamstring Strain",
+            "period": "Week 6 (2024)",
+            "week": "Week 6",
+            "season": 2024,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 2,
+            "injuryReports": 2
+          },
+          {
+            "injury": "Shoulder Injury",
+            "period": "Week 4 (2024)",
+            "week": "Week 4",
+            "season": 2024,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 2
+          },
+          {
+            "injury": "Bruised Ribs",
+            "period": "Week 12 (2023)",
+            "week": "Week 12",
+            "season": 2023,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 1
+          },
+          {
+            "injury": "Foot sprain",
+            "period": "Week 12 (2022)",
+            "week": "Week 12",
+            "season": 2022,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 1
+          },
+          {
+            "injury": "Mid-foot (Lisfranc) injury",
+            "period": "Preseason (2021)",
+            "week": "Preseason",
+            "season": 2021,
+            "severity": "high",
+            "severityColor": "#F35757",
+            "gamesMissed": 17,
+            "injuryReports": 17
+          }
+        ]
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
+          "overallRank": 91,
+          "positionRank": "RB31",
+          "average": 91.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 13.5,
+            "total": 107.9,
+            "games": 8,
+            "positionRank": "RB16"
+          },
+          "finish": {
+            "ppg": 16.2,
+            "total": 162.5,
+            "games": 10,
+            "positionRank": "RB9"
+          }
+        }
+      }
+    },
+    {
+      "id": 5083076,
+      "name": "Harold Fannin Jr.",
+      "position": "TE",
+      "team": "CLE",
+      "boardRank": 70,
+      "espnRank": 70,
+      "draftRank": 76.0,
+      "adp": 87.39,
+      "positionRank": "TE9",
+      "auctionValue": 6.0,
+      "percentOwned": 91.9,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "649981",
+        "status": "Active",
+        "date": "2026-11-26T22:24Z",
+        "headline": "Fannin (groin) was listed as a full practice participant on Thursday's injury report, Sam Warren of The Athletic reports.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/5083076/harold-fannin-jr",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/harold-fannin/",
+        "available": true,
+        "fetchedAt": "2026-11-25T23:40:15.6577212Z",
+        "items": [
+          {
+            "injury": "Groin Strain",
+            "period": "Week 16 (2025)",
+            "week": "Week 16",
+            "season": 2025,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 1,
+            "injuryReports": 2
+          },
+          {
+            "injury": "Hamstring Strain",
+            "period": "Week 9 (2025)",
+            "week": "Week 9",
+            "season": 2025,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 1
+          }
+        ]
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/te?season=2025",
+          "overallRank": 257,
+          "positionRank": "TE30",
+          "average": 257.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 10.7,
+            "total": 85.8,
+            "games": 8,
+            "positionRank": "TE11"
+          },
+          "finish": {
+            "ppg": 11.2,
+            "total": 100.6,
+            "games": 9,
+            "positionRank": "TE9"
+          }
+        }
+      }
+    },
+    {
       "id": 4569987,
       "name": "Jaylen Warren",
       "position": "RB",
       "team": "PIT",
-      "boardRank": 70,
-      "espnRank": 70,
+      "boardRank": 71,
+      "espnRank": 71,
       "draftRank": 88.0,
-      "adp": 86.47,
+      "adp": 87.63,
       "positionRank": "RB26",
       "auctionValue": 5.0,
-      "percentOwned": 95.86,
+      "percentOwned": 95.88,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "650190",
@@ -8346,85 +8363,6 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 5083076,
-      "name": "Harold Fannin Jr.",
-      "position": "TE",
-      "team": "CLE",
-      "boardRank": 71,
-      "espnRank": 71,
-      "draftRank": 76.0,
-      "adp": 87.66,
-      "positionRank": "TE9",
-      "auctionValue": 6.0,
-      "percentOwned": 91.3,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649981",
-        "status": "Active",
-        "date": "2026-11-26T22:24Z",
-        "headline": "Fannin (groin) was listed as a full practice participant on Thursday's injury report, Sam Warren of The Athletic reports.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/5083076/harold-fannin-jr",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/harold-fannin/",
-        "available": true,
-        "fetchedAt": "2026-11-25T23:40:15.6577212Z",
-        "items": [
-          {
-            "injury": "Groin Strain",
-            "period": "Week 16 (2025)",
-            "week": "Week 16",
-            "season": 2025,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 1,
-            "injuryReports": 2
-          },
-          {
-            "injury": "Hamstring Strain",
-            "period": "Week 9 (2025)",
-            "week": "Week 9",
-            "season": 2025,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 1
-          }
-        ]
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/te?season=2025",
-          "overallRank": 257,
-          "positionRank": "TE30",
-          "average": 257.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 10.7,
-            "total": 85.8,
-            "games": 8,
-            "positionRank": "TE11"
-          },
-          "finish": {
-            "ppg": 11.2,
-            "total": 100.6,
-            "games": 9,
-            "positionRank": "TE9"
-          }
-        }
-      }
-    },
-    {
       "id": 16800,
       "name": "Davante Adams",
       "position": "WR",
@@ -8432,10 +8370,10 @@ window.DRAFT_DATA = {
       "boardRank": 72,
       "espnRank": 72,
       "draftRank": 45.0,
-      "adp": 91.62,
+      "adp": 92.12,
       "positionRank": "WR27",
       "auctionValue": 17.0,
-      "percentOwned": 90.31,
+      "percentOwned": 90.32,
       "injuryStatus": "INJURY_RESERVE",
       "injuryReport": {
         "id": "650289",
@@ -8454,7 +8392,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/davante-adams/",
         "available": true,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
         "items": [
           {
             "injury": "Knee Injury",
@@ -8701,10 +8639,10 @@ window.DRAFT_DATA = {
       "boardRank": 73,
       "espnRank": 73,
       "draftRank": 238.0,
-      "adp": 93.56,
+      "adp": 92.78,
       "positionRank": "D/ST1",
       "auctionValue": 1.0,
-      "percentOwned": 85.43,
+      "percentOwned": 85.05,
       "injuryStatus": null,
       "injuryReport": null,
       "injuryHistory": null,
@@ -8741,17 +8679,29 @@ window.DRAFT_DATA = {
       "boardRank": 74,
       "espnRank": 74,
       "draftRank": 275.0,
-      "adp": 93.6,
+      "adp": 93.33,
       "positionRank": "K2",
       "auctionValue": 1.0,
-      "percentOwned": 91.21,
+      "percentOwned": 91.35,
       "injuryStatus": "ACTIVE",
-      "injuryReport": null,
+      "injuryReport": {
+        "id": "650402",
+        "status": "Active",
+        "date": "2026-11-29T16:56Z",
+        "headline": "Little (illness) is active for Sunday's game against the Titans.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4686361/cam-little",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/cam-little/",
         "available": false,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
         "error": "History unavailable",
         "items": []
       },
@@ -8788,10 +8738,10 @@ window.DRAFT_DATA = {
       "boardRank": 75,
       "espnRank": 75,
       "draftRank": 233.0,
-      "adp": 95.25,
+      "adp": 96.01,
       "positionRank": "D/ST2",
       "auctionValue": 1.0,
-      "percentOwned": 90.3,
+      "percentOwned": 90.09,
       "injuryStatus": null,
       "injuryReport": null,
       "injuryHistory": null,
@@ -8821,71 +8771,19 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": -16016,
-      "name": "Vikings D/ST",
-      "position": "D/ST",
-      "team": "MIN",
-      "boardRank": 76,
-      "espnRank": 76,
-      "draftRank": 428.0,
-      "adp": 95.52,
-      "positionRank": "D/ST3",
-      "auctionValue": 0.0,
-      "percentOwned": 88.85,
-      "injuryStatus": null,
-      "injuryReport": null,
-      "injuryHistory": null,
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/dst?season=2025",
-          "overallRank": 157,
-          "positionRank": "D/ST7",
-          "average": 157.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 7.1,
-            "total": 57.0,
-            "games": 8,
-            "positionRank": "D/ST11"
-          },
-          "finish": {
-            "ppg": 8.3,
-            "total": 83.0,
-            "games": 10,
-            "positionRank": "D/ST8"
-          }
-        }
-      }
-    },
-    {
       "id": 4612826,
       "name": "Ladd McConkey",
       "position": "WR",
       "team": "LAC",
-      "boardRank": 77,
-      "espnRank": 77,
+      "boardRank": 76,
+      "espnRank": 76,
       "draftRank": 41.0,
-      "adp": 96.4,
+      "adp": 96.19,
       "positionRank": "WR28",
       "auctionValue": 20.0,
-      "percentOwned": 85.5,
+      "percentOwned": 85.54,
       "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649253",
-        "status": "Active",
-        "date": "2026-11-23T01:20Z",
-        "headline": "McConkey caught five of eight targets for 37 yards and two touchdowns in Sunday's 27-24 loss to the Jets.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4612826/ladd-mcconkey",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
+      "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/ladd-mcconkey/",
@@ -9000,6 +8898,46 @@ window.DRAFT_DATA = {
       }
     },
     {
+      "id": -16016,
+      "name": "Vikings D/ST",
+      "position": "D/ST",
+      "team": "MIN",
+      "boardRank": 77,
+      "espnRank": 77,
+      "draftRank": 428.0,
+      "adp": 96.25,
+      "positionRank": "D/ST3",
+      "auctionValue": 0.0,
+      "percentOwned": 88.91,
+      "injuryStatus": null,
+      "injuryReport": null,
+      "injuryHistory": null,
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/dst?season=2025",
+          "overallRank": 157,
+          "positionRank": "D/ST7",
+          "average": 157.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 7.1,
+            "total": 57.0,
+            "games": 8,
+            "positionRank": "D/ST11"
+          },
+          "finish": {
+            "ppg": 8.3,
+            "total": 83.0,
+            "games": 10,
+            "positionRank": "D/ST8"
+          }
+        }
+      }
+    },
+    {
       "id": 4431452,
       "name": "Drake Maye",
       "position": "QB",
@@ -9007,16 +8945,16 @@ window.DRAFT_DATA = {
       "boardRank": 78,
       "espnRank": 78,
       "draftRank": 58.0,
-      "adp": 98.87,
+      "adp": 99.41,
       "positionRank": "QB10",
       "auctionValue": 10.0,
-      "percentOwned": 71.88,
+      "percentOwned": 70.8,
       "injuryStatus": "OUT",
       "injuryReport": {
-        "id": "649376",
+        "id": "-2086413",
         "status": "Out",
-        "date": "2026-11-23T20:26Z",
-        "headline": "For now, Maye -- who suffered a fractured right fibula during a Week 10 loss to the Lions -- remains on the Patriots' 53-man...",
+        "date": "2026-11-29T19:42Z",
+        "headline": "inactive",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4431452/drake-maye",
         "type": "Lower Leg",
@@ -9029,7 +8967,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/drake-maye/",
         "available": true,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
         "items": [
           {
             "injury": "Ankle Injury",
@@ -9096,10 +9034,10 @@ window.DRAFT_DATA = {
       "boardRank": 79,
       "espnRank": 79,
       "draftRank": 55.0,
-      "adp": 102.83,
+      "adp": 101.39,
       "positionRank": "WR29",
       "auctionValue": 10.0,
-      "percentOwned": 87.28,
+      "percentOwned": 87.3,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "650016",
@@ -9178,17 +9116,75 @@ window.DRAFT_DATA = {
       }
     },
     {
+      "id": 4429096,
+      "name": "Blake Corum",
+      "position": "RB",
+      "team": "LAR",
+      "boardRank": 80,
+      "espnRank": 80,
+      "draftRank": 135.0,
+      "adp": 102.26,
+      "positionRank": "RB27",
+      "auctionValue": 2.0,
+      "percentOwned": 84.19,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "649901",
+        "status": "Active",
+        "date": "2026-11-26T04:53Z",
+        "headline": "Corum rushed 32 times for 184 yards and a touchdown and brought in two of three targets for 21 yards in the Rams' 26-13...",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4429096/blake-corum",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/blake-corum/",
+        "available": true,
+        "fetchedAt": "2026-08-02T01:57:39.0878476Z",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
+          "overallRank": 209,
+          "positionRank": "RB64",
+          "average": 209.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 4.6,
+            "total": 36.6,
+            "games": 8,
+            "positionRank": "RB54"
+          },
+          "finish": {
+            "ppg": 9.1,
+            "total": 91.4,
+            "games": 10,
+            "positionRank": "RB30"
+          }
+        }
+      }
+    },
+    {
       "id": 4372016,
       "name": "Jaylen Waddle",
       "position": "WR",
       "team": "DEN",
-      "boardRank": 80,
-      "espnRank": 80,
+      "boardRank": 81,
+      "espnRank": 81,
       "draftRank": 49.0,
-      "adp": 103.55,
+      "adp": 103.94,
       "positionRank": "WR30",
       "auctionValue": 14.0,
-      "percentOwned": 84.75,
+      "percentOwned": 84.76,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "650174",
@@ -9387,64 +9383,6 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4429096,
-      "name": "Blake Corum",
-      "position": "RB",
-      "team": "LAR",
-      "boardRank": 81,
-      "espnRank": 81,
-      "draftRank": 135.0,
-      "adp": 104.65,
-      "positionRank": "RB27",
-      "auctionValue": 2.0,
-      "percentOwned": 84.15,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649901",
-        "status": "Active",
-        "date": "2026-11-26T04:53Z",
-        "headline": "Corum rushed 32 times for 184 yards and a touchdown and brought in two of three targets for 21 yards in the Rams' 26-13...",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4429096/blake-corum",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/blake-corum/",
-        "available": true,
-        "fetchedAt": "2026-08-02T01:57:39.0878476Z",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
-          "overallRank": 209,
-          "positionRank": "RB64",
-          "average": 209.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 4.6,
-            "total": 36.6,
-            "games": 8,
-            "positionRank": "RB54"
-          },
-          "finish": {
-            "ppg": 9.1,
-            "total": 91.4,
-            "games": 10,
-            "positionRank": "RB30"
-          }
-        }
-      }
-    },
-    {
       "id": -16007,
       "name": "Broncos D/ST",
       "position": "D/ST",
@@ -9452,10 +9390,10 @@ window.DRAFT_DATA = {
       "boardRank": 82,
       "espnRank": 82,
       "draftRank": 234.0,
-      "adp": 104.97,
+      "adp": 105.09,
       "positionRank": "D/ST4",
       "auctionValue": 1.0,
-      "percentOwned": 84.18,
+      "percentOwned": 84.19,
       "injuryStatus": null,
       "injuryReport": null,
       "injuryHistory": null,
@@ -9492,16 +9430,16 @@ window.DRAFT_DATA = {
       "boardRank": 83,
       "espnRank": 83,
       "draftRank": 67.0,
-      "adp": 105.42,
+      "adp": 105.21,
       "positionRank": "WR31",
       "auctionValue": 8.0,
-      "percentOwned": 85.81,
+      "percentOwned": 85.78,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
-        "id": "649203",
+        "id": "650511",
         "status": "Active",
-        "date": "2026-11-22T23:27Z",
-        "headline": "Tate brought in two of five targets for 58 yards and a touchdown in the Titans' 51-30 loss to the Cowboys on Sunday.",
+        "date": "2026-11-29T21:43Z",
+        "headline": "Tate brought in eight of nine targets for 141 yards in the Titans' 37-20 loss to the Jaguars on Sunday.",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4871023/carnell-tate",
         "type": null,
@@ -9548,196 +9486,17 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4035538,
-      "name": "David Montgomery",
-      "position": "RB",
-      "team": "HOU",
-      "boardRank": 84,
-      "espnRank": 84,
-      "draftRank": 60.0,
-      "adp": 108.25,
-      "positionRank": "RB28",
-      "auctionValue": 10.0,
-      "percentOwned": 86.39,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "650151",
-        "status": "Active",
-        "date": "2026-11-27T22:16Z",
-        "headline": "Montgomery operated as the Texans' RB1 against the Colts in Week 11, but he could see a dip in touches due to the impending...",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4035538/david-montgomery",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/david-montgomery/",
-        "available": true,
-        "fetchedAt": "2026-11-16T23:45:39.3561965Z",
-        "items": [
-          {
-            "injury": "Groin Injury",
-            "period": "Week 5 (2026)",
-            "week": "Week 5",
-            "season": 2026,
-            "severity": "medium",
-            "severityColor": "#feea5e",
-            "gamesMissed": 2,
-            "injuryReports": 2
-          },
-          {
-            "injury": "Knee Injury",
-            "period": "Week 16 (2025)",
-            "week": "Week 16",
-            "season": 2025,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 1
-          },
-          {
-            "injury": "Knee Injury",
-            "period": "Week 15 (2024)",
-            "week": "Week 15",
-            "season": 2024,
-            "severity": "medium",
-            "severityColor": "#feea5e",
-            "gamesMissed": 3,
-            "injuryReports": 3
-          },
-          {
-            "injury": "Shoulder Injury",
-            "period": "Week 13 (2024)",
-            "week": "Week 13",
-            "season": 2024,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 1
-          },
-          {
-            "injury": "Bruised Foot",
-            "period": "Week 12 (2023)",
-            "week": "Week 12",
-            "season": 2023,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 1
-          },
-          {
-            "injury": "Bruised Ribs/ Knee Soreness",
-            "period": "Week 7 (2023)",
-            "week": "Week 7",
-            "season": 2023,
-            "severity": "medium",
-            "severityColor": "#feea5e",
-            "gamesMissed": 2,
-            "injuryReports": 3
-          },
-          {
-            "injury": "Ankle sprain",
-            "period": "Week 3 (2022)",
-            "week": "Week 3",
-            "season": 2022,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 1,
-            "injuryReports": 2
-          },
-          {
-            "injury": "Knee sprain",
-            "period": "Week 3 (2022)",
-            "week": "Week 3",
-            "season": 2022,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 0
-          },
-          {
-            "injury": "Knee hyperextension sprain",
-            "period": "Week 4 (2021)",
-            "week": "Week 4",
-            "season": 2021,
-            "severity": "medium",
-            "severityColor": "#feea5e",
-            "gamesMissed": 4,
-            "injuryReports": 4
-          },
-          {
-            "injury": "Concussion",
-            "period": "Week 9 (2020)",
-            "week": "Week 9",
-            "season": 2020,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 1,
-            "injuryReports": 2
-          },
-          {
-            "injury": "Groin strain",
-            "period": "Preseason (2020)",
-            "week": "Preseason",
-            "season": 2020,
-            "severity": "medium",
-            "severityColor": "#feea5e",
-            "gamesMissed": 0,
-            "injuryReports": 1
-          },
-          {
-            "injury": "Ankle sprain",
-            "period": "Week 11 (2019)",
-            "week": "Week 11",
-            "season": 2019,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 1
-          }
-        ]
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
-          "overallRank": 58,
-          "positionRank": "RB24",
-          "average": 58.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 11.9,
-            "total": 95.2,
-            "games": 8,
-            "positionRank": "RB21"
-          },
-          "finish": {
-            "ppg": 8.3,
-            "total": 82.7,
-            "games": 10,
-            "positionRank": "RB34"
-          }
-        }
-      }
-    },
-    {
       "id": 2976212,
       "name": "Stefon Diggs",
       "position": "WR",
       "team": "WSH",
-      "boardRank": 85,
-      "espnRank": 85,
+      "boardRank": 84,
+      "espnRank": 84,
       "draftRank": 107.0,
-      "adp": 108.28,
+      "adp": 108.96,
       "positionRank": "WR32",
       "auctionValue": 3.0,
-      "percentOwned": 88.7,
+      "percentOwned": 88.78,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "649954",
@@ -9916,31 +9675,238 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4360248,
-      "name": "Kyle Pitts Sr.",
-      "position": "TE",
-      "team": "ATL",
-      "boardRank": 86,
-      "espnRank": 86,
-      "draftRank": 77.0,
-      "adp": 111.46,
-      "positionRank": "TE10",
-      "auctionValue": 6.0,
-      "percentOwned": 73.11,
+      "id": 4035538,
+      "name": "David Montgomery",
+      "position": "RB",
+      "team": "HOU",
+      "boardRank": 85,
+      "espnRank": 85,
+      "draftRank": 60.0,
+      "adp": 109.2,
+      "positionRank": "RB28",
+      "auctionValue": 10.0,
+      "percentOwned": 86.25,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
-        "id": "648001",
+        "id": "650151",
         "status": "Active",
-        "date": "2026-11-15T23:02Z",
-        "headline": "Pitts brought in four of five targets for 50 yards in the Falcons' 35-13 loss to the Chiefs on Sunday. He also lost a...",
+        "date": "2026-11-27T22:16Z",
+        "headline": "Montgomery operated as the Texans' RB1 against the Colts in Week 11, but he could see a dip in touches due to the impending...",
         "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4360248/kyle-pitts-sr",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4035538/david-montgomery",
         "type": null,
         "location": null,
         "detail": null,
         "side": null,
         "returnDate": null
       },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/david-montgomery/",
+        "available": true,
+        "fetchedAt": "2026-11-16T23:45:39.3561965Z",
+        "items": [
+          {
+            "injury": "Groin Injury",
+            "period": "Week 5 (2026)",
+            "week": "Week 5",
+            "season": 2026,
+            "severity": "medium",
+            "severityColor": "#feea5e",
+            "gamesMissed": 2,
+            "injuryReports": 2
+          },
+          {
+            "injury": "Knee Injury",
+            "period": "Week 16 (2025)",
+            "week": "Week 16",
+            "season": 2025,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 1
+          },
+          {
+            "injury": "Knee Injury",
+            "period": "Week 15 (2024)",
+            "week": "Week 15",
+            "season": 2024,
+            "severity": "medium",
+            "severityColor": "#feea5e",
+            "gamesMissed": 3,
+            "injuryReports": 3
+          },
+          {
+            "injury": "Shoulder Injury",
+            "period": "Week 13 (2024)",
+            "week": "Week 13",
+            "season": 2024,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 1
+          },
+          {
+            "injury": "Bruised Foot",
+            "period": "Week 12 (2023)",
+            "week": "Week 12",
+            "season": 2023,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 1
+          },
+          {
+            "injury": "Bruised Ribs/ Knee Soreness",
+            "period": "Week 7 (2023)",
+            "week": "Week 7",
+            "season": 2023,
+            "severity": "medium",
+            "severityColor": "#feea5e",
+            "gamesMissed": 2,
+            "injuryReports": 3
+          },
+          {
+            "injury": "Ankle sprain",
+            "period": "Week 3 (2022)",
+            "week": "Week 3",
+            "season": 2022,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 1,
+            "injuryReports": 2
+          },
+          {
+            "injury": "Knee sprain",
+            "period": "Week 3 (2022)",
+            "week": "Week 3",
+            "season": 2022,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 0
+          },
+          {
+            "injury": "Knee hyperextension sprain",
+            "period": "Week 4 (2021)",
+            "week": "Week 4",
+            "season": 2021,
+            "severity": "medium",
+            "severityColor": "#feea5e",
+            "gamesMissed": 4,
+            "injuryReports": 4
+          },
+          {
+            "injury": "Concussion",
+            "period": "Week 9 (2020)",
+            "week": "Week 9",
+            "season": 2020,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 1,
+            "injuryReports": 2
+          },
+          {
+            "injury": "Groin strain",
+            "period": "Preseason (2020)",
+            "week": "Preseason",
+            "season": 2020,
+            "severity": "medium",
+            "severityColor": "#feea5e",
+            "gamesMissed": 0,
+            "injuryReports": 1
+          },
+          {
+            "injury": "Ankle sprain",
+            "period": "Week 11 (2019)",
+            "week": "Week 11",
+            "season": 2019,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 1
+          }
+        ]
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
+          "overallRank": 58,
+          "positionRank": "RB24",
+          "average": 58.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 11.9,
+            "total": 95.2,
+            "games": 8,
+            "positionRank": "RB21"
+          },
+          "finish": {
+            "ppg": 8.3,
+            "total": 82.7,
+            "games": 10,
+            "positionRank": "RB34"
+          }
+        }
+      }
+    },
+    {
+      "id": -16023,
+      "name": "Steelers D/ST",
+      "position": "D/ST",
+      "team": "PIT",
+      "boardRank": 86,
+      "espnRank": 86,
+      "draftRank": 235.0,
+      "adp": 111.38,
+      "positionRank": "D/ST5",
+      "auctionValue": 1.0,
+      "percentOwned": 85.38,
+      "injuryStatus": null,
+      "injuryReport": null,
+      "injuryHistory": null,
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/dst?season=2025",
+          "overallRank": 140,
+          "positionRank": "D/ST4",
+          "average": 140.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 5.5,
+            "total": 44.0,
+            "games": 8,
+            "positionRank": "D/ST20"
+          },
+          "finish": {
+            "ppg": 8.5,
+            "total": 85.0,
+            "games": 10,
+            "positionRank": "D/ST7"
+          }
+        }
+      }
+    },
+    {
+      "id": 4360248,
+      "name": "Kyle Pitts Sr.",
+      "position": "TE",
+      "team": "ATL",
+      "boardRank": 87,
+      "espnRank": 87,
+      "draftRank": 77.0,
+      "adp": 112.09,
+      "positionRank": "TE10",
+      "auctionValue": 6.0,
+      "percentOwned": 73.07,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/kyle-pitts/",
@@ -10025,48 +9991,6 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4832955,
-      "name": "Emmett Johnson",
-      "position": "RB",
-      "team": "KC",
-      "boardRank": 87,
-      "espnRank": 87,
-      "draftRank": 345.0,
-      "adp": 111.53,
-      "positionRank": "RB29",
-      "auctionValue": 0.0,
-      "percentOwned": 92.73,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "650068",
-        "status": "Active",
-        "date": "2026-11-27T05:04Z",
-        "headline": "Johnson rushed 17 times for 72 yards and a touchdown and brought in all four targets for 24 yards in the Chiefs' 13-10 loss...",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4832955/emmett-johnson",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/emmett-johnson/",
-        "available": true,
-        "fetchedAt": "2026-09-27T18:29:12.1470236Z",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": null,
-          "finish": null
-        }
-      }
-    },
-    {
       "id": 3121422,
       "name": "Terry McLaurin",
       "position": "WR",
@@ -10074,17 +9998,17 @@ window.DRAFT_DATA = {
       "boardRank": 88,
       "espnRank": 88,
       "draftRank": 51.0,
-      "adp": 111.8,
+      "adp": 112.14,
       "positionRank": "WR33",
       "auctionValue": 13.0,
-      "percentOwned": 29.03,
+      "percentOwned": 28.84,
       "injuryStatus": "INJURY_RESERVE",
       "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/terry-mclaurin/",
         "available": true,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
         "items": [
           {
             "injury": "Knee Injury",
@@ -10214,17 +10138,59 @@ window.DRAFT_DATA = {
       }
     },
     {
+      "id": 4832955,
+      "name": "Emmett Johnson",
+      "position": "RB",
+      "team": "KC",
+      "boardRank": 89,
+      "espnRank": 89,
+      "draftRank": 345.0,
+      "adp": 113.01,
+      "positionRank": "RB29",
+      "auctionValue": 0.0,
+      "percentOwned": 92.75,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "650068",
+        "status": "Active",
+        "date": "2026-11-27T05:04Z",
+        "headline": "Johnson rushed 17 times for 72 yards and a touchdown and brought in all four targets for 24 yards in the Chiefs' 13-10 loss...",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4832955/emmett-johnson",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/emmett-johnson/",
+        "available": true,
+        "fetchedAt": "2026-09-27T18:29:12.1470236Z",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": null,
+          "finish": null
+        }
+      }
+    },
+    {
       "id": 4572680,
       "name": "Tucker Kraft",
       "position": "TE",
       "team": "GB",
-      "boardRank": 89,
-      "espnRank": 89,
+      "boardRank": 90,
+      "espnRank": 90,
       "draftRank": 109.0,
-      "adp": 113.02,
+      "adp": 113.37,
       "positionRank": "TE11",
       "auctionValue": 3.0,
-      "percentOwned": 87.24,
+      "percentOwned": 87.26,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "649903",
@@ -10327,10 +10293,10 @@ window.DRAFT_DATA = {
       "name": "Jalen Hurts",
       "position": "QB",
       "team": "PHI",
-      "boardRank": 90,
-      "espnRank": 90,
+      "boardRank": 91,
+      "espnRank": 91,
       "draftRank": 73.0,
-      "adp": 113.58,
+      "adp": 113.83,
       "positionRank": "QB11",
       "auctionValue": 7.0,
       "percentOwned": 25.29,
@@ -10340,7 +10306,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/jalen-hurts/",
         "available": true,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
         "items": [
           {
             "injury": "Blood Clot",
@@ -10440,41 +10406,88 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": -16023,
-      "name": "Steelers D/ST",
-      "position": "D/ST",
-      "team": "PIT",
-      "boardRank": 91,
-      "espnRank": 91,
-      "draftRank": 235.0,
-      "adp": 114.09,
-      "positionRank": "D/ST5",
-      "auctionValue": 1.0,
-      "percentOwned": 85.37,
-      "injuryStatus": null,
+      "id": 4432577,
+      "name": "C.J. Stroud",
+      "position": "QB",
+      "team": "HOU",
+      "boardRank": 92,
+      "espnRank": 92,
+      "draftRank": 296.0,
+      "adp": 115.93,
+      "positionRank": "QB12",
+      "auctionValue": 0.0,
+      "percentOwned": 89.68,
+      "injuryStatus": "ACTIVE",
       "injuryReport": null,
-      "injuryHistory": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/cj-stroud/",
+        "available": true,
+        "fetchedAt": "2026-08-02T01:57:39.0878476Z",
+        "items": [
+          {
+            "injury": "Concussion",
+            "period": "Week 9 (2025)",
+            "week": "Week 9",
+            "season": 2025,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 3,
+            "injuryReports": 3
+          },
+          {
+            "injury": "Concussion",
+            "period": "Week 14 (2023)",
+            "week": "Week 14",
+            "season": 2023,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 2,
+            "injuryReports": 3
+          },
+          {
+            "injury": "Thigh Bruise",
+            "period": "Week 12 (2023)",
+            "week": "Week 12",
+            "season": 2023,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 1
+          },
+          {
+            "injury": "Undisclosed injury",
+            "period": "Week 2 (2023)",
+            "week": "Week 2",
+            "season": 2023,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 1
+          }
+        ]
+      },
       "previousSeason": {
         "season": 2025,
         "adp": {
           "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/dst?season=2025",
-          "overallRank": 140,
-          "positionRank": "D/ST4",
-          "average": 140.0
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/qb?season=2025",
+          "overallRank": 131,
+          "positionRank": "QB17",
+          "average": 131.0
         },
         "splits": {
           "start": {
-            "ppg": 5.5,
-            "total": 44.0,
+            "ppg": 15.1,
+            "total": 121.0,
             "games": 8,
-            "positionRank": "D/ST20"
+            "positionRank": "QB17"
           },
           "finish": {
-            "ppg": 8.5,
-            "total": 85.0,
+            "ppg": 9.2,
+            "total": 91.9,
             "games": 10,
-            "positionRank": "D/ST7"
+            "positionRank": "QB28"
           }
         }
       }
@@ -10484,19 +10497,19 @@ window.DRAFT_DATA = {
       "name": "Josh Jacobs",
       "position": "RB",
       "team": "GB",
-      "boardRank": 92,
-      "espnRank": 92,
+      "boardRank": 93,
+      "espnRank": 93,
       "draftRank": 92.0,
-      "adp": 115.58,
+      "adp": 116.0,
       "positionRank": "RB30",
       "auctionValue": 4.0,
-      "percentOwned": 89.74,
+      "percentOwned": 89.76,
       "injuryStatus": "OUT",
       "injuryReport": {
-        "id": "649794",
+        "id": "650381",
         "status": "Out",
-        "date": "2026-11-25T23:53Z",
-        "headline": "Jacobs (finger) is listed as inactive Wednesday at the Rams, Tom Pelissero of Netflix reports.",
+        "date": "2026-11-29T16:02Z",
+        "headline": "Jacobs (finger) \"is expected to play\" next Sunday in New Orleans, Ian Rapoport of NFL Network reports.",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4047365/josh-jacobs",
         "type": "Finger",
@@ -10509,7 +10522,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/josh-jacobs/",
         "available": true,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
         "items": [
           {
             "injury": "Finger Injury",
@@ -10719,105 +10732,6 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4432577,
-      "name": "C.J. Stroud",
-      "position": "QB",
-      "team": "HOU",
-      "boardRank": 93,
-      "espnRank": 93,
-      "draftRank": 296.0,
-      "adp": 115.97,
-      "positionRank": "QB12",
-      "auctionValue": 0.0,
-      "percentOwned": 89.35,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "648763",
-        "status": "Active",
-        "date": "2026-11-20T04:52Z",
-        "headline": "Stroud completed 21 of 26 passes for 194 yards with three touchdowns and one interception and rushed six times for 27 yards in the...",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4432577/cj-stroud",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/cj-stroud/",
-        "available": true,
-        "fetchedAt": "2026-08-02T01:57:39.0878476Z",
-        "items": [
-          {
-            "injury": "Concussion",
-            "period": "Week 9 (2025)",
-            "week": "Week 9",
-            "season": 2025,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 3,
-            "injuryReports": 3
-          },
-          {
-            "injury": "Concussion",
-            "period": "Week 14 (2023)",
-            "week": "Week 14",
-            "season": 2023,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 2,
-            "injuryReports": 3
-          },
-          {
-            "injury": "Thigh Bruise",
-            "period": "Week 12 (2023)",
-            "week": "Week 12",
-            "season": 2023,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 1
-          },
-          {
-            "injury": "Undisclosed injury",
-            "period": "Week 2 (2023)",
-            "week": "Week 2",
-            "season": 2023,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 1
-          }
-        ]
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/qb?season=2025",
-          "overallRank": 131,
-          "positionRank": "QB17",
-          "average": 131.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 15.1,
-            "total": 121.0,
-            "games": 8,
-            "positionRank": "QB17"
-          },
-          "finish": {
-            "ppg": 9.2,
-            "total": 91.9,
-            "games": 10,
-            "positionRank": "QB28"
-          }
-        }
-      }
-    },
-    {
       "id": 4569173,
       "name": "Rhamondre Stevenson",
       "position": "RB",
@@ -10825,10 +10739,10 @@ window.DRAFT_DATA = {
       "boardRank": 94,
       "espnRank": 94,
       "draftRank": 72.0,
-      "adp": 117.33,
+      "adp": 117.87,
       "positionRank": "RB31",
       "auctionValue": 7.0,
-      "percentOwned": 89.11,
+      "percentOwned": 89.02,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "649929",
@@ -10974,24 +10888,12 @@ window.DRAFT_DATA = {
       "boardRank": 95,
       "espnRank": 95,
       "draftRank": 62.0,
-      "adp": 119.74,
+      "adp": 119.95,
       "positionRank": "RB32",
       "auctionValue": 9.0,
-      "percentOwned": 73.62,
+      "percentOwned": 72.84,
       "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "648061",
-        "status": "Active",
-        "date": "2026-11-16T01:55Z",
-        "headline": "Price posted nine carries for 36 yards and one touchdown and gathered in his only target for eight yards during Sunday's 21-13 victory at...",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4685512/jadarian-price",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
+      "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/jadarian-price/",
@@ -11020,17 +10922,126 @@ window.DRAFT_DATA = {
       }
     },
     {
+      "id": 3046779,
+      "name": "Jared Goff",
+      "position": "QB",
+      "team": "DET",
+      "boardRank": 96,
+      "espnRank": 96,
+      "draftRank": 159.0,
+      "adp": 120.47,
+      "positionRank": "QB13",
+      "auctionValue": 1.0,
+      "percentOwned": 88.55,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "650002",
+        "status": "Active",
+        "date": "2026-11-26T23:08Z",
+        "headline": "Goff completed 25 of 36 passes for 313 yards and one touchdown with one interception in Thursday's 39-35 loss to the Bears. He added...",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/3046779/jared-goff",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/jared-goff/",
+        "available": true,
+        "fetchedAt": "2026-08-02T01:57:39.0878476Z",
+        "items": [
+          {
+            "injury": "Ankle Injury",
+            "period": "Week 8 (2024)",
+            "week": "Week 8",
+            "season": 2024,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 1
+          },
+          {
+            "injury": "Knee injury",
+            "period": "Week 16 (2021)",
+            "week": "Week 16",
+            "season": 2021,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 2,
+            "injuryReports": 2
+          },
+          {
+            "injury": "Oblique strain",
+            "period": "Week 10 (2021)",
+            "week": "Week 10",
+            "season": 2021,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 1,
+            "injuryReports": 2
+          },
+          {
+            "injury": "Right thumb fracture & dislocation",
+            "period": "Week 16 (2020)",
+            "week": "Week 16",
+            "season": 2020,
+            "severity": "medium",
+            "severityColor": "#feea5e",
+            "gamesMissed": 1,
+            "injuryReports": 2
+          },
+          {
+            "injury": "Coccyx bone contusion",
+            "period": "Preseason (2016)",
+            "week": "Preseason",
+            "season": 2016,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 0
+          }
+        ]
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/qb?season=2025",
+          "overallRank": 106,
+          "positionRank": "QB12",
+          "average": 106.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 17.1,
+            "total": 136.9,
+            "games": 8,
+            "positionRank": "QB14"
+          },
+          "finish": {
+            "ppg": 18.0,
+            "total": 179.5,
+            "games": 10,
+            "positionRank": "QB7"
+          }
+        }
+      }
+    },
+    {
       "id": 4036378,
       "name": "Jordan Love",
       "position": "QB",
       "team": "GB",
-      "boardRank": 96,
-      "espnRank": 96,
+      "boardRank": 97,
+      "espnRank": 97,
       "draftRank": 200.0,
-      "adp": 120.41,
-      "positionRank": "QB13",
+      "adp": 121.39,
+      "positionRank": "QB14",
       "auctionValue": 0.0,
-      "percentOwned": 88.46,
+      "percentOwned": 88.48,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "649905",
@@ -11123,13 +11134,13 @@ window.DRAFT_DATA = {
       "name": "DK Metcalf",
       "position": "WR",
       "team": "PIT",
-      "boardRank": 97,
-      "espnRank": 97,
+      "boardRank": 98,
+      "espnRank": 98,
       "draftRank": 78.0,
-      "adp": 121.57,
+      "adp": 121.71,
       "positionRank": "WR34",
       "auctionValue": 6.0,
-      "percentOwned": 84.23,
+      "percentOwned": 84.24,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "650197",
@@ -11268,25 +11279,25 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 3046779,
-      "name": "Jared Goff",
-      "position": "QB",
-      "team": "DET",
-      "boardRank": 98,
-      "espnRank": 98,
-      "draftRank": 159.0,
-      "adp": 122.25,
-      "positionRank": "QB14",
-      "auctionValue": 1.0,
-      "percentOwned": 88.52,
+      "id": 3917232,
+      "name": "Tyler Bass",
+      "position": "K",
+      "team": "BUF",
+      "boardRank": 99,
+      "espnRank": 99,
+      "draftRank": 494.0,
+      "adp": 123.44,
+      "positionRank": "K3",
+      "auctionValue": 0.0,
+      "percentOwned": 86.57,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
-        "id": "650002",
+        "id": "650231",
         "status": "Active",
-        "date": "2026-11-26T23:08Z",
-        "headline": "Goff completed 25 of 36 passes for 313 yards and one touchdown with one interception in Thursday's 39-35 loss to the Bears. He added...",
+        "date": "2026-11-28T01:49Z",
+        "headline": "Bass made both of his field-goal attempts and his lone extra-point try during the Bills' 13-10 win over the Chiefs on Thursday.",
         "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/3046779/jared-goff",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/3917232/tyler-bass",
         "type": null,
         "location": null,
         "detail": null,
@@ -11295,83 +11306,33 @@ window.DRAFT_DATA = {
       },
       "injuryHistory": {
         "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/jared-goff/",
-        "available": true,
-        "fetchedAt": "2026-08-02T01:57:39.0878476Z",
-        "items": [
-          {
-            "injury": "Ankle Injury",
-            "period": "Week 8 (2024)",
-            "week": "Week 8",
-            "season": 2024,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 1
-          },
-          {
-            "injury": "Knee injury",
-            "period": "Week 16 (2021)",
-            "week": "Week 16",
-            "season": 2021,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 2,
-            "injuryReports": 2
-          },
-          {
-            "injury": "Oblique strain",
-            "period": "Week 10 (2021)",
-            "week": "Week 10",
-            "season": 2021,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 1,
-            "injuryReports": 2
-          },
-          {
-            "injury": "Right thumb fracture & dislocation",
-            "period": "Week 16 (2020)",
-            "week": "Week 16",
-            "season": 2020,
-            "severity": "medium",
-            "severityColor": "#feea5e",
-            "gamesMissed": 1,
-            "injuryReports": 2
-          },
-          {
-            "injury": "Coccyx bone contusion",
-            "period": "Preseason (2016)",
-            "week": "Preseason",
-            "season": 2016,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 0
-          }
-        ]
+        "sourceUrl": "https://www.playerprofiler.com/nfl/tyler-bass/",
+        "available": false,
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
+        "error": "History unavailable",
+        "items": []
       },
       "previousSeason": {
         "season": 2025,
         "adp": {
           "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/qb?season=2025",
-          "overallRank": 106,
-          "positionRank": "QB12",
-          "average": 106.0
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/k?season=2025",
+          "overallRank": 237,
+          "positionRank": "K17",
+          "average": 237.0
         },
         "splits": {
           "start": {
-            "ppg": 17.1,
-            "total": 136.9,
+            "ppg": 0.0,
+            "total": 0.0,
             "games": 8,
-            "positionRank": "QB14"
+            "positionRank": "K38"
           },
           "finish": {
-            "ppg": 18.0,
-            "total": 179.5,
+            "ppg": 0.0,
+            "total": 0.0,
             "games": 10,
-            "positionRank": "QB7"
+            "positionRank": "K38"
           }
         }
       }
@@ -11381,20 +11342,20 @@ window.DRAFT_DATA = {
       "name": "TreVeyon Henderson",
       "position": "RB",
       "team": "NE",
-      "boardRank": 99,
-      "espnRank": 99,
+      "boardRank": 100,
+      "espnRank": 100,
       "draftRank": 66.0,
-      "adp": 124.05,
+      "adp": 124.33,
       "positionRank": "RB33",
       "auctionValue": 9.0,
-      "percentOwned": 43.5,
+      "percentOwned": 43.01,
       "injuryStatus": "INJURY_RESERVE",
       "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/treveyon-henderson/",
         "available": true,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
         "items": [
           {
             "injury": "Illness",
@@ -11474,17 +11435,57 @@ window.DRAFT_DATA = {
       }
     },
     {
+      "id": -16025,
+      "name": "49ers D/ST",
+      "position": "D/ST",
+      "team": "SF",
+      "boardRank": 101,
+      "espnRank": 101,
+      "draftRank": 411.0,
+      "adp": 125.96,
+      "positionRank": "D/ST6",
+      "auctionValue": 0.0,
+      "percentOwned": 66.48,
+      "injuryStatus": null,
+      "injuryReport": null,
+      "injuryHistory": null,
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/dst?season=2025",
+          "overallRank": 176,
+          "positionRank": "D/ST9",
+          "average": 176.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 3.6,
+            "total": 32.0,
+            "games": 9,
+            "positionRank": "D/ST24"
+          },
+          "finish": {
+            "ppg": 3.8,
+            "total": 34.0,
+            "games": 9,
+            "positionRank": "D/ST24"
+          }
+        }
+      }
+    },
+    {
       "id": 4362081,
       "name": "Cameron Dicker",
       "position": "K",
       "team": "LAC",
-      "boardRank": 100,
-      "espnRank": 100,
+      "boardRank": 102,
+      "espnRank": 102,
       "draftRank": 258.0,
-      "adp": 125.42,
-      "positionRank": "K3",
+      "adp": 125.99,
+      "positionRank": "K4",
       "auctionValue": 1.0,
-      "percentOwned": 59.38,
+      "percentOwned": 58.99,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "649426",
@@ -11503,7 +11504,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/cameron-dicker/",
         "available": false,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
         "error": "History unavailable",
         "items": []
       },
@@ -11533,83 +11534,24 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 3917232,
-      "name": "Tyler Bass",
-      "position": "K",
-      "team": "BUF",
-      "boardRank": 101,
-      "espnRank": 101,
-      "draftRank": 494.0,
-      "adp": 125.83,
-      "positionRank": "K4",
-      "auctionValue": 0.0,
-      "percentOwned": 86.54,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "650231",
-        "status": "Active",
-        "date": "2026-11-28T01:49Z",
-        "headline": "Bass made both of his field-goal attempts and his lone extra-point try during the Bills' 13-10 win over the Chiefs on Thursday.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/3917232/tyler-bass",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/tyler-bass/",
-        "available": false,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
-        "error": "History unavailable",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/k?season=2025",
-          "overallRank": 237,
-          "positionRank": "K17",
-          "average": 237.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 0.0,
-            "total": 0.0,
-            "games": 8,
-            "positionRank": "K38"
-          },
-          "finish": {
-            "ppg": 0.0,
-            "total": 0.0,
-            "games": 10,
-            "positionRank": "K38"
-          }
-        }
-      }
-    },
-    {
       "id": 4689114,
       "name": "Jaxson Dart",
       "position": "QB",
       "team": "NYG",
-      "boardRank": 102,
-      "espnRank": 102,
+      "boardRank": 103,
+      "espnRank": 103,
       "draftRank": 91.0,
-      "adp": 125.94,
+      "adp": 126.06,
       "positionRank": "QB15",
       "auctionValue": 4.0,
-      "percentOwned": 19.51,
+      "percentOwned": 19.46,
       "injuryStatus": "INJURY_RESERVE",
       "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/jaxson-dart/",
         "available": true,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
         "items": [
           {
             "injury": "Knee Injury",
@@ -11663,13 +11605,13 @@ window.DRAFT_DATA = {
       "name": "Marvin Harrison Jr.",
       "position": "WR",
       "team": "HOU",
-      "boardRank": 103,
-      "espnRank": 103,
+      "boardRank": 104,
+      "espnRank": 104,
       "draftRank": 69.0,
-      "adp": 125.98,
+      "adp": 126.09,
       "positionRank": "WR35",
       "auctionValue": 8.0,
-      "percentOwned": 46.84,
+      "percentOwned": 46.77,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "650286",
@@ -11772,13 +11714,13 @@ window.DRAFT_DATA = {
       "name": "Bo Nix",
       "position": "QB",
       "team": "DEN",
-      "boardRank": 104,
-      "espnRank": 104,
+      "boardRank": 105,
+      "espnRank": 105,
       "draftRank": 136.0,
-      "adp": 126.28,
+      "adp": 127.05,
       "positionRank": "QB16",
       "auctionValue": 2.0,
-      "percentOwned": 72.08,
+      "percentOwned": 72.1,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "650175",
@@ -11847,46 +11789,6 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": -16025,
-      "name": "49ers D/ST",
-      "position": "D/ST",
-      "team": "SF",
-      "boardRank": 105,
-      "espnRank": 105,
-      "draftRank": 411.0,
-      "adp": 126.52,
-      "positionRank": "D/ST6",
-      "auctionValue": 0.0,
-      "percentOwned": 66.4,
-      "injuryStatus": null,
-      "injuryReport": null,
-      "injuryHistory": null,
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/dst?season=2025",
-          "overallRank": 176,
-          "positionRank": "D/ST9",
-          "average": 176.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 3.6,
-            "total": 32.0,
-            "games": 9,
-            "positionRank": "D/ST24"
-          },
-          "finish": {
-            "ppg": 3.8,
-            "total": 34.0,
-            "games": 9,
-            "positionRank": "D/ST24"
-          }
-        }
-      }
-    },
-    {
       "id": 2971573,
       "name": "Ka'imi Fairbairn",
       "position": "K",
@@ -11894,10 +11796,10 @@ window.DRAFT_DATA = {
       "boardRank": 106,
       "espnRank": 106,
       "draftRank": 265.0,
-      "adp": 126.62,
+      "adp": 127.41,
       "positionRank": "K5",
       "auctionValue": 1.0,
-      "percentOwned": 88.04,
+      "percentOwned": 87.93,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "648944",
@@ -11916,7 +11818,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/kaimi-fairbairn/",
         "available": false,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
         "error": "History unavailable",
         "items": []
       },
@@ -11946,14 +11848,54 @@ window.DRAFT_DATA = {
       }
     },
     {
+      "id": -16014,
+      "name": "Rams D/ST",
+      "position": "D/ST",
+      "team": "LAR",
+      "boardRank": 107,
+      "espnRank": 107,
+      "draftRank": 240.0,
+      "adp": 129.04,
+      "positionRank": "D/ST7",
+      "auctionValue": 1.0,
+      "percentOwned": 76.6,
+      "injuryStatus": null,
+      "injuryReport": null,
+      "injuryHistory": null,
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/dst?season=2025",
+          "overallRank": 211,
+          "positionRank": "D/ST14",
+          "average": 211.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 8.4,
+            "total": 67.0,
+            "games": 8,
+            "positionRank": "D/ST5"
+          },
+          "finish": {
+            "ppg": 6.8,
+            "total": 68.0,
+            "games": 10,
+            "positionRank": "D/ST13"
+          }
+        }
+      }
+    },
+    {
       "id": 4035687,
       "name": "Michael Pittman Jr.",
       "position": "WR",
       "team": "PIT",
-      "boardRank": 107,
-      "espnRank": 107,
+      "boardRank": 108,
+      "espnRank": 108,
       "draftRank": 74.0,
-      "adp": 129.05,
+      "adp": 129.17,
       "positionRank": "WR36",
       "auctionValue": 7.0,
       "percentOwned": 36.43,
@@ -12079,13 +12021,13 @@ window.DRAFT_DATA = {
       "name": "Courtland Sutton",
       "position": "WR",
       "team": "DEN",
-      "boardRank": 108,
-      "espnRank": 108,
+      "boardRank": 109,
+      "espnRank": 109,
       "draftRank": 80.0,
-      "adp": 129.5,
+      "adp": 129.79,
       "positionRank": "WR37",
       "auctionValue": 6.0,
-      "percentOwned": 62.33,
+      "percentOwned": 62.34,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "650176",
@@ -12184,122 +12126,23 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": -16014,
-      "name": "Rams D/ST",
-      "position": "D/ST",
-      "team": "LAR",
-      "boardRank": 109,
-      "espnRank": 109,
-      "draftRank": 240.0,
-      "adp": 129.55,
-      "positionRank": "D/ST7",
-      "auctionValue": 1.0,
-      "percentOwned": 76.59,
-      "injuryStatus": null,
-      "injuryReport": null,
-      "injuryHistory": null,
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/dst?season=2025",
-          "overallRank": 211,
-          "positionRank": "D/ST14",
-          "average": 211.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 8.4,
-            "total": 67.0,
-            "games": 8,
-            "positionRank": "D/ST5"
-          },
-          "finish": {
-            "ppg": 6.8,
-            "total": 68.0,
-            "games": 10,
-            "positionRank": "D/ST13"
-          }
-        }
-      }
-    },
-    {
-      "id": 4567104,
-      "name": "Will Reichard",
-      "position": "K",
-      "team": "MIN",
-      "boardRank": 110,
-      "espnRank": 110,
-      "draftRank": 285.0,
-      "adp": 129.88,
-      "positionRank": "K6",
-      "auctionValue": 0.0,
-      "percentOwned": 90.31,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649444",
-        "status": "Active",
-        "date": "2026-11-24T00:44Z",
-        "headline": "Reichard went 1-for-3 on field-goal attempts and made his lone extra-point try during Sunday's 35-10 loss to the 49ers in Mexico City.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4567104/will-reichard",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/will-reichard/",
-        "available": false,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
-        "error": "History unavailable",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/k?season=2025",
-          "overallRank": 219,
-          "positionRank": "K15",
-          "average": 219.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 9.5,
-            "total": 76.0,
-            "games": 8,
-            "positionRank": "K8"
-          },
-          "finish": {
-            "ppg": 9.3,
-            "total": 93.0,
-            "games": 10,
-            "positionRank": "K6"
-          }
-        }
-      }
-    },
-    {
       "id": 3042519,
       "name": "Aaron Jones Sr.",
       "position": "RB",
       "team": "MIN",
-      "boardRank": 111,
-      "espnRank": 111,
+      "boardRank": 110,
+      "espnRank": 110,
       "draftRank": 116.0,
-      "adp": 130.33,
+      "adp": 130.95,
       "positionRank": "RB34",
       "auctionValue": 3.0,
-      "percentOwned": 82.01,
+      "percentOwned": 81.9,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
-        "id": "649324",
+        "id": "650518",
         "status": "Active",
-        "date": "2026-11-23T05:01Z",
-        "headline": "Jones rushed eight times for 30 yards and a touchdown while catching his lone target for 13 yards in Sunday's 35-10 loss to the...",
+        "date": "2026-11-29T22:00Z",
+        "headline": "Jones rushed nine times for 40 yards and a touchdown and brought in all three targets for 10 yards in the Vikings' 28-14 win...",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/3042519/aaron-jones-sr",
         "type": null,
@@ -12512,6 +12355,65 @@ window.DRAFT_DATA = {
       }
     },
     {
+      "id": 4567104,
+      "name": "Will Reichard",
+      "position": "K",
+      "team": "MIN",
+      "boardRank": 111,
+      "espnRank": 111,
+      "draftRank": 285.0,
+      "adp": 131.04,
+      "positionRank": "K6",
+      "auctionValue": 0.0,
+      "percentOwned": 90.29,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "649444",
+        "status": "Active",
+        "date": "2026-11-24T00:44Z",
+        "headline": "Reichard went 1-for-3 on field-goal attempts and made his lone extra-point try during Sunday's 35-10 loss to the 49ers in Mexico City.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4567104/will-reichard",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/will-reichard/",
+        "available": false,
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
+        "error": "History unavailable",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/k?season=2025",
+          "overallRank": 219,
+          "positionRank": "K15",
+          "average": 219.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 9.5,
+            "total": 76.0,
+            "games": 8,
+            "positionRank": "K8"
+          },
+          "finish": {
+            "ppg": 9.3,
+            "total": 93.0,
+            "games": 10,
+            "positionRank": "K6"
+          }
+        }
+      }
+    },
+    {
       "id": 4036133,
       "name": "T.J. Hockenson",
       "position": "TE",
@@ -12519,16 +12421,16 @@ window.DRAFT_DATA = {
       "boardRank": 112,
       "espnRank": 112,
       "draftRank": 194.0,
-      "adp": 131.01,
+      "adp": 131.46,
       "positionRank": "TE12",
       "auctionValue": 0.0,
-      "percentOwned": 86.57,
+      "percentOwned": 86.75,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
-        "id": "649323",
+        "id": "650521",
         "status": "Active",
-        "date": "2026-11-23T05:00Z",
-        "headline": "Hockenson (wrist) caught six of seven targets for 55 yards in Sunday's 35-10 loss to the 49ers.",
+        "date": "2026-11-29T22:06Z",
+        "headline": "Hockenson brought in five of six targets for 73 yards and a touchdown in the Vikings' 28-14 win over the Falcons on Sunday.",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4036133/tj-hockenson",
         "type": null,
@@ -12728,10 +12630,10 @@ window.DRAFT_DATA = {
       "boardRank": 113,
       "espnRank": 113,
       "draftRank": 90.0,
-      "adp": 132.46,
+      "adp": 132.71,
       "positionRank": "RB35",
       "auctionValue": 4.0,
-      "percentOwned": 59.5,
+      "percentOwned": 59.15,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "649244",
@@ -12779,132 +12681,23 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4688813,
-      "name": "Josh Downs",
-      "position": "WR",
-      "team": "KC",
-      "boardRank": 114,
-      "espnRank": 114,
-      "draftRank": 128.0,
-      "adp": 133.35,
-      "positionRank": "WR38",
-      "auctionValue": 2.0,
-      "percentOwned": 77.08,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "650077",
-        "status": "Active",
-        "date": "2026-11-27T05:35Z",
-        "headline": "Downs secured one of four targets for 13 yards in the Chiefs' 13-10 loss to the Bills on Thursday.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4688813/josh-downs",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/josh-downs/",
-        "available": true,
-        "fetchedAt": "2026-10-15T18:21:24.9668942Z",
-        "items": [
-          {
-            "injury": "Concussion",
-            "period": "Week 6 (2025)",
-            "week": "Week 6",
-            "season": 2025,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 1,
-            "injuryReports": 1
-          },
-          {
-            "injury": "Shoulder Injury",
-            "period": "Week 13 (2024)",
-            "week": "Week 13",
-            "season": 2024,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 1,
-            "injuryReports": 2
-          },
-          {
-            "injury": "Toe Injury",
-            "period": "Week 5 (2024)",
-            "week": "Week 5",
-            "season": 2024,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 4
-          },
-          {
-            "injury": "High Ankle Sprain",
-            "period": "Preseason (2024)",
-            "week": "Preseason",
-            "season": 2024,
-            "severity": "medium",
-            "severityColor": "#feea5e",
-            "gamesMissed": 2,
-            "injuryReports": 2
-          },
-          {
-            "injury": "Knee Sprain",
-            "period": "Week 9 (2023)",
-            "week": "Week 9",
-            "season": 2023,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 1
-          }
-        ]
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/wr?season=2025",
-          "overallRank": 121,
-          "positionRank": "WR50",
-          "average": 121.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 9.1,
-            "total": 82.3,
-            "games": 9,
-            "positionRank": "WR42"
-          },
-          "finish": {
-            "ppg": 7.8,
-            "total": 69.8,
-            "games": 9,
-            "positionRank": "WR46"
-          }
-        }
-      }
-    },
-    {
       "id": 4038941,
       "name": "Justin Herbert",
       "position": "QB",
       "team": "LAC",
-      "boardRank": 115,
-      "espnRank": 115,
+      "boardRank": 114,
+      "espnRank": 114,
       "draftRank": 97.0,
-      "adp": 133.49,
+      "adp": 133.79,
       "positionRank": "QB17",
       "auctionValue": 4.0,
-      "percentOwned": 34.58,
+      "percentOwned": 33.37,
       "injuryStatus": "OUT",
       "injuryReport": {
-        "id": "650154",
+        "id": "-2086387",
         "status": "Out",
-        "date": "2026-11-27T22:24Z",
-        "headline": "Herbert (concussion) has been ruled out for Sunday's game against the Patriots.",
+        "date": "2026-11-29T19:37Z",
+        "headline": "inactive",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4038941/justin-herbert",
         "type": "Concussion",
@@ -12917,7 +12710,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/justin-herbert/",
         "available": true,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
         "items": [
           {
             "injury": "Concussion",
@@ -13021,13 +12814,13 @@ window.DRAFT_DATA = {
       "name": "Jason Myers",
       "position": "K",
       "team": "SEA",
-      "boardRank": 116,
-      "espnRank": 116,
+      "boardRank": 115,
+      "espnRank": 115,
       "draftRank": 259.0,
-      "adp": 134.32,
+      "adp": 134.21,
       "positionRank": "K7",
       "auctionValue": 1.0,
-      "percentOwned": 52.17,
+      "percentOwned": 51.69,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "648294",
@@ -13046,7 +12839,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/jason-myers/",
         "available": false,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
         "error": "History unavailable",
         "items": []
       },
@@ -13076,6 +12869,115 @@ window.DRAFT_DATA = {
       }
     },
     {
+      "id": 4688813,
+      "name": "Josh Downs",
+      "position": "WR",
+      "team": "KC",
+      "boardRank": 116,
+      "espnRank": 116,
+      "draftRank": 128.0,
+      "adp": 134.9,
+      "positionRank": "WR38",
+      "auctionValue": 2.0,
+      "percentOwned": 77.11,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "650077",
+        "status": "Active",
+        "date": "2026-11-27T05:35Z",
+        "headline": "Downs secured one of four targets for 13 yards in the Chiefs' 13-10 loss to the Bills on Thursday.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4688813/josh-downs",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/josh-downs/",
+        "available": true,
+        "fetchedAt": "2026-10-15T18:21:24.9668942Z",
+        "items": [
+          {
+            "injury": "Concussion",
+            "period": "Week 6 (2025)",
+            "week": "Week 6",
+            "season": 2025,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 1,
+            "injuryReports": 1
+          },
+          {
+            "injury": "Shoulder Injury",
+            "period": "Week 13 (2024)",
+            "week": "Week 13",
+            "season": 2024,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 1,
+            "injuryReports": 2
+          },
+          {
+            "injury": "Toe Injury",
+            "period": "Week 5 (2024)",
+            "week": "Week 5",
+            "season": 2024,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 4
+          },
+          {
+            "injury": "High Ankle Sprain",
+            "period": "Preseason (2024)",
+            "week": "Preseason",
+            "season": 2024,
+            "severity": "medium",
+            "severityColor": "#feea5e",
+            "gamesMissed": 2,
+            "injuryReports": 2
+          },
+          {
+            "injury": "Knee Sprain",
+            "period": "Week 9 (2023)",
+            "week": "Week 9",
+            "season": 2023,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 1
+          }
+        ]
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/wr?season=2025",
+          "overallRank": 121,
+          "positionRank": "WR50",
+          "average": 121.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 9.1,
+            "total": 82.3,
+            "games": 9,
+            "positionRank": "WR42"
+          },
+          "finish": {
+            "ppg": 7.8,
+            "total": 69.8,
+            "games": 9,
+            "positionRank": "WR46"
+          }
+        }
+      }
+    },
+    {
       "id": 3126486,
       "name": "Deebo Samuel Sr.",
       "position": "WR",
@@ -13083,10 +12985,10 @@ window.DRAFT_DATA = {
       "boardRank": 117,
       "espnRank": 117,
       "draftRank": 158.0,
-      "adp": 134.78,
+      "adp": 135.66,
       "positionRank": "WR39",
       "auctionValue": 1.0,
-      "percentOwned": 82.84,
+      "percentOwned": 82.55,
       "injuryStatus": "ACTIVE",
       "injuryReport": null,
       "injuryHistory": {
@@ -13360,17 +13262,17 @@ window.DRAFT_DATA = {
       "boardRank": 118,
       "espnRank": 118,
       "draftRank": 93.0,
-      "adp": 135.72,
+      "adp": 135.9,
       "positionRank": "WR40",
       "auctionValue": 4.0,
-      "percentOwned": 36.16,
+      "percentOwned": 35.75,
       "injuryStatus": "INJURY_RESERVE",
       "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/wandale-robinson/",
         "available": true,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
         "items": [
           {
             "injury": "Ankle Injury",
@@ -13500,17 +13402,100 @@ window.DRAFT_DATA = {
       }
     },
     {
+      "id": 4678008,
+      "name": "Jonathon Brooks",
+      "position": "RB",
+      "team": "CAR",
+      "boardRank": 119,
+      "espnRank": 119,
+      "draftRank": 95.0,
+      "adp": 136.75,
+      "positionRank": "RB36",
+      "auctionValue": 4.0,
+      "percentOwned": 30.45,
+      "injuryStatus": "INJURY_RESERVE",
+      "injuryReport": {
+        "id": "650293",
+        "status": "Injured Reserve",
+        "date": "2026-11-28T17:43Z",
+        "headline": "Brooks (groin) is listed as questionable for Monday's game against the Buccaneers, Sheena Quick of Fox Sports Radio 1340 reports.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4678008/jonathon-brooks",
+        "type": "Groin",
+        "location": "Groin",
+        "detail": "Surgery",
+        "side": "Not Specified",
+        "returnDate": "2026-11-30"
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/jonathon-brooks/",
+        "available": true,
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
+        "items": [
+          {
+            "injury": "Groin Strain",
+            "period": "Week 2 (2026)",
+            "week": "Week 2",
+            "season": 2026,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 9,
+            "injuryReports": 2
+          },
+          {
+            "injury": "Torn ACL",
+            "period": "Postseason (2025)",
+            "week": "Postseason",
+            "season": 2025,
+            "severity": "high",
+            "severityColor": "#F35757",
+            "gamesMissed": 17,
+            "injuryReports": 0
+          },
+          {
+            "injury": "ACL Surgery recovery",
+            "period": "Preseason (2024)",
+            "week": "Preseason",
+            "season": 2024,
+            "severity": "medium",
+            "severityColor": "#feea5e",
+            "gamesMissed": 10,
+            "injuryReports": 3
+          }
+        ]
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": {
+            "ppg": 0.0,
+            "total": 0.0,
+            "games": 9,
+            "positionRank": "RB134"
+          },
+          "finish": {
+            "ppg": 0.0,
+            "total": 0.0,
+            "games": 9,
+            "positionRank": "RB145"
+          }
+        }
+      }
+    },
+    {
       "id": 12483,
       "name": "Matthew Stafford",
       "position": "QB",
       "team": "LAR",
-      "boardRank": 119,
-      "espnRank": 119,
+      "boardRank": 120,
+      "espnRank": 120,
       "draftRank": 137.0,
-      "adp": 136.34,
+      "adp": 136.77,
       "positionRank": "QB18",
       "auctionValue": 2.0,
-      "percentOwned": 83.0,
+      "percentOwned": 83.02,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "649906",
@@ -13723,13 +13708,13 @@ window.DRAFT_DATA = {
       "name": "Dallas Goedert",
       "position": "TE",
       "team": "PHI",
-      "boardRank": 120,
-      "espnRank": 120,
+      "boardRank": 121,
+      "espnRank": 121,
       "draftRank": 129.0,
-      "adp": 136.53,
+      "adp": 137.09,
       "positionRank": "TE13",
       "auctionValue": 2.0,
-      "percentOwned": 73.39,
+      "percentOwned": 73.4,
       "injuryStatus": "QUESTIONABLE",
       "injuryReport": {
         "id": "650057",
@@ -13748,7 +13733,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/dallas-goedert/",
         "available": true,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
         "items": [
           {
             "injury": "MCL Sprain",
@@ -13888,89 +13873,6 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4678008,
-      "name": "Jonathon Brooks",
-      "position": "RB",
-      "team": "CAR",
-      "boardRank": 121,
-      "espnRank": 121,
-      "draftRank": 95.0,
-      "adp": 136.64,
-      "positionRank": "RB36",
-      "auctionValue": 4.0,
-      "percentOwned": 30.66,
-      "injuryStatus": "INJURY_RESERVE",
-      "injuryReport": {
-        "id": "650293",
-        "status": "Injured Reserve",
-        "date": "2026-11-28T17:43Z",
-        "headline": "Brooks (groin) is listed as questionable for Monday's game against the Buccaneers, Sheena Quick of Fox Sports Radio 1340 reports.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4678008/jonathon-brooks",
-        "type": "Groin",
-        "location": "Groin",
-        "detail": "Surgery",
-        "side": "Not Specified",
-        "returnDate": "2026-11-30"
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/jonathon-brooks/",
-        "available": true,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
-        "items": [
-          {
-            "injury": "Groin Strain",
-            "period": "Week 2 (2026)",
-            "week": "Week 2",
-            "season": 2026,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 9,
-            "injuryReports": 2
-          },
-          {
-            "injury": "Torn ACL",
-            "period": "Postseason (2025)",
-            "week": "Postseason",
-            "season": 2025,
-            "severity": "high",
-            "severityColor": "#F35757",
-            "gamesMissed": 17,
-            "injuryReports": 0
-          },
-          {
-            "injury": "ACL Surgery recovery",
-            "period": "Preseason (2024)",
-            "week": "Preseason",
-            "season": 2024,
-            "severity": "medium",
-            "severityColor": "#feea5e",
-            "gamesMissed": 10,
-            "injuryReports": 3
-          }
-        ]
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": {
-            "ppg": 0.0,
-            "total": 0.0,
-            "games": 9,
-            "positionRank": "RB134"
-          },
-          "finish": {
-            "ppg": 0.0,
-            "total": 0.0,
-            "games": 9,
-            "positionRank": "RB145"
-          }
-        }
-      }
-    },
-    {
       "id": 4608686,
       "name": "Kyle Monangai",
       "position": "RB",
@@ -13978,10 +13880,10 @@ window.DRAFT_DATA = {
       "boardRank": 122,
       "espnRank": 122,
       "draftRank": 121.0,
-      "adp": 137.36,
+      "adp": 137.38,
       "positionRank": "RB37",
       "auctionValue": 2.0,
-      "percentOwned": 74.36,
+      "percentOwned": 74.39,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "650013",
@@ -14060,223 +13962,17 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4360761,
-      "name": "Michael Wilson",
-      "position": "WR",
-      "team": "ARI",
-      "boardRank": 123,
-      "espnRank": 123,
-      "draftRank": 100.0,
-      "adp": 138.54,
-      "positionRank": "WR41",
-      "auctionValue": 4.0,
-      "percentOwned": 36.02,
-      "injuryStatus": "INJURY_RESERVE",
-      "injuryReport": null,
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/michael-wilson/",
-        "available": true,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
-        "items": [
-          {
-            "injury": "Neck Injury",
-            "period": "Week 9 (2026)",
-            "week": "Week 9",
-            "season": 2026,
-            "severity": "high",
-            "severityColor": "#F35757",
-            "gamesMissed": 0,
-            "injuryReports": 0
-          },
-          {
-            "injury": "Rib Injury",
-            "period": "Week 8 (2026)",
-            "week": "Week 8",
-            "season": 2026,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 0
-          },
-          {
-            "injury": "Hamstring Strain",
-            "period": "Week 17 (2024)",
-            "week": "Week 17",
-            "season": 2024,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 1,
-            "injuryReports": 1
-          },
-          {
-            "injury": "Bruised Shoulder",
-            "period": "Week 9 (2023)",
-            "week": "Week 9",
-            "season": 2023,
-            "severity": "medium",
-            "severityColor": "#feea5e",
-            "gamesMissed": 4,
-            "injuryReports": 5
-          }
-        ]
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/wr?season=2025",
-          "overallRank": 301,
-          "positionRank": "WR93",
-          "average": 302.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 5.5,
-            "total": 43.7,
-            "games": 8,
-            "positionRank": "WR77"
-          },
-          "finish": {
-            "ppg": 18.6,
-            "total": 186.0,
-            "games": 10,
-            "positionRank": "WR3"
-          }
-        }
-      }
-    },
-    {
-      "id": 4038815,
-      "name": "Rico Dowdle",
-      "position": "RB",
-      "team": "PIT",
-      "boardRank": 124,
-      "espnRank": 124,
-      "draftRank": 106.0,
-      "adp": 138.9,
-      "positionRank": "RB38",
-      "auctionValue": 3.0,
-      "percentOwned": 66.71,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "650193",
-        "status": "Active",
-        "date": "2026-11-28T00:21Z",
-        "headline": "Dowdle carried the ball 11 times for 71 yards in Friday's 27-5 win over the Broncos.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4038815/rico-dowdle",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/rico-dowdle/",
-        "available": true,
-        "fetchedAt": "2026-10-24T17:28:49.1747046Z",
-        "items": [
-          {
-            "injury": "Toe Injury",
-            "period": "Week 2 (2026)",
-            "week": "Week 2",
-            "season": 2026,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 3,
-            "injuryReports": 3
-          },
-          {
-            "injury": "Knee injury",
-            "period": "Week 14 (2024)",
-            "week": "Week 14",
-            "season": 2024,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 2
-          },
-          {
-            "injury": "Illness",
-            "period": "Week 8 (2024)",
-            "week": "Week 8",
-            "season": 2024,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 1,
-            "injuryReports": 1
-          },
-          {
-            "injury": "Ankle Bruise",
-            "period": "Week 11 (2023)",
-            "week": "Week 11",
-            "season": 2023,
-            "severity": "medium",
-            "severityColor": "#feea5e",
-            "gamesMissed": 1,
-            "injuryReports": 6
-          },
-          {
-            "injury": "Ankle sprain",
-            "period": "Week 5 (2022)",
-            "week": "Week 5",
-            "season": 2022,
-            "severity": "medium",
-            "severityColor": "#feea5e",
-            "gamesMissed": 4,
-            "injuryReports": 4
-          },
-          {
-            "injury": "Hip fracture",
-            "period": "Preseason (2021)",
-            "week": "Preseason",
-            "season": 2021,
-            "severity": "high",
-            "severityColor": "#F35757",
-            "gamesMissed": 18,
-            "injuryReports": 18
-          }
-        ]
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
-          "overallRank": 168,
-          "positionRank": "RB56",
-          "average": 168.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 14.6,
-            "total": 131.7,
-            "games": 9,
-            "positionRank": "RB11"
-          },
-          "finish": {
-            "ppg": 12.5,
-            "total": 112.7,
-            "games": 9,
-            "positionRank": "RB17"
-          }
-        }
-      }
-    },
-    {
       "id": 3916433,
       "name": "Jakobi Meyers",
       "position": "WR",
       "team": "JAX",
-      "boardRank": 125,
-      "espnRank": 125,
+      "boardRank": 123,
+      "espnRank": 123,
       "draftRank": 111.0,
-      "adp": 139.02,
-      "positionRank": "WR42",
+      "adp": 138.52,
+      "positionRank": "WR41",
       "auctionValue": 3.0,
-      "percentOwned": 78.46,
+      "percentOwned": 80.37,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "650133",
@@ -14415,6 +14111,212 @@ window.DRAFT_DATA = {
       }
     },
     {
+      "id": 4360761,
+      "name": "Michael Wilson",
+      "position": "WR",
+      "team": "ARI",
+      "boardRank": 124,
+      "espnRank": 124,
+      "draftRank": 100.0,
+      "adp": 138.7,
+      "positionRank": "WR42",
+      "auctionValue": 4.0,
+      "percentOwned": 35.55,
+      "injuryStatus": "INJURY_RESERVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/michael-wilson/",
+        "available": true,
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
+        "items": [
+          {
+            "injury": "Neck Injury",
+            "period": "Week 9 (2026)",
+            "week": "Week 9",
+            "season": 2026,
+            "severity": "high",
+            "severityColor": "#F35757",
+            "gamesMissed": 0,
+            "injuryReports": 0
+          },
+          {
+            "injury": "Rib Injury",
+            "period": "Week 8 (2026)",
+            "week": "Week 8",
+            "season": 2026,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 0
+          },
+          {
+            "injury": "Hamstring Strain",
+            "period": "Week 17 (2024)",
+            "week": "Week 17",
+            "season": 2024,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 1,
+            "injuryReports": 1
+          },
+          {
+            "injury": "Bruised Shoulder",
+            "period": "Week 9 (2023)",
+            "week": "Week 9",
+            "season": 2023,
+            "severity": "medium",
+            "severityColor": "#feea5e",
+            "gamesMissed": 4,
+            "injuryReports": 5
+          }
+        ]
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/wr?season=2025",
+          "overallRank": 301,
+          "positionRank": "WR93",
+          "average": 302.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 5.5,
+            "total": 43.7,
+            "games": 8,
+            "positionRank": "WR77"
+          },
+          "finish": {
+            "ppg": 18.6,
+            "total": 186.0,
+            "games": 10,
+            "positionRank": "WR3"
+          }
+        }
+      }
+    },
+    {
+      "id": 4038815,
+      "name": "Rico Dowdle",
+      "position": "RB",
+      "team": "PIT",
+      "boardRank": 125,
+      "espnRank": 125,
+      "draftRank": 106.0,
+      "adp": 139.15,
+      "positionRank": "RB38",
+      "auctionValue": 3.0,
+      "percentOwned": 66.73,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "650193",
+        "status": "Active",
+        "date": "2026-11-28T00:21Z",
+        "headline": "Dowdle carried the ball 11 times for 71 yards in Friday's 27-5 win over the Broncos.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4038815/rico-dowdle",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/rico-dowdle/",
+        "available": true,
+        "fetchedAt": "2026-10-24T17:28:49.1747046Z",
+        "items": [
+          {
+            "injury": "Toe Injury",
+            "period": "Week 2 (2026)",
+            "week": "Week 2",
+            "season": 2026,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 3,
+            "injuryReports": 3
+          },
+          {
+            "injury": "Knee injury",
+            "period": "Week 14 (2024)",
+            "week": "Week 14",
+            "season": 2024,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 2
+          },
+          {
+            "injury": "Illness",
+            "period": "Week 8 (2024)",
+            "week": "Week 8",
+            "season": 2024,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 1,
+            "injuryReports": 1
+          },
+          {
+            "injury": "Ankle Bruise",
+            "period": "Week 11 (2023)",
+            "week": "Week 11",
+            "season": 2023,
+            "severity": "medium",
+            "severityColor": "#feea5e",
+            "gamesMissed": 1,
+            "injuryReports": 6
+          },
+          {
+            "injury": "Ankle sprain",
+            "period": "Week 5 (2022)",
+            "week": "Week 5",
+            "season": 2022,
+            "severity": "medium",
+            "severityColor": "#feea5e",
+            "gamesMissed": 4,
+            "injuryReports": 4
+          },
+          {
+            "injury": "Hip fracture",
+            "period": "Preseason (2021)",
+            "week": "Preseason",
+            "season": 2021,
+            "severity": "high",
+            "severityColor": "#F35757",
+            "gamesMissed": 18,
+            "injuryReports": 18
+          }
+        ]
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
+          "overallRank": 168,
+          "positionRank": "RB56",
+          "average": 168.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 14.6,
+            "total": 131.7,
+            "games": 9,
+            "positionRank": "RB11"
+          },
+          "finish": {
+            "ppg": 12.5,
+            "total": 112.7,
+            "games": 9,
+            "positionRank": "RB17"
+          }
+        }
+      }
+    },
+    {
       "id": 4429023,
       "name": "MarShawn Lloyd",
       "position": "RB",
@@ -14422,10 +14324,10 @@ window.DRAFT_DATA = {
       "boardRank": 126,
       "espnRank": 126,
       "draftRank": 102.0,
-      "adp": 139.08,
+      "adp": 139.23,
       "positionRank": "RB39",
       "auctionValue": 4.0,
-      "percentOwned": 26.02,
+      "percentOwned": 26.04,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "649910",
@@ -14521,10 +14423,10 @@ window.DRAFT_DATA = {
       "boardRank": 127,
       "espnRank": 127,
       "draftRank": 153.0,
-      "adp": 141.66,
+      "adp": 140.37,
       "positionRank": "TE14",
       "auctionValue": 1.0,
-      "percentOwned": 74.59,
+      "percentOwned": 74.61,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "650074",
@@ -14653,63 +14555,17 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4711533,
-      "name": "Ollie Gordon II",
-      "position": "RB",
-      "team": "MIA",
-      "boardRank": 128,
-      "espnRank": 128,
-      "draftRank": 316.0,
-      "adp": 141.86,
-      "positionRank": "RB40",
-      "auctionValue": 0.0,
-      "percentOwned": 89.13,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": null,
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/ollie-gordon/",
-        "available": true,
-        "fetchedAt": "2026-09-29T19:27:00.5707424Z",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
-          "overallRank": 137,
-          "positionRank": "RB50",
-          "average": 137.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 3.7,
-            "total": 33.2,
-            "games": 9,
-            "positionRank": "RB63"
-          },
-          "finish": {
-            "ppg": 2.5,
-            "total": 22.8,
-            "games": 9,
-            "positionRank": "RB72"
-          }
-        }
-      }
-    },
-    {
       "id": 4360078,
       "name": "Alec Pierce",
       "position": "WR",
       "team": "IND",
-      "boardRank": 129,
-      "espnRank": 129,
+      "boardRank": 128,
+      "espnRank": 128,
       "draftRank": 108.0,
-      "adp": 141.93,
+      "adp": 142.14,
       "positionRank": "WR43",
       "auctionValue": 3.0,
-      "percentOwned": 37.97,
+      "percentOwned": 37.6,
       "injuryStatus": "INJURY_RESERVE",
       "injuryReport": {
         "id": "649724",
@@ -14728,7 +14584,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/alec-pierce/",
         "available": true,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
         "items": [
           {
             "injury": "Heel Injury",
@@ -14842,13 +14698,13 @@ window.DRAFT_DATA = {
       "name": "Brian Thomas Jr.",
       "position": "WR",
       "team": "JAX",
-      "boardRank": 130,
-      "espnRank": 130,
+      "boardRank": 129,
+      "espnRank": 129,
       "draftRank": 117.0,
-      "adp": 142.95,
+      "adp": 142.99,
       "positionRank": "WR44",
       "auctionValue": 2.0,
-      "percentOwned": 36.87,
+      "percentOwned": 42.74,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "650140",
@@ -14917,6 +14773,64 @@ window.DRAFT_DATA = {
       }
     },
     {
+      "id": 4711533,
+      "name": "Ollie Gordon II",
+      "position": "RB",
+      "team": "MIA",
+      "boardRank": 130,
+      "espnRank": 130,
+      "draftRank": 316.0,
+      "adp": 143.64,
+      "positionRank": "RB40",
+      "auctionValue": 0.0,
+      "percentOwned": 89.05,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "650496",
+        "status": "Active",
+        "date": "2026-11-29T20:51Z",
+        "headline": "Gordon (knee) returned to Sunday's game against the Jets, Marcel Louis-Jacques of ESPN reports.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4711533/ollie-gordon-ii",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/ollie-gordon/",
+        "available": true,
+        "fetchedAt": "2026-09-29T19:27:00.5707424Z",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
+          "overallRank": 137,
+          "positionRank": "RB50",
+          "average": 137.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 3.7,
+            "total": 33.2,
+            "games": 9,
+            "positionRank": "RB63"
+          },
+          "finish": {
+            "ppg": 2.5,
+            "total": 22.8,
+            "games": 9,
+            "positionRank": "RB72"
+          }
+        }
+      }
+    },
+    {
       "id": 4373678,
       "name": "Khalil Shakir",
       "position": "WR",
@@ -14924,10 +14838,10 @@ window.DRAFT_DATA = {
       "boardRank": 131,
       "espnRank": 131,
       "draftRank": 132.0,
-      "adp": 143.93,
+      "adp": 143.8,
       "positionRank": "WR45",
       "auctionValue": 2.0,
-      "percentOwned": 64.11,
+      "percentOwned": 64.13,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "650078",
@@ -14993,29 +14907,29 @@ window.DRAFT_DATA = {
       "boardRank": 132,
       "espnRank": 132,
       "draftRank": 170.0,
-      "adp": 144.52,
+      "adp": 144.99,
       "positionRank": "RB41",
       "auctionValue": 1.0,
-      "percentOwned": 80.38,
-      "injuryStatus": "ACTIVE",
+      "percentOwned": 80.03,
+      "injuryStatus": "QUESTIONABLE",
       "injuryReport": {
-        "id": "648059",
-        "status": "Active",
-        "date": "2026-11-16T01:48Z",
-        "headline": "Charbonnet churned out 94 yards on 20 carries during Sunday's 21-13 win in Las Vegas.",
+        "id": "-2086709",
+        "status": "Questionable",
+        "date": "2026-11-29T22:00Z",
+        "headline": "questionable",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4426385/zach-charbonnet",
-        "type": null,
-        "location": null,
+        "type": "Shoulder",
+        "location": "Arm",
         "detail": null,
         "side": null,
-        "returnDate": null
+        "returnDate": "2026-11-29"
       },
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/zach-charbonnet/",
         "available": true,
-        "fetchedAt": "2026-10-31T18:37:40.9988013Z",
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
         "items": [
           {
             "injury": "ACL Recovery",
@@ -15125,57 +15039,17 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": -16027,
-      "name": "Buccaneers D/ST",
-      "position": "D/ST",
-      "team": "TB",
-      "boardRank": 133,
-      "espnRank": 133,
-      "draftRank": 340.0,
-      "adp": 145.08,
-      "positionRank": "D/ST8",
-      "auctionValue": 0.0,
-      "percentOwned": 41.94,
-      "injuryStatus": null,
-      "injuryReport": null,
-      "injuryHistory": null,
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/dst?season=2025",
-          "overallRank": 234,
-          "positionRank": "D/ST21",
-          "average": 234.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 7.9,
-            "total": 63.0,
-            "games": 8,
-            "positionRank": "D/ST7"
-          },
-          "finish": {
-            "ppg": 2.9,
-            "total": 26.0,
-            "games": 9,
-            "positionRank": "D/ST29"
-          }
-        }
-      }
-    },
-    {
       "id": 4697815,
       "name": "Rachaad White",
       "position": "RB",
       "team": "WSH",
-      "boardRank": 134,
-      "espnRank": 134,
+      "boardRank": 133,
+      "espnRank": 133,
       "draftRank": 119.0,
-      "adp": 145.3,
+      "adp": 145.41,
       "positionRank": "RB42",
       "auctionValue": 2.0,
-      "percentOwned": 54.88,
+      "percentOwned": 53.45,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "649627",
@@ -15258,19 +15132,19 @@ window.DRAFT_DATA = {
       "name": "J.K. Dobbins",
       "position": "RB",
       "team": "DEN",
-      "boardRank": 135,
-      "espnRank": 135,
+      "boardRank": 134,
+      "espnRank": 134,
       "draftRank": 120.0,
-      "adp": 145.53,
+      "adp": 145.55,
       "positionRank": "RB43",
       "auctionValue": 2.0,
-      "percentOwned": 53.37,
+      "percentOwned": 53.39,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
-        "id": "649760",
-        "status": "Suspension",
-        "date": "2026-11-25T22:13Z",
-        "headline": "The Broncos placed Dobbins on the reserve/suspended list Wednesday, Zac Stevens of TheDNVR.com reports.",
+        "id": "650311",
+        "status": "Active",
+        "date": "2026-11-28T22:10Z",
+        "headline": "The Broncos lifted Dobbins' (personal) suspension Saturday, Parker Gabriel of The Denver Postl reports.",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4241985/jk-dobbins",
         "type": null,
@@ -15383,6 +15257,46 @@ window.DRAFT_DATA = {
       }
     },
     {
+      "id": -16027,
+      "name": "Buccaneers D/ST",
+      "position": "D/ST",
+      "team": "TB",
+      "boardRank": 135,
+      "espnRank": 135,
+      "draftRank": 340.0,
+      "adp": 146.28,
+      "positionRank": "D/ST8",
+      "auctionValue": 0.0,
+      "percentOwned": 41.98,
+      "injuryStatus": null,
+      "injuryReport": null,
+      "injuryHistory": null,
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/dst?season=2025",
+          "overallRank": 234,
+          "positionRank": "D/ST21",
+          "average": 234.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 7.9,
+            "total": 63.0,
+            "games": 8,
+            "positionRank": "D/ST7"
+          },
+          "finish": {
+            "ppg": 2.9,
+            "total": 26.0,
+            "games": 9,
+            "positionRank": "D/ST29"
+          }
+        }
+      }
+    },
+    {
       "id": 4870653,
       "name": "KC Concepcion",
       "position": "WR",
@@ -15390,10 +15304,10 @@ window.DRAFT_DATA = {
       "boardRank": 136,
       "espnRank": 136,
       "draftRank": 165.0,
-      "adp": 146.73,
+      "adp": 146.78,
       "positionRank": "WR46",
       "auctionValue": 1.0,
-      "percentOwned": 70.75,
+      "percentOwned": 72.09,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "648041",
@@ -15443,16 +15357,16 @@ window.DRAFT_DATA = {
       "boardRank": 137,
       "espnRank": 137,
       "draftRank": 127.0,
-      "adp": 147.15,
+      "adp": 147.19,
       "positionRank": "WR47",
       "auctionValue": 2.0,
-      "percentOwned": 61.28,
+      "percentOwned": 60.8,
       "injuryStatus": "OUT",
       "injuryReport": {
-        "id": "650118",
+        "id": "-2086139",
         "status": "Out",
-        "date": "2026-11-27T20:02Z",
-        "headline": "Addison (thumb) has been ruled out for Sunday's game against the Falcons, Dane Mizutani of the St. Paul Pioneer Press reports.",
+        "date": "2026-11-29T16:35Z",
+        "headline": "inactive",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4429205/jordan-addison",
         "type": "Thumb",
@@ -15465,7 +15379,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/jordan-addison/",
         "available": true,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
         "items": [
           {
             "injury": "Thumb Injury",
@@ -15545,57 +15459,17 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": -16030,
-      "name": "Jaguars D/ST",
-      "position": "D/ST",
-      "team": "JAX",
-      "boardRank": 138,
-      "espnRank": 138,
-      "draftRank": 363.0,
-      "adp": 147.23,
-      "positionRank": "D/ST9",
-      "auctionValue": 0.0,
-      "percentOwned": 85.09,
-      "injuryStatus": null,
-      "injuryReport": null,
-      "injuryHistory": null,
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/dst?season=2025",
-          "overallRank": 308,
-          "positionRank": "D/ST31",
-          "average": 309.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 6.4,
-            "total": 51.0,
-            "games": 8,
-            "positionRank": "D/ST15"
-          },
-          "finish": {
-            "ppg": 9.1,
-            "total": 91.0,
-            "games": 10,
-            "positionRank": "D/ST3"
-          }
-        }
-      }
-    },
-    {
       "id": 3116165,
       "name": "Chris Godwin Jr.",
       "position": "WR",
       "team": "TB",
-      "boardRank": 139,
-      "espnRank": 139,
+      "boardRank": 138,
+      "espnRank": 138,
       "draftRank": 124.0,
-      "adp": 147.49,
+      "adp": 147.59,
       "positionRank": "WR48",
       "auctionValue": 2.0,
-      "percentOwned": 36.21,
+      "percentOwned": 35.82,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "649290",
@@ -15794,6 +15668,46 @@ window.DRAFT_DATA = {
       }
     },
     {
+      "id": -16030,
+      "name": "Jaguars D/ST",
+      "position": "D/ST",
+      "team": "JAX",
+      "boardRank": 139,
+      "espnRank": 139,
+      "draftRank": 363.0,
+      "adp": 148.46,
+      "positionRank": "D/ST9",
+      "auctionValue": 0.0,
+      "percentOwned": 84.74,
+      "injuryStatus": null,
+      "injuryReport": null,
+      "injuryHistory": null,
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/dst?season=2025",
+          "overallRank": 308,
+          "positionRank": "D/ST31",
+          "average": 309.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 6.4,
+            "total": 51.0,
+            "games": 8,
+            "positionRank": "D/ST15"
+          },
+          "finish": {
+            "ppg": 9.1,
+            "total": 91.0,
+            "games": 10,
+            "positionRank": "D/ST3"
+          }
+        }
+      }
+    },
+    {
       "id": 4575131,
       "name": "Jacory Croskey-Merritt",
       "position": "RB",
@@ -15801,10 +15715,10 @@ window.DRAFT_DATA = {
       "boardRank": 140,
       "espnRank": 140,
       "draftRank": 144.0,
-      "adp": 149.6,
+      "adp": 148.75,
       "positionRank": "RB44",
       "auctionValue": 2.0,
-      "percentOwned": 64.61,
+      "percentOwned": 64.72,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "649576",
@@ -15870,10 +15784,10 @@ window.DRAFT_DATA = {
       "boardRank": 141,
       "espnRank": 141,
       "draftRank": 251.0,
-      "adp": 150.13,
+      "adp": 150.03,
       "positionRank": "D/ST10",
       "auctionValue": 0.0,
-      "percentOwned": 65.46,
+      "percentOwned": 65.47,
       "injuryStatus": null,
       "injuryReport": null,
       "injuryHistory": null,
@@ -15903,25 +15817,25 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4034949,
-      "name": "Eddy Pineiro",
-      "position": "K",
-      "team": "SF",
+      "id": 4870795,
+      "name": "Makai Lemon",
+      "position": "WR",
+      "team": "PHI",
       "boardRank": 142,
       "espnRank": 142,
-      "draftRank": 268.0,
-      "adp": 150.88,
-      "positionRank": "K8",
-      "auctionValue": 1.0,
-      "percentOwned": 31.39,
+      "draftRank": 141.0,
+      "adp": 150.7,
+      "positionRank": "WR49",
+      "auctionValue": 2.0,
+      "percentOwned": 41.83,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
-        "id": "649434",
+        "id": "650046",
         "status": "Active",
-        "date": "2026-11-24T00:33Z",
-        "headline": "Pineiro made all five of his PATs in Sunday night's 35-10 win over the Vikings.",
+        "date": "2026-11-27T01:57Z",
+        "headline": "Lemon caught five of six targets for 51 yards and a touchdown in Thursday's 39-38 win over the Cowboys.",
         "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4034949/eddy-pineiro",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4870795/makai-lemon",
         "type": null,
         "location": null,
         "detail": null,
@@ -15930,9 +15844,50 @@ window.DRAFT_DATA = {
       },
       "injuryHistory": {
         "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/makai-lemon/",
+        "available": true,
+        "fetchedAt": "2026-08-24T15:03:43.1219404Z",
+        "items": [
+          {
+            "injury": "Hamstring Strain",
+            "period": "Preseason (2026)",
+            "week": "Preseason",
+            "season": 2026,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 0
+          }
+        ]
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": null,
+          "finish": null
+        }
+      }
+    },
+    {
+      "id": 4034949,
+      "name": "Eddy Pineiro",
+      "position": "K",
+      "team": "SF",
+      "boardRank": 143,
+      "espnRank": 143,
+      "draftRank": 268.0,
+      "adp": 150.84,
+      "positionRank": "K8",
+      "auctionValue": 1.0,
+      "percentOwned": 31.26,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/eddy-pineiro/",
         "available": false,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
         "error": "History unavailable",
         "items": []
       },
@@ -15960,20 +15915,20 @@ window.DRAFT_DATA = {
       "name": "RJ Harvey",
       "position": "RB",
       "team": "DEN",
-      "boardRank": 143,
-      "espnRank": 143,
+      "boardRank": 144,
+      "espnRank": 144,
       "draftRank": 130.0,
-      "adp": 151.04,
+      "adp": 151.13,
       "positionRank": "RB45",
       "auctionValue": 2.0,
-      "percentOwned": 47.88,
+      "percentOwned": 47.89,
       "injuryStatus": "INJURY_RESERVE",
       "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/rj-harvey/",
         "available": true,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
         "items": [
           {
             "injury": "Knee Injury",
@@ -16023,59 +15978,6 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4870795,
-      "name": "Makai Lemon",
-      "position": "WR",
-      "team": "PHI",
-      "boardRank": 144,
-      "espnRank": 144,
-      "draftRank": 141.0,
-      "adp": 151.19,
-      "positionRank": "WR49",
-      "auctionValue": 2.0,
-      "percentOwned": 41.81,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "650046",
-        "status": "Active",
-        "date": "2026-11-27T01:57Z",
-        "headline": "Lemon caught five of six targets for 51 yards and a touchdown in Thursday's 39-38 win over the Cowboys.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4870795/makai-lemon",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/makai-lemon/",
-        "available": true,
-        "fetchedAt": "2026-08-24T15:03:43.1219404Z",
-        "items": [
-          {
-            "injury": "Hamstring Strain",
-            "period": "Preseason (2026)",
-            "week": "Preseason",
-            "season": 2026,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 0
-          }
-        ]
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": null,
-          "finish": null
-        }
-      }
-    },
-    {
       "id": 4683062,
       "name": "Xavier Worthy",
       "position": "WR",
@@ -16083,10 +15985,10 @@ window.DRAFT_DATA = {
       "boardRank": 145,
       "espnRank": 145,
       "draftRank": 150.0,
-      "adp": 151.37,
+      "adp": 151.27,
       "positionRank": "WR50",
       "auctionValue": 1.0,
-      "percentOwned": 55.74,
+      "percentOwned": 55.76,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "650075",
@@ -16182,10 +16084,10 @@ window.DRAFT_DATA = {
       "boardRank": 146,
       "espnRank": 146,
       "draftRank": 138.0,
-      "adp": 151.86,
+      "adp": 151.92,
       "positionRank": "TE15",
       "auctionValue": 2.0,
-      "percentOwned": 30.11,
+      "percentOwned": 30.12,
       "injuryStatus": "OUT",
       "injuryReport": {
         "id": "-2084828",
@@ -16204,7 +16106,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/jake-ferguson/",
         "available": true,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
         "items": [
           {
             "injury": "Knee Injury",
@@ -16301,24 +16203,12 @@ window.DRAFT_DATA = {
       "boardRank": 147,
       "espnRank": 147,
       "draftRank": 147.0,
-      "adp": 152.26,
+      "adp": 152.71,
       "positionRank": "TE16",
       "auctionValue": 2.0,
-      "percentOwned": 57.67,
+      "percentOwned": 57.05,
       "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649235",
-        "status": "Active",
-        "date": "2026-11-23T00:25Z",
-        "headline": "Andrews caught two of three targets for 14 yards in Sunday's 35-33 loss to Carolina.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/3116365/mark-andrews",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
+      "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/mark-andrews/",
@@ -16450,10 +16340,10 @@ window.DRAFT_DATA = {
       "boardRank": 148,
       "espnRank": 148,
       "draftRank": 152.0,
-      "adp": 152.4,
+      "adp": 153.13,
       "positionRank": "WR51",
       "auctionValue": 1.0,
-      "percentOwned": 74.24,
+      "percentOwned": 73.54,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "649361",
@@ -16549,10 +16439,10 @@ window.DRAFT_DATA = {
       "boardRank": 149,
       "espnRank": 149,
       "draftRank": 278.0,
-      "adp": 154.39,
+      "adp": 154.43,
       "positionRank": "K9",
       "auctionValue": 1.0,
-      "percentOwned": 52.68,
+      "percentOwned": 52.7,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "650034",
@@ -16571,7 +16461,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/jake-bates/",
         "available": false,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
         "error": "History unavailable",
         "items": []
       },
@@ -16608,29 +16498,17 @@ window.DRAFT_DATA = {
       "boardRank": 150,
       "espnRank": 150,
       "draftRank": 414.0,
-      "adp": 154.44,
+      "adp": 154.66,
       "positionRank": "K10",
       "auctionValue": 0.0,
-      "percentOwned": 70.69,
+      "percentOwned": 69.91,
       "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "648943",
-        "status": "Active",
-        "date": "2026-11-21T01:45Z",
-        "headline": "Shrader went 1-for-3 on field-goal attempts during the Colts' 26-3 loss to the Texans on Thursday.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4571557/spencer-shrader",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
+      "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/spencer-shrader/",
         "available": false,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
         "error": "History unavailable",
         "items": []
       },
@@ -16667,17 +16545,17 @@ window.DRAFT_DATA = {
       "boardRank": 151,
       "espnRank": 151,
       "draftRank": 262.0,
-      "adp": 154.82,
+      "adp": 154.92,
       "positionRank": "K11",
       "auctionValue": 1.0,
-      "percentOwned": 15.51,
+      "percentOwned": 15.46,
       "injuryStatus": "ACTIVE",
       "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/harrison-mevis/",
         "available": false,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
         "error": "History unavailable",
         "items": []
       },
@@ -16704,24 +16582,12 @@ window.DRAFT_DATA = {
       "boardRank": 152,
       "espnRank": 152,
       "draftRank": 187.0,
-      "adp": 155.6,
+      "adp": 155.49,
       "positionRank": "WR52",
       "auctionValue": 3.0,
-      "percentOwned": 23.27,
+      "percentOwned": 23.24,
       "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "650085",
-        "status": "Active",
-        "date": "2026-11-27T16:32Z",
-        "headline": "Head coach Liam Coen said Friday that it will be tough to pivot to an increased role for Hunter at wide receiver on short...",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4685415/travis-hunter",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
+      "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/travis-hunter/",
@@ -16773,10 +16639,10 @@ window.DRAFT_DATA = {
       "boardRank": 153,
       "espnRank": 153,
       "draftRank": 241.0,
-      "adp": 155.71,
+      "adp": 155.9,
       "positionRank": "D/ST11",
       "auctionValue": 1.0,
-      "percentOwned": 48.33,
+      "percentOwned": 47.67,
       "injuryStatus": null,
       "injuryReport": null,
       "injuryHistory": null,
@@ -16806,159 +16672,17 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4880281,
-      "name": "Jordyn Tyson",
-      "position": "WR",
-      "team": "NO",
-      "boardRank": 154,
-      "espnRank": 154,
-      "draftRank": 218.0,
-      "adp": 155.9,
-      "positionRank": "WR53",
-      "auctionValue": 0.0,
-      "percentOwned": 67.22,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649206",
-        "status": "Active",
-        "date": "2026-11-22T23:33Z",
-        "headline": "Tyson caught one of two targets for six yards and added four rushing yards on his only carry in Sunday's 21-13 loss to the...",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4880281/jordyn-tyson",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/jordyn-tyson/",
-        "available": true,
-        "fetchedAt": "2026-11-19T22:41:12.0053451Z",
-        "items": [
-          {
-            "injury": "Hamstring Strain",
-            "period": "Preseason (2026)",
-            "week": "Preseason",
-            "season": 2026,
-            "severity": "high",
-            "severityColor": "#F35757",
-            "gamesMissed": 8,
-            "injuryReports": 0
-          }
-        ]
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": null,
-          "finish": null
-        }
-      }
-    },
-    {
-      "id": 14880,
-      "name": "Kirk Cousins",
-      "position": "QB",
-      "team": "MIN",
-      "boardRank": 155,
-      "espnRank": 155,
-      "draftRank": 432.0,
-      "adp": 156.44,
-      "positionRank": "QB19",
-      "auctionValue": 0.0,
-      "percentOwned": 72.78,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649321",
-        "status": "Active",
-        "date": "2026-11-23T04:55Z",
-        "headline": "Cousins completed 26 of 38 passes for 235 yards, no touchdowns and one interception in Sunday's 35-10 loss to the 49ers. He also rushed...",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/14880/kirk-cousins",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/kirk-cousins/",
-        "available": true,
-        "fetchedAt": "2026-09-30T19:26:47.2107159Z",
-        "items": [
-          {
-            "injury": "Shoulder/Elbow Soreness",
-            "period": "Week 10 (2024)",
-            "week": "Week 10",
-            "season": 2024,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 1
-          },
-          {
-            "injury": "Torn Achilles",
-            "period": "Week 8 (2023)",
-            "week": "Week 8",
-            "season": 2023,
-            "severity": "high",
-            "severityColor": "#F35757",
-            "gamesMissed": 8,
-            "injuryReports": 8
-          },
-          {
-            "injury": "Foot strain",
-            "period": "Preseason (2013)",
-            "week": "Preseason",
-            "season": 2013,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 0
-          }
-        ]
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/qb?season=2025",
-          "overallRank": 313,
-          "positionRank": "QB38",
-          "average": 314.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 1.0,
-            "total": 8.3,
-            "games": 8,
-            "positionRank": "QB44"
-          },
-          "finish": {
-            "ppg": 9.5,
-            "total": 95.3,
-            "games": 10,
-            "positionRank": "QB26"
-          }
-        }
-      }
-    },
-    {
       "id": 4429025,
       "name": "Quentin Johnston",
       "position": "WR",
       "team": "LAC",
-      "boardRank": 156,
-      "espnRank": 156,
+      "boardRank": 154,
+      "espnRank": 154,
       "draftRank": 143.0,
-      "adp": 156.54,
-      "positionRank": "WR54",
+      "adp": 156.4,
+      "positionRank": "WR53",
       "auctionValue": 2.0,
-      "percentOwned": 21.36,
+      "percentOwned": 21.23,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "649294",
@@ -17067,82 +16791,23 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 3055899,
-      "name": "Harrison Butker",
-      "position": "K",
-      "team": "KC",
-      "boardRank": 157,
-      "espnRank": 157,
-      "draftRank": 272.0,
-      "adp": 156.68,
-      "positionRank": "K12",
-      "auctionValue": 1.0,
-      "percentOwned": 50.26,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "650234",
-        "status": "Active",
-        "date": "2026-11-28T01:53Z",
-        "headline": "Butker made one of two field-goal attempts and his lone PAT in Thursday night's 13-10 loss to the Bills.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/3055899/harrison-butker",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/harrison-butker/",
-        "available": false,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
-        "error": "History unavailable",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/k?season=2025",
-          "overallRank": 187,
-          "positionRank": "K9",
-          "average": 187.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 7.8,
-            "total": 70.0,
-            "games": 9,
-            "positionRank": "K15"
-          },
-          "finish": {
-            "ppg": 9.1,
-            "total": 82.0,
-            "games": 9,
-            "positionRank": "K9"
-          }
-        }
-      }
-    },
-    {
       "id": 4360689,
       "name": "Tyler Shough",
       "position": "QB",
       "team": "NO",
-      "boardRank": 158,
-      "espnRank": 158,
+      "boardRank": 155,
+      "espnRank": 155,
       "draftRank": 155.0,
-      "adp": 156.74,
-      "positionRank": "QB20",
+      "adp": 156.89,
+      "positionRank": "QB19",
       "auctionValue": 1.0,
-      "percentOwned": 60.21,
+      "percentOwned": 59.81,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
-        "id": "649202",
+        "id": "650472",
         "status": "Active",
-        "date": "2026-11-22T23:23Z",
-        "headline": "Shough completed 25 of 42 passes for 222 yards and one touchdown with one interception in Sunday's 21-13 loss to the Bears. He added...",
+        "date": "2026-11-29T20:13Z",
+        "headline": "Shough (right shoulder) returned to Sunday's game in Cincinnati, Jay Morrison of SI.com reports.",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4360689/tyler-shough",
         "type": null,
@@ -17184,41 +16849,149 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": -16008,
-      "name": "Lions D/ST",
-      "position": "D/ST",
-      "team": "DET",
-      "boardRank": 159,
-      "espnRank": 159,
-      "draftRank": 248.0,
-      "adp": 158.07,
-      "positionRank": "D/ST12",
+      "id": 3055899,
+      "name": "Harrison Butker",
+      "position": "K",
+      "team": "KC",
+      "boardRank": 156,
+      "espnRank": 156,
+      "draftRank": 272.0,
+      "adp": 156.97,
+      "positionRank": "K12",
       "auctionValue": 1.0,
-      "percentOwned": 47.05,
-      "injuryStatus": null,
-      "injuryReport": null,
-      "injuryHistory": null,
+      "percentOwned": 50.26,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "650416",
+        "status": "Active",
+        "date": "2026-11-29T17:54Z",
+        "headline": "Butker will not be the starting kicker for the Chiefs in Thursday night's game against the Rams, Matt McMullen of the Chiefs' official site...",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/3055899/harrison-butker",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/harrison-butker/",
+        "available": false,
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
+        "error": "History unavailable",
+        "items": []
+      },
       "previousSeason": {
         "season": 2025,
         "adp": {
           "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/dst?season=2025",
-          "overallRank": 185,
-          "positionRank": "D/ST11",
-          "average": 185.0
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/k?season=2025",
+          "overallRank": 187,
+          "positionRank": "K9",
+          "average": 187.0
         },
         "splits": {
           "start": {
-            "ppg": 8.9,
-            "total": 71.0,
-            "games": 8,
-            "positionRank": "D/ST3"
+            "ppg": 7.8,
+            "total": 70.0,
+            "games": 9,
+            "positionRank": "K15"
           },
           "finish": {
-            "ppg": 2.9,
-            "total": 29.0,
+            "ppg": 9.1,
+            "total": 82.0,
+            "games": 9,
+            "positionRank": "K9"
+          }
+        }
+      }
+    },
+    {
+      "id": 14880,
+      "name": "Kirk Cousins",
+      "position": "QB",
+      "team": "MIN",
+      "boardRank": 157,
+      "espnRank": 157,
+      "draftRank": 432.0,
+      "adp": 157.19,
+      "positionRank": "QB20",
+      "auctionValue": 0.0,
+      "percentOwned": 73.55,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "649321",
+        "status": "Active",
+        "date": "2026-11-23T04:55Z",
+        "headline": "Cousins completed 26 of 38 passes for 235 yards, no touchdowns and one interception in Sunday's 35-10 loss to the 49ers. He also rushed...",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/14880/kirk-cousins",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/kirk-cousins/",
+        "available": true,
+        "fetchedAt": "2026-09-30T19:26:47.2107159Z",
+        "items": [
+          {
+            "injury": "Shoulder/Elbow Soreness",
+            "period": "Week 10 (2024)",
+            "week": "Week 10",
+            "season": 2024,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 1
+          },
+          {
+            "injury": "Torn Achilles",
+            "period": "Week 8 (2023)",
+            "week": "Week 8",
+            "season": 2023,
+            "severity": "high",
+            "severityColor": "#F35757",
+            "gamesMissed": 8,
+            "injuryReports": 8
+          },
+          {
+            "injury": "Foot strain",
+            "period": "Preseason (2013)",
+            "week": "Preseason",
+            "season": 2013,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 0
+          }
+        ]
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/qb?season=2025",
+          "overallRank": 313,
+          "positionRank": "QB38",
+          "average": 314.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 1.0,
+            "total": 8.3,
+            "games": 8,
+            "positionRank": "QB44"
+          },
+          "finish": {
+            "ppg": 9.5,
+            "total": 95.3,
             "games": 10,
-            "positionRank": "D/ST28"
+            "positionRank": "QB26"
           }
         }
       }
@@ -17228,11 +17001,11 @@ window.DRAFT_DATA = {
       "name": "Eagles D/ST",
       "position": "D/ST",
       "team": "PHI",
-      "boardRank": 160,
-      "espnRank": 160,
+      "boardRank": 158,
+      "espnRank": 158,
       "draftRank": 242.0,
-      "adp": 158.1,
-      "positionRank": "D/ST13",
+      "adp": 158.09,
+      "positionRank": "D/ST12",
       "auctionValue": 1.0,
       "percentOwned": 26.41,
       "injuryStatus": null,
@@ -17264,55 +17037,42 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4832800,
-      "name": "Denzel Boston",
-      "position": "WR",
-      "team": "CLE",
-      "boardRank": 161,
-      "espnRank": 161,
-      "draftRank": 207.0,
-      "adp": 158.3,
-      "positionRank": "WR55",
-      "auctionValue": 0.0,
-      "percentOwned": 74.85,
-      "injuryStatus": "QUESTIONABLE",
-      "injuryReport": {
-        "id": "650087",
-        "status": "Questionable",
-        "date": "2026-11-27T17:13Z",
-        "headline": "Boston (quadriceps) wasn't present for Friday's practice, Mary Kay Cabot of the Cleveland Plain Dealerreports.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4832800/denzel-boston",
-        "type": "Quadriceps",
-        "location": "Leg",
-        "detail": "Not Specified",
-        "side": "Not Specified",
-        "returnDate": "2026-11-29"
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/denzel-boston/",
-        "available": true,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
-        "items": [
-          {
-            "injury": "Toe Injury",
-            "period": "Week 9 (2026)",
-            "week": "Week 9",
-            "season": 2026,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 1
-          }
-        ]
-      },
+      "id": -16008,
+      "name": "Lions D/ST",
+      "position": "D/ST",
+      "team": "DET",
+      "boardRank": 159,
+      "espnRank": 159,
+      "draftRank": 248.0,
+      "adp": 158.12,
+      "positionRank": "D/ST13",
+      "auctionValue": 1.0,
+      "percentOwned": 47.05,
+      "injuryStatus": null,
+      "injuryReport": null,
+      "injuryHistory": null,
       "previousSeason": {
         "season": 2025,
-        "adp": null,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/dst?season=2025",
+          "overallRank": 185,
+          "positionRank": "D/ST11",
+          "average": 185.0
+        },
         "splits": {
-          "start": null,
-          "finish": null
+          "start": {
+            "ppg": 8.9,
+            "total": 71.0,
+            "games": 8,
+            "positionRank": "D/ST3"
+          },
+          "finish": {
+            "ppg": 2.9,
+            "total": 29.0,
+            "games": 10,
+            "positionRank": "D/ST28"
+          }
         }
       }
     },
@@ -17321,11 +17081,11 @@ window.DRAFT_DATA = {
       "name": "Jayden Reed",
       "position": "WR",
       "team": "GB",
-      "boardRank": 162,
-      "espnRank": 162,
+      "boardRank": 160,
+      "espnRank": 160,
       "draftRank": 145.0,
-      "adp": 158.46,
-      "positionRank": "WR56",
+      "adp": 158.29,
+      "positionRank": "WR54",
       "auctionValue": 2.0,
       "percentOwned": 16.54,
       "injuryStatus": "INJURY_RESERVE",
@@ -17334,7 +17094,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/jayden-reed/",
         "available": true,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
         "items": [
           {
             "injury": "Neck/Back injury",
@@ -17444,69 +17204,108 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4430539,
-      "name": "Brenton Strange",
-      "position": "TE",
-      "team": "JAX",
-      "boardRank": 163,
-      "espnRank": 163,
-      "draftRank": 288.0,
-      "adp": 159.78,
-      "positionRank": "TE17",
+      "id": 4880281,
+      "name": "Jordyn Tyson",
+      "position": "WR",
+      "team": "NO",
+      "boardRank": 161,
+      "espnRank": 161,
+      "draftRank": 218.0,
+      "adp": 158.31,
+      "positionRank": "WR55",
       "auctionValue": 0.0,
-      "percentOwned": 53.84,
+      "percentOwned": 66.49,
       "injuryStatus": "ACTIVE",
-      "injuryReport": null,
+      "injuryReport": {
+        "id": "649206",
+        "status": "Active",
+        "date": "2026-11-22T23:33Z",
+        "headline": "Tyson caught one of two targets for six yards and added four rushing yards on his only carry in Sunday's 21-13 loss to the...",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4880281/jordyn-tyson",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
       "injuryHistory": {
         "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/brenton-strange/",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/jordyn-tyson/",
         "available": true,
-        "fetchedAt": "2026-08-02T01:57:39.0878476Z",
+        "fetchedAt": "2026-11-19T22:41:12.0053451Z",
         "items": [
           {
-            "injury": "Shoulder Injury",
-            "period": "Week 15 (2024)",
-            "week": "Week 15",
-            "season": 2024,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 2
-          },
-          {
-            "injury": "Bruised Foot",
-            "period": "Week 12 (2023)",
-            "week": "Week 12",
-            "season": 2023,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 1,
-            "injuryReports": 3
+            "injury": "Hamstring Strain",
+            "period": "Preseason (2026)",
+            "week": "Preseason",
+            "season": 2026,
+            "severity": "high",
+            "severityColor": "#F35757",
+            "gamesMissed": 8,
+            "injuryReports": 0
           }
         ]
       },
       "previousSeason": {
         "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/te?season=2025",
-          "overallRank": 178,
-          "positionRank": "TE20",
-          "average": 178.0
-        },
+        "adp": null,
         "splits": {
-          "start": {
-            "ppg": 5.0,
-            "total": 40.4,
-            "games": 8,
-            "positionRank": "TE34"
-          },
-          "finish": {
-            "ppg": 7.8,
-            "total": 77.6,
-            "games": 10,
-            "positionRank": "TE16"
+          "start": null,
+          "finish": null
+        }
+      }
+    },
+    {
+      "id": 4832800,
+      "name": "Denzel Boston",
+      "position": "WR",
+      "team": "CLE",
+      "boardRank": 162,
+      "espnRank": 162,
+      "draftRank": 207.0,
+      "adp": 159.36,
+      "positionRank": "WR56",
+      "auctionValue": 0.0,
+      "percentOwned": 73.25,
+      "injuryStatus": "QUESTIONABLE",
+      "injuryReport": {
+        "id": "650373",
+        "status": "Questionable",
+        "date": "2026-11-29T14:07Z",
+        "headline": "Boston (quadriceps) remains listed as questionable for Sunday's game against the Raiders but is considered a \"long shot\" to play, barring a surprise, Jeremy...",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4832800/denzel-boston",
+        "type": "Quadriceps",
+        "location": "Leg",
+        "detail": "Not Specified",
+        "side": "Not Specified",
+        "returnDate": "2026-11-29"
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/denzel-boston/",
+        "available": true,
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
+        "items": [
+          {
+            "injury": "Toe Injury",
+            "period": "Week 9 (2026)",
+            "week": "Week 9",
+            "season": 2026,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 1
           }
+        ]
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": null,
+          "finish": null
         }
       }
     },
@@ -17515,20 +17314,32 @@ window.DRAFT_DATA = {
       "name": "Chris Boswell",
       "position": "K",
       "team": "PIT",
-      "boardRank": 164,
-      "espnRank": 164,
+      "boardRank": 163,
+      "espnRank": 163,
       "draftRank": 343.0,
-      "adp": 159.9,
+      "adp": 159.52,
       "positionRank": "K13",
       "auctionValue": 0.0,
-      "percentOwned": 61.18,
+      "percentOwned": 61.19,
       "injuryStatus": "ACTIVE",
-      "injuryReport": null,
+      "injuryReport": {
+        "id": "650353",
+        "status": "Active",
+        "date": "2026-11-29T01:48Z",
+        "headline": "Boswell converted both of his field-goal tries and made all three of his extra-point attempts Friday in a 27-5 win over Denver.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/17372/chris-boswell",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/chris-boswell/",
         "available": false,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
         "error": "History unavailable",
         "items": []
       },
@@ -17562,13 +17373,13 @@ window.DRAFT_DATA = {
       "name": "Kyler Murray",
       "position": "QB",
       "team": "MIN",
-      "boardRank": 165,
-      "espnRank": 165,
+      "boardRank": 164,
+      "espnRank": 164,
       "draftRank": 149.0,
-      "adp": 160.1,
+      "adp": 159.95,
       "positionRank": "QB21",
       "auctionValue": 1.0,
-      "percentOwned": 24.71,
+      "percentOwned": 24.31,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "650145",
@@ -17737,6 +17548,85 @@ window.DRAFT_DATA = {
       }
     },
     {
+      "id": 4430539,
+      "name": "Brenton Strange",
+      "position": "TE",
+      "team": "JAX",
+      "boardRank": 165,
+      "espnRank": 165,
+      "draftRank": 288.0,
+      "adp": 160.0,
+      "positionRank": "TE17",
+      "auctionValue": 0.0,
+      "percentOwned": 54.7,
+      "injuryStatus": "QUESTIONABLE",
+      "injuryReport": {
+        "id": "650500",
+        "status": "Questionable",
+        "date": "2026-11-29T21:02Z",
+        "headline": "Strange (concussion) has been ruled out for the rest of Sunday's game against the Titans.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4430539/brenton-strange",
+        "type": "Concussion",
+        "location": "Head",
+        "detail": "Concussion",
+        "side": "Not Specified",
+        "returnDate": "2026-12-06"
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/brenton-strange/",
+        "available": true,
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
+        "items": [
+          {
+            "injury": "Shoulder Injury",
+            "period": "Week 15 (2024)",
+            "week": "Week 15",
+            "season": 2024,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 2
+          },
+          {
+            "injury": "Bruised Foot",
+            "period": "Week 12 (2023)",
+            "week": "Week 12",
+            "season": 2023,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 1,
+            "injuryReports": 3
+          }
+        ]
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/te?season=2025",
+          "overallRank": 178,
+          "positionRank": "TE20",
+          "average": 178.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 5.0,
+            "total": 40.4,
+            "games": 8,
+            "positionRank": "TE34"
+          },
+          "finish": {
+            "ppg": 7.8,
+            "total": 77.6,
+            "games": 10,
+            "positionRank": "TE16"
+          }
+        }
+      }
+    },
+    {
       "id": 4710714,
       "name": "De'Zhaun Stribling",
       "position": "WR",
@@ -17744,10 +17634,10 @@ window.DRAFT_DATA = {
       "boardRank": 166,
       "espnRank": 166,
       "draftRank": 148.0,
-      "adp": 160.21,
+      "adp": 160.13,
       "positionRank": "WR57",
       "auctionValue": 1.0,
-      "percentOwned": 17.83,
+      "percentOwned": 17.7,
       "injuryStatus": "INJURY_RESERVE",
       "injuryReport": {
         "id": "649749",
@@ -17766,7 +17656,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/dezhaun-stribling/",
         "available": true,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
         "items": [
           {
             "injury": "Deltoid Injury",
@@ -17807,10 +17697,10 @@ window.DRAFT_DATA = {
       "boardRank": 167,
       "espnRank": 167,
       "draftRank": 511.0,
-      "adp": 160.21,
+      "adp": 160.42,
       "positionRank": "D/ST14",
       "auctionValue": 0.0,
-      "percentOwned": 55.19,
+      "percentOwned": 55.2,
       "injuryStatus": null,
       "injuryReport": null,
       "injuryHistory": null,
@@ -17840,25 +17730,25 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4366031,
-      "name": "Tank Dell",
-      "position": "WR",
-      "team": "HOU",
+      "id": 4837248,
+      "name": "Fernando Mendoza",
+      "position": "QB",
+      "team": "LV",
       "boardRank": 168,
       "espnRank": 168,
-      "draftRank": 169.0,
-      "adp": 160.75,
-      "positionRank": "WR58",
-      "auctionValue": 1.0,
-      "percentOwned": 53.99,
+      "draftRank": 389.0,
+      "adp": 160.86,
+      "positionRank": "QB22",
+      "auctionValue": 0.0,
+      "percentOwned": 35.57,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
-        "id": "648766",
+        "id": "649274",
         "status": "Active",
-        "date": "2026-11-20T05:09Z",
-        "headline": "Dell secured three of four targets for 27 yards in the Texans' 26-3 win over the Colts on Thursday.",
+        "date": "2026-11-23T02:09Z",
+        "headline": "Mendoza was 18-for-37 passing for 267 yards, three touchdowns and one interception and had four carries for 22 yards during Sunday's 38-24 loss in...",
         "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4366031/tank-dell",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4837248/fernando-mendoza",
         "type": null,
         "location": null,
         "detail": null,
@@ -17867,9 +17757,39 @@ window.DRAFT_DATA = {
       },
       "injuryHistory": {
         "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/fernando-mendoza/",
+        "available": true,
+        "fetchedAt": "2026-08-02T01:57:39.0878476Z",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": null,
+          "finish": null
+        }
+      }
+    },
+    {
+      "id": 4366031,
+      "name": "Tank Dell",
+      "position": "WR",
+      "team": "HOU",
+      "boardRank": 169,
+      "espnRank": 169,
+      "draftRank": 169.0,
+      "adp": 161.07,
+      "positionRank": "WR58",
+      "auctionValue": 1.0,
+      "percentOwned": 53.69,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/tank-dell/",
         "available": false,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
         "error": "History unavailable",
         "items": []
       },
@@ -17893,17 +17813,99 @@ window.DRAFT_DATA = {
       }
     },
     {
+      "id": -16005,
+      "name": "Browns D/ST",
+      "position": "D/ST",
+      "team": "CLE",
+      "boardRank": 170,
+      "espnRank": 170,
+      "draftRank": 244.0,
+      "adp": 161.07,
+      "positionRank": "D/ST15",
+      "auctionValue": 1.0,
+      "percentOwned": 34.7,
+      "injuryStatus": null,
+      "injuryReport": null,
+      "injuryHistory": null,
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/dst?season=2025",
+          "overallRank": 255,
+          "positionRank": "D/ST24",
+          "average": 255.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 7.9,
+            "total": 63.0,
+            "games": 8,
+            "positionRank": "D/ST6"
+          },
+          "finish": {
+            "ppg": 8.9,
+            "total": 80.0,
+            "games": 9,
+            "positionRank": "D/ST5"
+          }
+        }
+      }
+    },
+    {
+      "id": 5081432,
+      "name": "Antonio Williams",
+      "position": "WR",
+      "team": "WSH",
+      "boardRank": 171,
+      "espnRank": 171,
+      "draftRank": 337.0,
+      "adp": 161.33,
+      "positionRank": "WR59",
+      "auctionValue": 0.0,
+      "percentOwned": 58.29,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "649578",
+        "status": "Active",
+        "date": "2026-11-24T05:10Z",
+        "headline": "Williams brought in nine of 11 targets for 122 yards in the Commanders' 22-20 win over the Bengals on Monday night.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/5081432/antonio-williams",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/antonio-williams/",
+        "available": true,
+        "fetchedAt": "2026-11-25T23:40:15.6577212Z",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": null,
+          "finish": null
+        }
+      }
+    },
+    {
       "id": 4685720,
       "name": "Bryce Young",
       "position": "QB",
       "team": "CAR",
-      "boardRank": 169,
-      "espnRank": 169,
+      "boardRank": 172,
+      "espnRank": 172,
       "draftRank": 320.0,
-      "adp": 161.07,
-      "positionRank": "QB22",
+      "adp": 161.4,
+      "positionRank": "QB23",
       "auctionValue": 0.0,
-      "percentOwned": 71.87,
+      "percentOwned": 71.22,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "649247",
@@ -17972,147 +17974,6 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": -16005,
-      "name": "Browns D/ST",
-      "position": "D/ST",
-      "team": "CLE",
-      "boardRank": 170,
-      "espnRank": 170,
-      "draftRank": 244.0,
-      "adp": 161.11,
-      "positionRank": "D/ST15",
-      "auctionValue": 1.0,
-      "percentOwned": 34.56,
-      "injuryStatus": null,
-      "injuryReport": null,
-      "injuryHistory": null,
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/dst?season=2025",
-          "overallRank": 255,
-          "positionRank": "D/ST24",
-          "average": 255.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 7.9,
-            "total": 63.0,
-            "games": 8,
-            "positionRank": "D/ST6"
-          },
-          "finish": {
-            "ppg": 8.9,
-            "total": 80.0,
-            "games": 9,
-            "positionRank": "D/ST5"
-          }
-        }
-      }
-    },
-    {
-      "id": 4837248,
-      "name": "Fernando Mendoza",
-      "position": "QB",
-      "team": "LV",
-      "boardRank": 171,
-      "espnRank": 171,
-      "draftRank": 389.0,
-      "adp": 161.32,
-      "positionRank": "QB23",
-      "auctionValue": 0.0,
-      "percentOwned": 34.58,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649274",
-        "status": "Active",
-        "date": "2026-11-23T02:09Z",
-        "headline": "Mendoza was 18-for-37 passing for 267 yards, three touchdowns and one interception and had four carries for 22 yards during Sunday's 38-24 loss in...",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4837248/fernando-mendoza",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/fernando-mendoza/",
-        "available": true,
-        "fetchedAt": "2026-08-02T01:57:39.0878476Z",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": null,
-          "finish": null
-        }
-      }
-    },
-    {
-      "id": 3150744,
-      "name": "Chase McLaughlin",
-      "position": "K",
-      "team": "TB",
-      "boardRank": 172,
-      "espnRank": 172,
-      "draftRank": 344.0,
-      "adp": 161.44,
-      "positionRank": "K14",
-      "auctionValue": 0.0,
-      "percentOwned": 34.06,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649437",
-        "status": "Active",
-        "date": "2026-11-24T00:37Z",
-        "headline": "McLaughlin made all three of his extra-point attempts in Sunday's 31-21 loss to the Lions.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/3150744/chase-mclaughlin",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/chase-mclaughlin/",
-        "available": false,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
-        "error": "History unavailable",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/k?season=2025",
-          "overallRank": 171,
-          "positionRank": "K6",
-          "average": 171.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 10.4,
-            "total": 83.0,
-            "games": 8,
-            "positionRank": "K5"
-          },
-          "finish": {
-            "ppg": 7.6,
-            "total": 68.0,
-            "games": 9,
-            "positionRank": "K16"
-          }
-        }
-      }
-    },
-    {
       "id": -16002,
       "name": "Bills D/ST",
       "position": "D/ST",
@@ -18120,10 +17981,10 @@ window.DRAFT_DATA = {
       "boardRank": 173,
       "espnRank": 173,
       "draftRank": 521.0,
-      "adp": 161.71,
+      "adp": 161.84,
       "positionRank": "D/ST16",
       "auctionValue": 0.0,
-      "percentOwned": 55.61,
+      "percentOwned": 55.6,
       "injuryStatus": null,
       "injuryReport": null,
       "injuryHistory": null,
@@ -18160,16 +18021,16 @@ window.DRAFT_DATA = {
       "boardRank": 174,
       "espnRank": 174,
       "draftRank": 160.0,
-      "adp": 162.21,
+      "adp": 162.51,
       "positionRank": "RB46",
       "auctionValue": 1.0,
-      "percentOwned": 59.48,
+      "percentOwned": 59.26,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
-        "id": "649326",
+        "id": "650516",
         "status": "Active",
-        "date": "2026-11-23T05:02Z",
-        "headline": "Mason rushed 11 times for 38 yards while catching his lone target for minus-1 yard in Sunday's 35-10 loss to the 49ers.",
+        "date": "2026-11-29T21:55Z",
+        "headline": "Mason rushed 12 times for 58 yards and a touchdown and brought in his only target for seven yards in the Vikings' 28-14 win...",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4360569/jordan-mason",
         "type": null,
@@ -18272,17 +18133,76 @@ window.DRAFT_DATA = {
       }
     },
     {
+      "id": 3150744,
+      "name": "Chase McLaughlin",
+      "position": "K",
+      "team": "TB",
+      "boardRank": 175,
+      "espnRank": 175,
+      "draftRank": 344.0,
+      "adp": 162.62,
+      "positionRank": "K14",
+      "auctionValue": 0.0,
+      "percentOwned": 33.89,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "649437",
+        "status": "Active",
+        "date": "2026-11-24T00:37Z",
+        "headline": "McLaughlin made all three of his extra-point attempts in Sunday's 31-21 loss to the Lions.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/3150744/chase-mclaughlin",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/chase-mclaughlin/",
+        "available": false,
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
+        "error": "History unavailable",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/k?season=2025",
+          "overallRank": 171,
+          "positionRank": "K6",
+          "average": 171.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 10.4,
+            "total": 83.0,
+            "games": 8,
+            "positionRank": "K5"
+          },
+          "finish": {
+            "ppg": 7.6,
+            "total": 68.0,
+            "games": 9,
+            "positionRank": "K16"
+          }
+        }
+      }
+    },
+    {
       "id": 15818,
       "name": "Keenan Allen",
       "position": "WR",
       "team": "SF",
-      "boardRank": 175,
-      "espnRank": 175,
+      "boardRank": 176,
+      "espnRank": 176,
       "draftRank": 198.0,
-      "adp": 162.21,
-      "positionRank": "WR59",
+      "adp": 162.67,
+      "positionRank": "WR60",
       "auctionValue": 0.0,
-      "percentOwned": 47.73,
+      "percentOwned": 46.85,
       "injuryStatus": "ACTIVE",
       "injuryReport": null,
       "injuryHistory": {
@@ -18559,48 +18479,6 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 5081432,
-      "name": "Antonio Williams",
-      "position": "WR",
-      "team": "WSH",
-      "boardRank": 176,
-      "espnRank": 176,
-      "draftRank": 337.0,
-      "adp": 162.27,
-      "positionRank": "WR60",
-      "auctionValue": 0.0,
-      "percentOwned": 57.19,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649578",
-        "status": "Active",
-        "date": "2026-11-24T05:10Z",
-        "headline": "Williams brought in nine of 11 targets for 122 yards in the Commanders' 22-20 win over the Bengals on Monday night.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/5081432/antonio-williams",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/antonio-williams/",
-        "available": true,
-        "fetchedAt": "2026-11-25T23:40:15.6577212Z",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": null,
-          "finish": null
-        }
-      }
-    },
-    {
       "id": 4361432,
       "name": "Romeo Doubs",
       "position": "WR",
@@ -18608,10 +18486,10 @@ window.DRAFT_DATA = {
       "boardRank": 177,
       "espnRank": 177,
       "draftRank": 151.0,
-      "adp": 162.81,
+      "adp": 162.77,
       "positionRank": "WR61",
       "auctionValue": 1.0,
-      "percentOwned": 37.24,
+      "percentOwned": 36.97,
       "injuryStatus": "INJURY_RESERVE",
       "injuryReport": {
         "id": "650113",
@@ -18624,13 +18502,13 @@ window.DRAFT_DATA = {
         "location": "Arm",
         "detail": "Not Specified",
         "side": "Not Specified",
-        "returnDate": "2026-11-29"
+        "returnDate": "2026-12-06"
       },
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/romeo-doubs/",
         "available": true,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
         "items": [
           {
             "injury": "Shoulder Injury",
@@ -18700,234 +18578,17 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4360234,
-      "name": "Evan McPherson",
-      "position": "K",
-      "team": "CIN",
-      "boardRank": 178,
-      "espnRank": 178,
-      "draftRank": 366.0,
-      "adp": 162.9,
-      "positionRank": "K15",
-      "auctionValue": 0.0,
-      "percentOwned": 26.09,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649649",
-        "status": "Active",
-        "date": "2026-11-25T01:16Z",
-        "headline": "McPherson made both of his field-goal attempts and went 2-for-2 on extra-point tries during the Bengals' 22-20 loss to the Commanders on Monday.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4360234/evan-mcpherson",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/evan-mcpherson/",
-        "available": false,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
-        "error": "History unavailable",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/k?season=2025",
-          "overallRank": 184,
-          "positionRank": "K8",
-          "average": 184.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 7.3,
-            "total": 66.0,
-            "games": 9,
-            "positionRank": "K19"
-          },
-          "finish": {
-            "ppg": 8.7,
-            "total": 78.0,
-            "games": 9,
-            "positionRank": "K10"
-          }
-        }
-      }
-    },
-    {
-      "id": 4360635,
-      "name": "Chig Okonkwo",
-      "position": "TE",
-      "team": "WSH",
-      "boardRank": 179,
-      "espnRank": 179,
-      "draftRank": 318.0,
-      "adp": 162.96,
-      "positionRank": "TE18",
-      "auctionValue": 0.0,
-      "percentOwned": 63.39,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649581",
-        "status": "Active",
-        "date": "2026-11-24T05:14Z",
-        "headline": "Okonkwo brought in four of five targets for 66 yards in the Commanders' 22-20 win over the Bengals on Monday night.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4360635/chig-okonkwo",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/chig-okonkwo/",
-        "available": false,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
-        "error": "History unavailable",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/te?season=2025",
-          "overallRank": 203,
-          "positionRank": "TE23",
-          "average": 203.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 6.3,
-            "total": 57.1,
-            "games": 9,
-            "positionRank": "TE29"
-          },
-          "finish": {
-            "ppg": 7.8,
-            "total": 69.9,
-            "games": 9,
-            "positionRank": "TE17"
-          }
-        }
-      }
-    },
-    {
-      "id": -16017,
-      "name": "Patriots D/ST",
-      "position": "D/ST",
-      "team": "NE",
-      "boardRank": 180,
-      "espnRank": 180,
-      "draftRank": 246.0,
-      "adp": 163.39,
-      "positionRank": "D/ST17",
-      "auctionValue": 1.0,
-      "percentOwned": 32.3,
-      "injuryStatus": null,
-      "injuryReport": null,
-      "injuryHistory": null,
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/dst?season=2025",
-          "overallRank": 240,
-          "positionRank": "D/ST22",
-          "average": 240.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 8.7,
-            "total": 78.0,
-            "games": 9,
-            "positionRank": "D/ST4"
-          },
-          "finish": {
-            "ppg": 6.4,
-            "total": 58.0,
-            "games": 9,
-            "positionRank": "D/ST16"
-          }
-        }
-      }
-    },
-    {
-      "id": 17427,
-      "name": "Cairo Santos",
-      "position": "K",
-      "team": "CHI",
-      "boardRank": 181,
-      "espnRank": 181,
-      "draftRank": 281.0,
-      "adp": 164.01,
-      "positionRank": "K16",
-      "auctionValue": 0.0,
-      "percentOwned": 29.4,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "650036",
-        "status": "Active",
-        "date": "2026-11-27T01:27Z",
-        "headline": "Santos converted his only field-goal attempt and all four of his extra-point tries during Chicago's 39-35 win over the Detroit on Thursday.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/17427/cairo-santos",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/cairo-santos/",
-        "available": false,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
-        "error": "History unavailable",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/k?season=2025",
-          "overallRank": 468,
-          "positionRank": "K42",
-          "average": 744.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 6.9,
-            "total": 55.0,
-            "games": 8,
-            "positionRank": "K23"
-          },
-          "finish": {
-            "ppg": 8.2,
-            "total": 82.0,
-            "games": 10,
-            "positionRank": "K11"
-          }
-        }
-      }
-    },
-    {
       "id": 4360698,
       "name": "Joe Milton",
       "position": "QB",
       "team": "PHI",
-      "boardRank": 182,
-      "espnRank": 182,
+      "boardRank": 178,
+      "espnRank": 178,
       "draftRank": 2335.0,
-      "adp": 164.41,
+      "adp": 163.14,
       "positionRank": "QB24",
       "auctionValue": 0.0,
-      "percentOwned": 4.81,
+      "percentOwned": 4.82,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "650041",
@@ -18975,6 +18636,223 @@ window.DRAFT_DATA = {
       }
     },
     {
+      "id": 4360234,
+      "name": "Evan McPherson",
+      "position": "K",
+      "team": "CIN",
+      "boardRank": 179,
+      "espnRank": 179,
+      "draftRank": 366.0,
+      "adp": 163.22,
+      "positionRank": "K15",
+      "auctionValue": 0.0,
+      "percentOwned": 25.93,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "649649",
+        "status": "Active",
+        "date": "2026-11-25T01:16Z",
+        "headline": "McPherson made both of his field-goal attempts and went 2-for-2 on extra-point tries during the Bengals' 22-20 loss to the Commanders on Monday.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4360234/evan-mcpherson",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/evan-mcpherson/",
+        "available": false,
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
+        "error": "History unavailable",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/k?season=2025",
+          "overallRank": 184,
+          "positionRank": "K8",
+          "average": 184.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 7.3,
+            "total": 66.0,
+            "games": 9,
+            "positionRank": "K19"
+          },
+          "finish": {
+            "ppg": 8.7,
+            "total": 78.0,
+            "games": 9,
+            "positionRank": "K10"
+          }
+        }
+      }
+    },
+    {
+      "id": -16017,
+      "name": "Patriots D/ST",
+      "position": "D/ST",
+      "team": "NE",
+      "boardRank": 180,
+      "espnRank": 180,
+      "draftRank": 246.0,
+      "adp": 163.28,
+      "positionRank": "D/ST17",
+      "auctionValue": 1.0,
+      "percentOwned": 32.52,
+      "injuryStatus": null,
+      "injuryReport": null,
+      "injuryHistory": null,
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/dst?season=2025",
+          "overallRank": 240,
+          "positionRank": "D/ST22",
+          "average": 240.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 8.7,
+            "total": 78.0,
+            "games": 9,
+            "positionRank": "D/ST4"
+          },
+          "finish": {
+            "ppg": 6.4,
+            "total": 58.0,
+            "games": 9,
+            "positionRank": "D/ST16"
+          }
+        }
+      }
+    },
+    {
+      "id": 4360635,
+      "name": "Chig Okonkwo",
+      "position": "TE",
+      "team": "WSH",
+      "boardRank": 181,
+      "espnRank": 181,
+      "draftRank": 318.0,
+      "adp": 163.53,
+      "positionRank": "TE18",
+      "auctionValue": 0.0,
+      "percentOwned": 64.71,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "649581",
+        "status": "Active",
+        "date": "2026-11-24T05:14Z",
+        "headline": "Okonkwo brought in four of five targets for 66 yards in the Commanders' 22-20 win over the Bengals on Monday night.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4360635/chig-okonkwo",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/chig-okonkwo/",
+        "available": false,
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
+        "error": "History unavailable",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/te?season=2025",
+          "overallRank": 203,
+          "positionRank": "TE23",
+          "average": 203.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 6.3,
+            "total": 57.1,
+            "games": 9,
+            "positionRank": "TE29"
+          },
+          "finish": {
+            "ppg": 7.8,
+            "total": 69.9,
+            "games": 9,
+            "positionRank": "TE17"
+          }
+        }
+      }
+    },
+    {
+      "id": 17427,
+      "name": "Cairo Santos",
+      "position": "K",
+      "team": "CHI",
+      "boardRank": 182,
+      "espnRank": 182,
+      "draftRank": 281.0,
+      "adp": 164.08,
+      "positionRank": "K16",
+      "auctionValue": 0.0,
+      "percentOwned": 29.41,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "650036",
+        "status": "Active",
+        "date": "2026-11-27T01:27Z",
+        "headline": "Santos converted his only field-goal attempt and all four of his extra-point tries during Chicago's 39-35 win over the Detroit on Thursday.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/17427/cairo-santos",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/cairo-santos/",
+        "available": false,
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
+        "error": "History unavailable",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/k?season=2025",
+          "overallRank": 468,
+          "positionRank": "K42",
+          "average": 744.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 6.9,
+            "total": 55.0,
+            "games": 8,
+            "positionRank": "K23"
+          },
+          "finish": {
+            "ppg": 8.2,
+            "total": 82.0,
+            "games": 10,
+            "positionRank": "K11"
+          }
+        }
+      }
+    },
+    {
       "id": 4429059,
       "name": "Woody Marks",
       "position": "RB",
@@ -18982,10 +18860,10 @@ window.DRAFT_DATA = {
       "boardRank": 183,
       "espnRank": 183,
       "draftRank": 157.0,
-      "adp": 164.64,
+      "adp": 164.45,
       "positionRank": "RB47",
       "auctionValue": 1.0,
-      "percentOwned": 64.11,
+      "percentOwned": 63.38,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "650136",
@@ -19033,17 +18911,134 @@ window.DRAFT_DATA = {
       }
     },
     {
+      "id": 4428557,
+      "name": "Tyjae Spears",
+      "position": "RB",
+      "team": "TEN",
+      "boardRank": 184,
+      "espnRank": 184,
+      "draftRank": 154.0,
+      "adp": 165.07,
+      "positionRank": "RB48",
+      "auctionValue": 1.0,
+      "percentOwned": 16.3,
+      "injuryStatus": "INJURY_RESERVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/tyjae-spears/",
+        "available": true,
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
+        "items": [
+          {
+            "injury": "Knee Injury",
+            "period": "Week 5 (2026)",
+            "week": "Week 5",
+            "season": 2026,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 11,
+            "injuryReports": 3
+          },
+          {
+            "injury": "Ankle Injury",
+            "period": "Week 2 (2026)",
+            "week": "Week 2",
+            "season": 2026,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 1
+          },
+          {
+            "injury": "High Ankle Sprain",
+            "period": "Preseason (2025)",
+            "week": "Preseason",
+            "season": 2025,
+            "severity": "medium",
+            "severityColor": "#feea5e",
+            "gamesMissed": 4,
+            "injuryReports": 4
+          },
+          {
+            "injury": "Concussion",
+            "period": "Week 17 (2024)",
+            "week": "Week 17",
+            "season": 2024,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 1,
+            "injuryReports": 1
+          },
+          {
+            "injury": "Concussion",
+            "period": "Week 11 (2024)",
+            "week": "Week 11",
+            "season": 2024,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 1,
+            "injuryReports": 1
+          },
+          {
+            "injury": "Hamstring Strain",
+            "period": "Week 6 (2024)",
+            "week": "Week 6",
+            "season": 2024,
+            "severity": "medium",
+            "severityColor": "#feea5e",
+            "gamesMissed": 3,
+            "injuryReports": 3
+          },
+          {
+            "injury": "Ankle Sprain",
+            "period": "Week 2 (2024)",
+            "week": "Week 2",
+            "season": 2024,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 2
+          }
+        ]
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
+          "overallRank": 161,
+          "positionRank": "RB55",
+          "average": 161.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 4.9,
+            "total": 43.8,
+            "games": 9,
+            "positionRank": "RB51"
+          },
+          "finish": {
+            "ppg": 8.6,
+            "total": 77.1,
+            "games": 9,
+            "positionRank": "RB33"
+          }
+        }
+      }
+    },
+    {
       "id": 3054850,
       "name": "Alvin Kamara",
       "position": "RB",
       "team": "NO",
-      "boardRank": 184,
-      "espnRank": 184,
+      "boardRank": 185,
+      "espnRank": 185,
       "draftRank": 182.0,
-      "adp": 164.77,
-      "positionRank": "RB48",
+      "adp": 165.1,
+      "positionRank": "RB49",
       "auctionValue": 0.0,
-      "percentOwned": 56.37,
+      "percentOwned": 55.6,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "649303",
@@ -19192,93 +19187,75 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4428557,
-      "name": "Tyjae Spears",
+      "id": 4362619,
+      "name": "Chris Rodriguez Jr.",
       "position": "RB",
-      "team": "TEN",
-      "boardRank": 185,
-      "espnRank": 185,
-      "draftRank": 154.0,
-      "adp": 165.16,
-      "positionRank": "RB49",
-      "auctionValue": 1.0,
-      "percentOwned": 16.47,
-      "injuryStatus": "INJURY_RESERVE",
-      "injuryReport": null,
+      "team": "JAX",
+      "boardRank": 186,
+      "espnRank": 186,
+      "draftRank": 179.0,
+      "adp": 165.14,
+      "positionRank": "RB50",
+      "auctionValue": 0.0,
+      "percentOwned": 52.84,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "650150",
+        "status": "Active",
+        "date": "2026-11-27T22:11Z",
+        "headline": "With Bhayshul Tuten (ankle/foot) ruled out, Rodriguez is slated to operate as the Jaguars' top backfield option for Sunday's AFC South tilt against the...",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4362619/chris-rodriguez-jr",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
       "injuryHistory": {
         "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/tyjae-spears/",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/chris-rodriguez/",
         "available": true,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "fetchedAt": "2026-08-10T15:18:49.0390166Z",
         "items": [
           {
-            "injury": "Knee Injury",
-            "period": "Week 5 (2026)",
-            "week": "Week 5",
-            "season": 2026,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 11,
-            "injuryReports": 3
-          },
-          {
-            "injury": "Ankle Injury",
-            "period": "Week 2 (2026)",
-            "week": "Week 2",
-            "season": 2026,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 1
-          },
-          {
-            "injury": "High Ankle Sprain",
-            "period": "Preseason (2025)",
-            "week": "Preseason",
+            "injury": "Illness",
+            "period": "Week 16 (2025)",
+            "week": "Week 16",
             "season": 2025,
-            "severity": "medium",
-            "severityColor": "#feea5e",
-            "gamesMissed": 4,
-            "injuryReports": 4
-          },
-          {
-            "injury": "Concussion",
-            "period": "Week 17 (2024)",
-            "week": "Week 17",
-            "season": 2024,
             "severity": "low",
             "severityColor": "#72CF6B",
             "gamesMissed": 1,
             "injuryReports": 1
           },
           {
-            "injury": "Concussion",
-            "period": "Week 11 (2024)",
-            "week": "Week 11",
-            "season": 2024,
+            "injury": "Groin Injury",
+            "period": "Week 14 (2025)",
+            "week": "Week 14",
+            "season": 2025,
             "severity": "low",
             "severityColor": "#72CF6B",
             "gamesMissed": 1,
             "injuryReports": 1
           },
           {
-            "injury": "Hamstring Strain",
-            "period": "Week 6 (2024)",
-            "week": "Week 6",
-            "season": 2024,
-            "severity": "medium",
-            "severityColor": "#feea5e",
-            "gamesMissed": 3,
-            "injuryReports": 3
-          },
-          {
-            "injury": "Ankle Sprain",
-            "period": "Week 2 (2024)",
-            "week": "Week 2",
-            "season": 2024,
+            "injury": "Shoulder Injury",
+            "period": "Week 10 (2025)",
+            "week": "Week 10",
+            "season": 2025,
             "severity": "low",
             "severityColor": "#72CF6B",
             "gamesMissed": 0,
+            "injuryReports": 1
+          },
+          {
+            "injury": "Foot Sprain",
+            "period": "Week 16 (2023)",
+            "week": "Week 16",
+            "season": 2023,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 2,
             "injuryReports": 2
           }
         ]
@@ -19288,22 +19265,22 @@ window.DRAFT_DATA = {
         "adp": {
           "source": "FantasyData historical 2025 PPR ADP",
           "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
-          "overallRank": 161,
-          "positionRank": "RB55",
-          "average": 161.0
+          "overallRank": 241,
+          "positionRank": "RB71",
+          "average": 241.0
         },
         "splits": {
           "start": {
-            "ppg": 4.9,
-            "total": 43.8,
+            "ppg": 3.4,
+            "total": 30.4,
             "games": 9,
-            "positionRank": "RB51"
+            "positionRank": "RB67"
           },
           "finish": {
-            "ppg": 8.6,
-            "total": 77.1,
+            "ppg": 8.2,
+            "total": 74.1,
             "games": 9,
-            "positionRank": "RB33"
+            "positionRank": "RB36"
           }
         }
       }
@@ -19313,27 +19290,15 @@ window.DRAFT_DATA = {
       "name": "Hunter Henry",
       "position": "TE",
       "team": "NE",
-      "boardRank": 186,
-      "espnRank": 186,
+      "boardRank": 187,
+      "espnRank": 187,
       "draftRank": 192.0,
-      "adp": 165.25,
+      "adp": 165.22,
       "positionRank": "TE19",
       "auctionValue": 0.0,
-      "percentOwned": 45.3,
+      "percentOwned": 45.04,
       "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "647906",
-        "status": "Active",
-        "date": "2026-11-15T19:21Z",
-        "headline": "Henry caught two of three passes for 22 yards during the Patriots' 35-10 loss to the Lions on Sunday in Munich.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/3046439/hunter-henry",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
+      "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/hunter-henry/",
@@ -19492,13 +19457,13 @@ window.DRAFT_DATA = {
       "name": "Braelon Allen",
       "position": "RB",
       "team": "NYJ",
-      "boardRank": 187,
-      "espnRank": 187,
+      "boardRank": 188,
+      "espnRank": 188,
       "draftRank": 221.0,
-      "adp": 165.42,
-      "positionRank": "RB50",
+      "adp": 165.61,
+      "positionRank": "RB51",
       "auctionValue": 0.0,
-      "percentOwned": 65.69,
+      "percentOwned": 65.12,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "649250",
@@ -19561,13 +19526,13 @@ window.DRAFT_DATA = {
       "name": "Mike Gesicki",
       "position": "TE",
       "team": "CIN",
-      "boardRank": 188,
-      "espnRank": 188,
+      "boardRank": 189,
+      "espnRank": 189,
       "draftRank": 419.0,
-      "adp": 165.56,
+      "adp": 165.75,
       "positionRank": "TE20",
       "auctionValue": 0.0,
-      "percentOwned": 36.02,
+      "percentOwned": 37.99,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "649574",
@@ -19646,141 +19611,19 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4696044,
-      "name": "Kaelon Black",
-      "position": "RB",
-      "team": "SF",
-      "boardRank": 189,
-      "espnRank": 189,
-      "draftRank": 292.0,
-      "adp": 165.88,
-      "positionRank": "RB51",
-      "auctionValue": 0.0,
-      "percentOwned": 35.63,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": null,
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/kaelon-black/",
-        "available": true,
-        "fetchedAt": "2026-09-20T17:30:19.022969Z",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": null,
-          "finish": null
-        }
-      }
-    },
-    {
-      "id": -16004,
-      "name": "Bengals D/ST",
-      "position": "D/ST",
-      "team": "CIN",
-      "boardRank": 190,
-      "espnRank": 190,
-      "draftRank": 429.0,
-      "adp": 165.91,
-      "positionRank": "D/ST18",
-      "auctionValue": 0.0,
-      "percentOwned": 36.71,
-      "injuryStatus": null,
-      "injuryReport": null,
-      "injuryHistory": null,
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/dst?season=2025",
-          "overallRank": 248,
-          "positionRank": "D/ST23",
-          "average": 248.0
-        },
-        "splits": {
-          "start": {
-            "ppg": -0.4,
-            "total": -4.0,
-            "games": 9,
-            "positionRank": "D/ST32"
-          },
-          "finish": {
-            "ppg": 5.6,
-            "total": 50.0,
-            "games": 9,
-            "positionRank": "D/ST19"
-          }
-        }
-      }
-    },
-    {
-      "id": -16009,
-      "name": "Packers D/ST",
-      "position": "D/ST",
-      "team": "GB",
-      "boardRank": 191,
-      "espnRank": 191,
-      "draftRank": 342.0,
-      "adp": 166.07,
-      "positionRank": "D/ST19",
-      "auctionValue": 0.0,
-      "percentOwned": 24.84,
-      "injuryStatus": null,
-      "injuryReport": null,
-      "injuryHistory": null,
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/dst?season=2025",
-          "overallRank": 162,
-          "positionRank": "D/ST8",
-          "average": 162.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 5.6,
-            "total": 45.0,
-            "games": 8,
-            "positionRank": "D/ST19"
-          },
-          "finish": {
-            "ppg": 3.8,
-            "total": 38.0,
-            "games": 10,
-            "positionRank": "D/ST23"
-          }
-        }
-      }
-    },
-    {
       "id": 3052587,
       "name": "Baker Mayfield",
       "position": "QB",
       "team": "TB",
-      "boardRank": 192,
-      "espnRank": 192,
+      "boardRank": 190,
+      "espnRank": 190,
       "draftRank": 174.0,
-      "adp": 166.12,
+      "adp": 166.04,
       "positionRank": "QB25",
       "auctionValue": 0.0,
-      "percentOwned": 19.83,
+      "percentOwned": 20.66,
       "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649221",
-        "status": "Active",
-        "date": "2026-11-23T00:01Z",
-        "headline": "Mayfield completed 20 of 33 passes for 187 yards with two touchdowns and no interceptions and rushed six times for 36 yards in the...",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/3052587/baker-mayfield",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
+      "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/baker-mayfield/",
@@ -19915,17 +19758,146 @@ window.DRAFT_DATA = {
       }
     },
     {
+      "id": -16004,
+      "name": "Bengals D/ST",
+      "position": "D/ST",
+      "team": "CIN",
+      "boardRank": 191,
+      "espnRank": 191,
+      "draftRank": 429.0,
+      "adp": 166.09,
+      "positionRank": "D/ST18",
+      "auctionValue": 0.0,
+      "percentOwned": 36.66,
+      "injuryStatus": null,
+      "injuryReport": null,
+      "injuryHistory": null,
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/dst?season=2025",
+          "overallRank": 248,
+          "positionRank": "D/ST23",
+          "average": 248.0
+        },
+        "splits": {
+          "start": {
+            "ppg": -0.4,
+            "total": -4.0,
+            "games": 9,
+            "positionRank": "D/ST32"
+          },
+          "finish": {
+            "ppg": 5.6,
+            "total": 50.0,
+            "games": 9,
+            "positionRank": "D/ST19"
+          }
+        }
+      }
+    },
+    {
+      "id": 3050478,
+      "name": "Jake Elliott",
+      "position": "K",
+      "team": "PHI",
+      "boardRank": 192,
+      "espnRank": 192,
+      "draftRank": 489.0,
+      "adp": 166.25,
+      "positionRank": "K17",
+      "auctionValue": 0.0,
+      "percentOwned": 3.64,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "650058",
+        "status": "Active",
+        "date": "2026-11-27T02:33Z",
+        "headline": "Elliott converted both of his field-goal attempts and all three of his extra-point attempts during the Eagles' 39-38 win over the Cowboys on Thursday.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/3050478/jake-elliott",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/jake-elliott/",
+        "available": false,
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
+        "error": "History unavailable",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/k?season=2025",
+          "overallRank": 188,
+          "positionRank": "K10",
+          "average": 188.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 6.5,
+            "total": 52.0,
+            "games": 8,
+            "positionRank": "K26"
+          },
+          "finish": {
+            "ppg": 6.3,
+            "total": 57.0,
+            "games": 9,
+            "positionRank": "K23"
+          }
+        }
+      }
+    },
+    {
+      "id": 4696044,
+      "name": "Kaelon Black",
+      "position": "RB",
+      "team": "SF",
+      "boardRank": 193,
+      "espnRank": 193,
+      "draftRank": 292.0,
+      "adp": 166.26,
+      "positionRank": "RB52",
+      "auctionValue": 0.0,
+      "percentOwned": 35.06,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/kaelon-black/",
+        "available": true,
+        "fetchedAt": "2026-09-20T17:30:19.022969Z",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": null,
+          "finish": null
+        }
+      }
+    },
+    {
       "id": 4361411,
       "name": "Pat Freiermuth",
       "position": "TE",
       "team": "PIT",
-      "boardRank": 193,
-      "espnRank": 193,
+      "boardRank": 194,
+      "espnRank": 194,
       "draftRank": 304.0,
-      "adp": 166.24,
+      "adp": 166.46,
       "positionRank": "TE21",
       "auctionValue": 0.0,
-      "percentOwned": 44.84,
+      "percentOwned": 44.85,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "650308",
@@ -20054,159 +20026,41 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4362619,
-      "name": "Chris Rodriguez Jr.",
-      "position": "RB",
-      "team": "JAX",
-      "boardRank": 194,
-      "espnRank": 194,
-      "draftRank": 179.0,
-      "adp": 166.47,
-      "positionRank": "RB52",
-      "auctionValue": 0.0,
-      "percentOwned": 43.02,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "650150",
-        "status": "Active",
-        "date": "2026-11-27T22:11Z",
-        "headline": "With Bhayshul Tuten (ankle/foot) ruled out, Rodriguez is slated to operate as the Jaguars' top backfield option for Sunday's AFC South tilt against the...",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4362619/chris-rodriguez-jr",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/chris-rodriguez/",
-        "available": true,
-        "fetchedAt": "2026-08-10T15:18:49.0390166Z",
-        "items": [
-          {
-            "injury": "Illness",
-            "period": "Week 16 (2025)",
-            "week": "Week 16",
-            "season": 2025,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 1,
-            "injuryReports": 1
-          },
-          {
-            "injury": "Groin Injury",
-            "period": "Week 14 (2025)",
-            "week": "Week 14",
-            "season": 2025,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 1,
-            "injuryReports": 1
-          },
-          {
-            "injury": "Shoulder Injury",
-            "period": "Week 10 (2025)",
-            "week": "Week 10",
-            "season": 2025,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 1
-          },
-          {
-            "injury": "Foot Sprain",
-            "period": "Week 16 (2023)",
-            "week": "Week 16",
-            "season": 2023,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 2,
-            "injuryReports": 2
-          }
-        ]
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
-          "overallRank": 241,
-          "positionRank": "RB71",
-          "average": 241.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 3.4,
-            "total": 30.4,
-            "games": 9,
-            "positionRank": "RB67"
-          },
-          "finish": {
-            "ppg": 8.2,
-            "total": 74.1,
-            "games": 9,
-            "positionRank": "RB36"
-          }
-        }
-      }
-    },
-    {
-      "id": 3050478,
-      "name": "Jake Elliott",
-      "position": "K",
-      "team": "PHI",
+      "id": -16009,
+      "name": "Packers D/ST",
+      "position": "D/ST",
+      "team": "GB",
       "boardRank": 195,
       "espnRank": 195,
-      "draftRank": 489.0,
-      "adp": 166.6,
-      "positionRank": "K17",
+      "draftRank": 342.0,
+      "adp": 166.51,
+      "positionRank": "D/ST19",
       "auctionValue": 0.0,
-      "percentOwned": 3.64,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "650058",
-        "status": "Active",
-        "date": "2026-11-27T02:33Z",
-        "headline": "Elliott converted both of his field-goal attempts and all three of his extra-point attempts during the Eagles' 39-38 win over the Cowboys on Thursday.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/3050478/jake-elliott",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/jake-elliott/",
-        "available": false,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
-        "error": "History unavailable",
-        "items": []
-      },
+      "percentOwned": 24.84,
+      "injuryStatus": null,
+      "injuryReport": null,
+      "injuryHistory": null,
       "previousSeason": {
         "season": 2025,
         "adp": {
           "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/k?season=2025",
-          "overallRank": 188,
-          "positionRank": "K10",
-          "average": 188.0
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/dst?season=2025",
+          "overallRank": 162,
+          "positionRank": "D/ST8",
+          "average": 162.0
         },
         "splits": {
           "start": {
-            "ppg": 6.5,
-            "total": 52.0,
+            "ppg": 5.6,
+            "total": 45.0,
             "games": 8,
-            "positionRank": "K26"
+            "positionRank": "D/ST19"
           },
           "finish": {
-            "ppg": 6.3,
-            "total": 57.0,
-            "games": 9,
-            "positionRank": "K23"
+            "ppg": 3.8,
+            "total": 38.0,
+            "games": 10,
+            "positionRank": "D/ST23"
           }
         }
       }
@@ -20219,10 +20073,10 @@ window.DRAFT_DATA = {
       "boardRank": 196,
       "espnRank": 196,
       "draftRank": 1743.0,
-      "adp": 166.78,
+      "adp": 166.64,
       "positionRank": "K18",
       "auctionValue": 0.0,
-      "percentOwned": 31.79,
+      "percentOwned": 32.25,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "649338",
@@ -20241,7 +20095,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/jason-sanders/",
         "available": false,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
         "error": "History unavailable",
         "items": []
       },
@@ -20271,36 +20125,97 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4869645,
-      "name": "Caleb Douglas",
-      "position": "WR",
-      "team": "MIA",
+      "id": 16339,
+      "name": "Brandon McManus",
+      "position": "K",
+      "team": "LAR",
       "boardRank": 197,
       "espnRank": 197,
-      "draftRank": 214.0,
-      "adp": 166.89,
-      "positionRank": "WR62",
+      "draftRank": 1767.0,
+      "adp": 166.74,
+      "positionRank": "K19",
       "auctionValue": 0.0,
-      "percentOwned": 38.05,
+      "percentOwned": 0.49,
       "injuryStatus": "ACTIVE",
-      "injuryReport": null,
+      "injuryReport": {
+        "id": "649927",
+        "status": "Active",
+        "date": "2026-11-26T17:31Z",
+        "headline": "McManus made all four of his field-goal tries and both of his point-after attempts Thursday in a 26-13 victory over Green Bay.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/16339/brandon-mcmanus",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
       "injuryHistory": {
         "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/caleb-douglas/",
-        "available": true,
-        "fetchedAt": "2026-11-19T22:41:12.0053451Z",
-        "items": [
-          {
-            "injury": "Ankle Injury",
-            "period": "Week 2 (2026)",
-            "week": "Week 2",
-            "season": 2026,
-            "severity": "medium",
-            "severityColor": "#feea5e",
-            "gamesMissed": 3,
-            "injuryReports": 3
+        "sourceUrl": "https://www.playerprofiler.com/nfl/brandon-mcmanus/",
+        "available": false,
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
+        "error": "History unavailable",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/k?season=2025",
+          "overallRank": 243,
+          "positionRank": "K18",
+          "average": 243.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 6.0,
+            "total": 48.0,
+            "games": 8,
+            "positionRank": "K31"
+          },
+          "finish": {
+            "ppg": 6.6,
+            "total": 66.0,
+            "games": 10,
+            "positionRank": "K22"
           }
-        ]
+        }
+      }
+    },
+    {
+      "id": 5082424,
+      "name": "Dominic Zvada",
+      "position": "K",
+      "team": "NYG",
+      "boardRank": 198,
+      "espnRank": 198,
+      "draftRank": 495.0,
+      "adp": 166.79,
+      "positionRank": "K20",
+      "auctionValue": 0.0,
+      "percentOwned": 37.25,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "649331",
+        "status": "Active",
+        "date": "2026-11-23T05:12Z",
+        "headline": "Zvada made three of four field-goal attempts and both PATs in Sunday's 23-18 win over the Jaguars.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/5082424/dominic-zvada",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/dominic-zvada/",
+        "available": false,
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
+        "error": "History unavailable",
+        "items": []
       },
       "previousSeason": {
         "season": 2025,
@@ -20316,13 +20231,13 @@ window.DRAFT_DATA = {
       "name": "Tre Tucker",
       "position": "WR",
       "team": "LV",
-      "boardRank": 198,
-      "espnRank": 198,
+      "boardRank": 199,
+      "espnRank": 199,
       "draftRank": 219.0,
-      "adp": 166.89,
-      "positionRank": "WR63",
+      "adp": 166.92,
+      "positionRank": "WR62",
       "auctionValue": 0.0,
-      "percentOwned": 48.58,
+      "percentOwned": 47.94,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "649301",
@@ -20364,121 +20279,19 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 5082424,
-      "name": "Dominic Zvada",
-      "position": "K",
-      "team": "NYG",
-      "boardRank": 199,
-      "espnRank": 199,
-      "draftRank": 495.0,
-      "adp": 167.0,
-      "positionRank": "K19",
-      "auctionValue": 0.0,
-      "percentOwned": 36.78,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649331",
-        "status": "Active",
-        "date": "2026-11-23T05:12Z",
-        "headline": "Zvada made three of four field-goal attempts and both PATs in Sunday's 23-18 win over the Jaguars.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/5082424/dominic-zvada",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/dominic-zvada/",
-        "available": false,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
-        "error": "History unavailable",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": null,
-          "finish": null
-        }
-      }
-    },
-    {
-      "id": 4697745,
-      "name": "Tyler Loop",
-      "position": "K",
-      "team": "BAL",
-      "boardRank": 200,
-      "espnRank": 200,
-      "draftRank": 279.0,
-      "adp": 167.04,
-      "positionRank": "K20",
-      "auctionValue": 1.0,
-      "percentOwned": 16.26,
-      "injuryStatus": "INJURY_RESERVE",
-      "injuryReport": null,
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/tyler-loop/",
-        "available": false,
-        "fetchedAt": "2026-11-27T23:31:03.0478115Z",
-        "error": "History unavailable",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/k?season=2025",
-          "overallRank": 212,
-          "positionRank": "K13",
-          "average": 212.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 8.0,
-            "total": 64.0,
-            "games": 8,
-            "positionRank": "K14"
-          },
-          "finish": {
-            "ppg": 8.0,
-            "total": 80.0,
-            "games": 10,
-            "positionRank": "K14"
-          }
-        }
-      }
-    },
-    {
       "id": 4433970,
       "name": "J.J. McCarthy",
       "position": "QB",
       "team": "NYG",
-      "boardRank": 201,
-      "espnRank": 201,
+      "boardRank": 200,
+      "espnRank": 200,
       "draftRank": 451.0,
-      "adp": 167.11,
+      "adp": 166.96,
       "positionRank": "QB26",
       "auctionValue": 0.0,
-      "percentOwned": 33.91,
+      "percentOwned": 35.63,
       "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649291",
-        "status": "Active",
-        "date": "2026-11-23T02:57Z",
-        "headline": "McCarthy completed 18 of 38 passes for 173 yards with a touchdown and no interceptions and rushed seven times for 33 yards in the...",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4433970/jj-mccarthy",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
+      "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/jj-mccarthy/",
@@ -20563,15 +20376,150 @@ window.DRAFT_DATA = {
       }
     },
     {
+      "id": 4038441,
+      "name": "Justice Hill",
+      "position": "RB",
+      "team": "BAL",
+      "boardRank": 201,
+      "espnRank": 201,
+      "draftRank": 289.0,
+      "adp": 167.03,
+      "positionRank": "RB53",
+      "auctionValue": 0.0,
+      "percentOwned": 34.56,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/justice-hill/",
+        "available": false,
+        "fetchedAt": "2026-09-14T19:26:34.3430039Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
+          "overallRank": 199,
+          "positionRank": "RB62",
+          "average": 199.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 7.1,
+            "total": 56.9,
+            "games": 8,
+            "positionRank": "RB43"
+          },
+          "finish": {
+            "ppg": 1.2,
+            "total": 11.8,
+            "games": 10,
+            "positionRank": "RB89"
+          }
+        }
+      }
+    },
+    {
+      "id": 4869645,
+      "name": "Caleb Douglas",
+      "position": "WR",
+      "team": "MIA",
+      "boardRank": 202,
+      "espnRank": 202,
+      "draftRank": 214.0,
+      "adp": 167.09,
+      "positionRank": "WR63",
+      "auctionValue": 0.0,
+      "percentOwned": 38.02,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/caleb-douglas/",
+        "available": true,
+        "fetchedAt": "2026-11-19T22:41:12.0053451Z",
+        "items": [
+          {
+            "injury": "Ankle Injury",
+            "period": "Week 2 (2026)",
+            "week": "Week 2",
+            "season": 2026,
+            "severity": "medium",
+            "severityColor": "#feea5e",
+            "gamesMissed": 3,
+            "injuryReports": 3
+          }
+        ]
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": null,
+          "finish": null
+        }
+      }
+    },
+    {
+      "id": 4697745,
+      "name": "Tyler Loop",
+      "position": "K",
+      "team": "BAL",
+      "boardRank": 203,
+      "espnRank": 203,
+      "draftRank": 279.0,
+      "adp": 167.12,
+      "positionRank": "K21",
+      "auctionValue": 1.0,
+      "percentOwned": 16.15,
+      "injuryStatus": "INJURY_RESERVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/tyler-loop/",
+        "available": false,
+        "fetchedAt": "2026-11-27T23:31:03.0478115Z",
+        "error": "History unavailable",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/k?season=2025",
+          "overallRank": 212,
+          "positionRank": "K13",
+          "average": 212.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 8.0,
+            "total": 64.0,
+            "games": 8,
+            "positionRank": "K14"
+          },
+          "finish": {
+            "ppg": 8.0,
+            "total": 80.0,
+            "games": 10,
+            "positionRank": "K14"
+          }
+        }
+      }
+    },
+    {
       "id": 4361529,
       "name": "Isiah Pacheco",
       "position": "RB",
       "team": "DET",
-      "boardRank": 202,
-      "espnRank": 202,
+      "boardRank": 204,
+      "espnRank": 204,
       "draftRank": 173.0,
-      "adp": 167.18,
-      "positionRank": "RB53",
+      "adp": 167.15,
+      "positionRank": "RB54",
       "auctionValue": 0.0,
       "percentOwned": 12.39,
       "injuryStatus": "INJURY_RESERVE",
@@ -20670,351 +20618,17 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4038441,
-      "name": "Justice Hill",
-      "position": "RB",
-      "team": "BAL",
-      "boardRank": 203,
-      "espnRank": 203,
-      "draftRank": 289.0,
-      "adp": 167.18,
-      "positionRank": "RB54",
-      "auctionValue": 0.0,
-      "percentOwned": 34.86,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649232",
-        "status": "Active",
-        "date": "2026-11-23T00:21Z",
-        "headline": "Hill carried the ball six times for 69 yards and a touchdown and caught four of five targets for 27 yards in Sunday's 35-33...",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4038441/justice-hill",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/justice-hill/",
-        "available": false,
-        "fetchedAt": "2026-09-14T19:26:34.3430039Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
-          "overallRank": 199,
-          "positionRank": "RB62",
-          "average": 199.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 7.1,
-            "total": 56.9,
-            "games": 8,
-            "positionRank": "RB43"
-          },
-          "finish": {
-            "ppg": 1.2,
-            "total": 11.8,
-            "games": 10,
-            "positionRank": "RB89"
-          }
-        }
-      }
-    },
-    {
-      "id": 5083754,
-      "name": "Ryan Flournoy",
-      "position": "WR",
-      "team": "DAL",
-      "boardRank": 204,
-      "espnRank": 204,
-      "draftRank": 303.0,
-      "adp": 167.2,
-      "positionRank": "WR64",
-      "auctionValue": 0.0,
-      "percentOwned": 39.28,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "650282",
-        "status": "Active",
-        "date": "2026-11-28T05:10Z",
-        "headline": "Flournoy wasn't targeted in Thursday's 39-38 loss to the Eagles.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/5083754/ryan-flournoy",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/ryan-flournoy/",
-        "available": true,
-        "fetchedAt": "2026-11-19T22:41:12.0053451Z",
-        "items": [
-          {
-            "injury": "Knee Injury",
-            "period": "Week 15 (2025)",
-            "week": "Week 15",
-            "season": 2025,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 1,
-            "injuryReports": 1
-          },
-          {
-            "injury": "Ankle Injury",
-            "period": "Week 7 (2024)",
-            "week": "Week 7",
-            "season": 2024,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 1
-          }
-        ]
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": {
-            "ppg": 4.9,
-            "total": 44.3,
-            "games": 9,
-            "positionRank": "WR83"
-          },
-          "finish": {
-            "ppg": 8.8,
-            "total": 78.9,
-            "games": 9,
-            "positionRank": "WR36"
-          }
-        }
-      }
-    },
-    {
-      "id": 16339,
-      "name": "Brandon McManus",
-      "position": "K",
-      "team": "LAR",
-      "boardRank": 205,
-      "espnRank": 205,
-      "draftRank": 1767.0,
-      "adp": 167.31,
-      "positionRank": "K21",
-      "auctionValue": 0.0,
-      "percentOwned": 0.49,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649927",
-        "status": "Active",
-        "date": "2026-11-26T17:31Z",
-        "headline": "McManus made all four of his field-goal tries and both of his point-after attempts Thursday in a 26-13 victory over Green Bay.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/16339/brandon-mcmanus",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/brandon-mcmanus/",
-        "available": false,
-        "fetchedAt": "2026-08-10T15:18:49.0390166Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/k?season=2025",
-          "overallRank": 243,
-          "positionRank": "K18",
-          "average": 243.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 6.0,
-            "total": 48.0,
-            "games": 8,
-            "positionRank": "K31"
-          },
-          "finish": {
-            "ppg": 6.6,
-            "total": 66.0,
-            "games": 10,
-            "positionRank": "K22"
-          }
-        }
-      }
-    },
-    {
-      "id": 3116389,
-      "name": "Samaje Perine",
-      "position": "RB",
-      "team": "CIN",
-      "boardRank": 206,
-      "espnRank": 206,
-      "draftRank": 199.0,
-      "adp": 167.35,
-      "positionRank": "RB55",
-      "auctionValue": 0.0,
-      "percentOwned": 22.52,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649626",
-        "status": "Active",
-        "date": "2026-11-25T00:08Z",
-        "headline": "Perine turned six carries into 26 yards and caught all four of his targets for 71 yards during the Bengals' 22-20 loss to the...",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/3116389/samaje-perine",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/samaje-perine/",
-        "available": true,
-        "fetchedAt": "2026-11-26T23:53:35.5478565Z",
-        "items": [
-          {
-            "injury": "Ankle Sprain",
-            "period": "Week 9 (2025)",
-            "week": "Week 9",
-            "season": 2025,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 2,
-            "injuryReports": 2
-          },
-          {
-            "injury": "Knee Soreness",
-            "period": "Week 13 (2023)",
-            "week": "Week 13",
-            "season": 2023,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 1
-          },
-          {
-            "injury": "Ankle sprain",
-            "period": "Preseason (2018)",
-            "week": "Preseason",
-            "season": 2018,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 0
-          },
-          {
-            "injury": "Groin strain",
-            "period": "Week 15 (2017)",
-            "week": "Week 15",
-            "season": 2017,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 1
-          },
-          {
-            "injury": "Finger sprain",
-            "period": "Week 11 (2017)",
-            "week": "Week 11",
-            "season": 2017,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 1
-          }
-        ]
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": {
-            "ppg": 3.8,
-            "total": 33.8,
-            "games": 9,
-            "positionRank": "RB61"
-          },
-          "finish": {
-            "ppg": 5.0,
-            "total": 44.6,
-            "games": 9,
-            "positionRank": "RB54"
-          }
-        }
-      }
-    },
-    {
-      "id": -16019,
-      "name": "Giants D/ST",
-      "position": "D/ST",
-      "team": "NYG",
-      "boardRank": 207,
-      "espnRank": 207,
-      "draftRank": 510.0,
-      "adp": 167.37,
-      "positionRank": "D/ST20",
-      "auctionValue": 0.0,
-      "percentOwned": 41.84,
-      "injuryStatus": null,
-      "injuryReport": null,
-      "injuryHistory": null,
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/dst?season=2025",
-          "overallRank": 224,
-          "positionRank": "D/ST18",
-          "average": 224.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 1.2,
-            "total": 11.0,
-            "games": 9,
-            "positionRank": "D/ST31"
-          },
-          "finish": {
-            "ppg": 5.9,
-            "total": 53.0,
-            "games": 9,
-            "positionRank": "D/ST17"
-          }
-        }
-      }
-    },
-    {
       "id": 2977187,
       "name": "Cooper Kupp",
       "position": "WR",
       "team": "SEA",
-      "boardRank": 208,
-      "espnRank": 208,
+      "boardRank": 205,
+      "espnRank": 205,
       "draftRank": 325.0,
-      "adp": 167.41,
-      "positionRank": "WR65",
+      "adp": 167.3,
+      "positionRank": "WR64",
       "auctionValue": 0.0,
-      "percentOwned": 7.1,
+      "percentOwned": 7.06,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "648274",
@@ -21193,31 +20807,282 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4373626,
-      "name": "Tyler Allgeier",
-      "position": "RB",
-      "team": "ARI",
-      "boardRank": 209,
-      "espnRank": 209,
-      "draftRank": 185.0,
-      "adp": 167.48,
-      "positionRank": "RB56",
+      "id": -16019,
+      "name": "Giants D/ST",
+      "position": "D/ST",
+      "team": "NYG",
+      "boardRank": 206,
+      "espnRank": 206,
+      "draftRank": 510.0,
+      "adp": 167.3,
+      "positionRank": "D/ST20",
       "auctionValue": 0.0,
-      "percentOwned": 50.65,
+      "percentOwned": 42.08,
+      "injuryStatus": null,
+      "injuryReport": null,
+      "injuryHistory": null,
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/dst?season=2025",
+          "overallRank": 224,
+          "positionRank": "D/ST18",
+          "average": 224.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 1.2,
+            "total": 11.0,
+            "games": 9,
+            "positionRank": "D/ST31"
+          },
+          "finish": {
+            "ppg": 5.9,
+            "total": 53.0,
+            "games": 9,
+            "positionRank": "D/ST17"
+          }
+        }
+      }
+    },
+    {
+      "id": 3116389,
+      "name": "Samaje Perine",
+      "position": "RB",
+      "team": "CIN",
+      "boardRank": 207,
+      "espnRank": 207,
+      "draftRank": 199.0,
+      "adp": 167.35,
+      "positionRank": "RB55",
+      "auctionValue": 0.0,
+      "percentOwned": 22.61,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
-        "id": "649212",
+        "id": "649626",
         "status": "Active",
-        "date": "2026-11-22T23:47Z",
-        "headline": "Allgeier carried the ball seven times for 23 yards in Sunday's 34-7 loss to Kansas City.",
+        "date": "2026-11-25T00:08Z",
+        "headline": "Perine turned six carries into 26 yards and caught all four of his targets for 71 yards during the Bengals' 22-20 loss to the...",
         "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4373626/tyler-allgeier",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/3116389/samaje-perine",
         "type": null,
         "location": null,
         "detail": null,
         "side": null,
         "returnDate": null
       },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/samaje-perine/",
+        "available": true,
+        "fetchedAt": "2026-11-26T23:53:35.5478565Z",
+        "items": [
+          {
+            "injury": "Ankle Sprain",
+            "period": "Week 9 (2025)",
+            "week": "Week 9",
+            "season": 2025,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 2,
+            "injuryReports": 2
+          },
+          {
+            "injury": "Knee Soreness",
+            "period": "Week 13 (2023)",
+            "week": "Week 13",
+            "season": 2023,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 1
+          },
+          {
+            "injury": "Ankle sprain",
+            "period": "Preseason (2018)",
+            "week": "Preseason",
+            "season": 2018,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 0
+          },
+          {
+            "injury": "Groin strain",
+            "period": "Week 15 (2017)",
+            "week": "Week 15",
+            "season": 2017,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 1
+          },
+          {
+            "injury": "Finger sprain",
+            "period": "Week 11 (2017)",
+            "week": "Week 11",
+            "season": 2017,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 1
+          }
+        ]
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": {
+            "ppg": 3.8,
+            "total": 33.8,
+            "games": 9,
+            "positionRank": "RB61"
+          },
+          "finish": {
+            "ppg": 5.0,
+            "total": 44.6,
+            "games": 9,
+            "positionRank": "RB54"
+          }
+        }
+      }
+    },
+    {
+      "id": -16028,
+      "name": "Commanders D/ST",
+      "position": "D/ST",
+      "team": "WSH",
+      "boardRank": 208,
+      "espnRank": 208,
+      "draftRank": 518.0,
+      "adp": 167.43,
+      "positionRank": "D/ST21",
+      "auctionValue": 0.0,
+      "percentOwned": 61.55,
+      "injuryStatus": null,
+      "injuryReport": null,
+      "injuryHistory": null,
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": {
+            "ppg": 3.1,
+            "total": 28.0,
+            "games": 9,
+            "positionRank": "D/ST26"
+          },
+          "finish": {
+            "ppg": 1.3,
+            "total": 12.0,
+            "games": 9,
+            "positionRank": "D/ST32"
+          }
+        }
+      }
+    },
+    {
+      "id": -16006,
+      "name": "Cowboys D/ST",
+      "position": "D/ST",
+      "team": "DAL",
+      "boardRank": 209,
+      "espnRank": 209,
+      "draftRank": 425.0,
+      "adp": 167.56,
+      "positionRank": "D/ST22",
+      "auctionValue": 0.0,
+      "percentOwned": 16.19,
+      "injuryStatus": null,
+      "injuryReport": null,
+      "injuryHistory": null,
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/dst?season=2025",
+          "overallRank": 202,
+          "positionRank": "D/ST12",
+          "average": 202.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 2.4,
+            "total": 22.0,
+            "games": 9,
+            "positionRank": "D/ST28"
+          },
+          "finish": {
+            "ppg": 3.1,
+            "total": 28.0,
+            "games": 9,
+            "positionRank": "D/ST27"
+          }
+        }
+      }
+    },
+    {
+      "id": 4688380,
+      "name": "Cam Ward",
+      "position": "QB",
+      "team": "TEN",
+      "boardRank": 210,
+      "espnRank": 210,
+      "draftRank": 321.0,
+      "adp": 167.58,
+      "positionRank": "QB27",
+      "auctionValue": 0.0,
+      "percentOwned": 26.19,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/cameron-ward/",
+        "available": true,
+        "fetchedAt": "2026-08-02T02:02:59.7838165Z",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/qb?season=2025",
+          "overallRank": 198,
+          "positionRank": "QB26",
+          "average": 198.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 8.1,
+            "total": 73.0,
+            "games": 9,
+            "positionRank": "QB32"
+          },
+          "finish": {
+            "ppg": 13.3,
+            "total": 120.1,
+            "games": 9,
+            "positionRank": "QB17"
+          }
+        }
+      }
+    },
+    {
+      "id": 4373626,
+      "name": "Tyler Allgeier",
+      "position": "RB",
+      "team": "ARI",
+      "boardRank": 211,
+      "espnRank": 211,
+      "draftRank": 185.0,
+      "adp": 167.6,
+      "positionRank": "RB56",
+      "auctionValue": 0.0,
+      "percentOwned": 49.76,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/tyler-allgeier/",
@@ -21272,59 +21137,25 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": -16028,
-      "name": "Commanders D/ST",
-      "position": "D/ST",
-      "team": "WSH",
-      "boardRank": 210,
-      "espnRank": 210,
-      "draftRank": 518.0,
-      "adp": 167.51,
-      "positionRank": "D/ST21",
+      "id": 5083754,
+      "name": "Ryan Flournoy",
+      "position": "WR",
+      "team": "DAL",
+      "boardRank": 212,
+      "espnRank": 212,
+      "draftRank": 303.0,
+      "adp": 167.64,
+      "positionRank": "WR65",
       "auctionValue": 0.0,
-      "percentOwned": 61.29,
-      "injuryStatus": null,
-      "injuryReport": null,
-      "injuryHistory": null,
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": {
-            "ppg": 3.1,
-            "total": 28.0,
-            "games": 9,
-            "positionRank": "D/ST26"
-          },
-          "finish": {
-            "ppg": 1.3,
-            "total": 12.0,
-            "games": 9,
-            "positionRank": "D/ST32"
-          }
-        }
-      }
-    },
-    {
-      "id": 4688380,
-      "name": "Cam Ward",
-      "position": "QB",
-      "team": "TEN",
-      "boardRank": 211,
-      "espnRank": 211,
-      "draftRank": 321.0,
-      "adp": 167.61,
-      "positionRank": "QB27",
-      "auctionValue": 0.0,
-      "percentOwned": 26.81,
+      "percentOwned": 39.29,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
-        "id": "649207",
+        "id": "650282",
         "status": "Active",
-        "date": "2026-11-22T23:38Z",
-        "headline": "Ward completed 21 of 30 passes for 248 yards with two touchdowns and no interceptions while rushing twice for three yards and another score...",
+        "date": "2026-11-28T05:10Z",
+        "headline": "Flournoy wasn't targeted in Thursday's 39-38 loss to the Eagles.",
         "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4688380/cam-ward",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/5083754/ryan-flournoy",
         "type": null,
         "location": null,
         "detail": null,
@@ -21333,72 +21164,47 @@ window.DRAFT_DATA = {
       },
       "injuryHistory": {
         "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/cameron-ward/",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/ryan-flournoy/",
         "available": true,
-        "fetchedAt": "2026-08-02T02:02:59.7838165Z",
-        "items": []
+        "fetchedAt": "2026-11-19T22:41:12.0053451Z",
+        "items": [
+          {
+            "injury": "Knee Injury",
+            "period": "Week 15 (2025)",
+            "week": "Week 15",
+            "season": 2025,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 1,
+            "injuryReports": 1
+          },
+          {
+            "injury": "Ankle Injury",
+            "period": "Week 7 (2024)",
+            "week": "Week 7",
+            "season": 2024,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 1
+          }
+        ]
       },
       "previousSeason": {
         "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/qb?season=2025",
-          "overallRank": 198,
-          "positionRank": "QB26",
-          "average": 198.0
-        },
+        "adp": null,
         "splits": {
           "start": {
-            "ppg": 8.1,
-            "total": 73.0,
+            "ppg": 4.9,
+            "total": 44.3,
             "games": 9,
-            "positionRank": "QB32"
+            "positionRank": "WR83"
           },
           "finish": {
-            "ppg": 13.3,
-            "total": 120.1,
+            "ppg": 8.8,
+            "total": 78.9,
             "games": 9,
-            "positionRank": "QB17"
-          }
-        }
-      }
-    },
-    {
-      "id": -16006,
-      "name": "Cowboys D/ST",
-      "position": "D/ST",
-      "team": "DAL",
-      "boardRank": 212,
-      "espnRank": 212,
-      "draftRank": 425.0,
-      "adp": 167.62,
-      "positionRank": "D/ST22",
-      "auctionValue": 0.0,
-      "percentOwned": 16.19,
-      "injuryStatus": null,
-      "injuryReport": null,
-      "injuryHistory": null,
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/dst?season=2025",
-          "overallRank": 202,
-          "positionRank": "D/ST12",
-          "average": 202.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 2.4,
-            "total": 22.0,
-            "games": 9,
-            "positionRank": "D/ST28"
-          },
-          "finish": {
-            "ppg": 3.1,
-            "total": 28.0,
-            "games": 9,
-            "positionRank": "D/ST27"
+            "positionRank": "WR36"
           }
         }
       }
@@ -21411,24 +21217,12 @@ window.DRAFT_DATA = {
       "boardRank": 213,
       "espnRank": 213,
       "draftRank": 206.0,
-      "adp": 167.86,
+      "adp": 167.72,
       "positionRank": "WR66",
       "auctionValue": 0.0,
-      "percentOwned": 16.69,
+      "percentOwned": 16.55,
       "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "648129",
-        "status": "Active",
-        "date": "2026-11-16T05:27Z",
-        "headline": "Shaheed caught one pass for eight yards on two targets in Sunday's 21-13 win over the Raiders.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4032473/rashid-shaheed",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
+      "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/rashid-shaheed/",
@@ -21510,24 +21304,12 @@ window.DRAFT_DATA = {
       "boardRank": 214,
       "espnRank": 214,
       "draftRank": 391.0,
-      "adp": 167.91,
+      "adp": 167.77,
       "positionRank": "QB28",
       "auctionValue": 0.0,
-      "percentOwned": 48.5,
+      "percentOwned": 51.73,
       "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "648015",
-        "status": "Active",
-        "date": "2026-11-16T00:06Z",
-        "headline": "Watson completed 25 of 40 passes for 312 yards with no touchdowns and one interception while adding eight rushes for 49 yards and a...",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/3122840/deshaun-watson",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
+      "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/deshaun-watson/",
@@ -21632,136 +21414,23 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 5083315,
-      "name": "Kenyon Sadiq",
-      "position": "TE",
-      "team": "NYJ",
-      "boardRank": 215,
-      "espnRank": 215,
-      "draftRank": 226.0,
-      "adp": 167.98,
-      "positionRank": "TE22",
-      "auctionValue": 0.0,
-      "percentOwned": 14.79,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649310",
-        "status": "Active",
-        "date": "2026-11-23T04:32Z",
-        "headline": "Sadiq caught all three of his targets for 30 yards during Sunday's 27-24 win over the Chargers.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/5083315/kenyon-sadiq",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/kenyon-sadiq/",
-        "available": true,
-        "fetchedAt": "2026-10-17T17:16:28.2709879Z",
-        "items": [
-          {
-            "injury": "Concussion",
-            "period": "Week 5 (2026)",
-            "week": "Week 5",
-            "season": 2026,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 0
-          },
-          {
-            "injury": "Back Injury",
-            "period": "Week 3 (2026)",
-            "week": "Week 3",
-            "season": 2026,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 1
-          },
-          {
-            "injury": "Hernia Surgery",
-            "period": "Preseason (2026)",
-            "week": "Preseason",
-            "season": 2026,
-            "severity": "medium",
-            "severityColor": "#feea5e",
-            "gamesMissed": 0,
-            "injuryReports": 0
-          }
-        ]
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": null,
-          "finish": null
-        }
-      }
-    },
-    {
-      "id": -16024,
-      "name": "Chargers D/ST",
-      "position": "D/ST",
-      "team": "LAC",
-      "boardRank": 216,
-      "espnRank": 216,
-      "draftRank": 252.0,
-      "adp": 168.04,
-      "positionRank": "D/ST23",
-      "auctionValue": 0.0,
-      "percentOwned": 21.69,
-      "injuryStatus": null,
-      "injuryReport": null,
-      "injuryHistory": null,
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/dst?season=2025",
-          "overallRank": 223,
-          "positionRank": "D/ST17",
-          "average": 223.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 5.9,
-            "total": 53.0,
-            "games": 9,
-            "positionRank": "D/ST16"
-          },
-          "finish": {
-            "ppg": 8.1,
-            "total": 73.0,
-            "games": 9,
-            "positionRank": "D/ST9"
-          }
-        }
-      }
-    },
-    {
       "id": 3912547,
       "name": "Sam Darnold",
       "position": "QB",
       "team": "SEA",
-      "boardRank": 217,
-      "espnRank": 217,
+      "boardRank": 215,
+      "espnRank": 215,
       "draftRank": 297.0,
-      "adp": 168.04,
+      "adp": 167.86,
       "positionRank": "QB29",
       "auctionValue": 0.0,
-      "percentOwned": 18.79,
+      "percentOwned": 18.93,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
-        "id": "650146",
+        "id": "650377",
         "status": "Active",
-        "date": "2026-11-27T22:00Z",
-        "headline": "Darnold (quadriceps) doesn't have a designation for Sunday's game at San Francisco, Gregg Bell of Sports Radio 93.3 KJR Seattle reports.",
+        "date": "2026-11-29T15:32Z",
+        "headline": "The Seahawks have no intention to replace Darnold (quadriceps) with Drew Lock, despite how well Lock played during Darnold's two-game absence, Adam Schefter of...",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/3912547/sam-darnold",
         "type": null,
@@ -21914,17 +21583,57 @@ window.DRAFT_DATA = {
       }
     },
     {
+      "id": -16024,
+      "name": "Chargers D/ST",
+      "position": "D/ST",
+      "team": "LAC",
+      "boardRank": 216,
+      "espnRank": 216,
+      "draftRank": 252.0,
+      "adp": 167.94,
+      "positionRank": "D/ST23",
+      "auctionValue": 0.0,
+      "percentOwned": 21.66,
+      "injuryStatus": null,
+      "injuryReport": null,
+      "injuryHistory": null,
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/dst?season=2025",
+          "overallRank": 223,
+          "positionRank": "D/ST17",
+          "average": 223.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 5.9,
+            "total": 53.0,
+            "games": 9,
+            "positionRank": "D/ST16"
+          },
+          "finish": {
+            "ppg": 8.1,
+            "total": 73.0,
+            "games": 9,
+            "positionRank": "D/ST9"
+          }
+        }
+      }
+    },
+    {
       "id": 4430834,
       "name": "Jalen McMillan",
       "position": "WR",
       "team": "TB",
-      "boardRank": 218,
-      "espnRank": 218,
+      "boardRank": 217,
+      "espnRank": 217,
       "draftRank": 167.0,
-      "adp": 168.09,
+      "adp": 167.99,
       "positionRank": "WR67",
       "auctionValue": 1.0,
-      "percentOwned": 7.55,
+      "percentOwned": 7.51,
       "injuryStatus": "INJURY_RESERVE",
       "injuryReport": {
         "id": "650294",
@@ -22023,6 +21732,79 @@ window.DRAFT_DATA = {
       }
     },
     {
+      "id": 5083315,
+      "name": "Kenyon Sadiq",
+      "position": "TE",
+      "team": "NYJ",
+      "boardRank": 218,
+      "espnRank": 218,
+      "draftRank": 226.0,
+      "adp": 168.01,
+      "positionRank": "TE22",
+      "auctionValue": 0.0,
+      "percentOwned": 14.73,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "649310",
+        "status": "Active",
+        "date": "2026-11-23T04:32Z",
+        "headline": "Sadiq caught all three of his targets for 30 yards during Sunday's 27-24 win over the Chargers.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/5083315/kenyon-sadiq",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/kenyon-sadiq/",
+        "available": true,
+        "fetchedAt": "2026-10-17T17:16:28.2709879Z",
+        "items": [
+          {
+            "injury": "Concussion",
+            "period": "Week 5 (2026)",
+            "week": "Week 5",
+            "season": 2026,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 0
+          },
+          {
+            "injury": "Back Injury",
+            "period": "Week 3 (2026)",
+            "week": "Week 3",
+            "season": 2026,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 1
+          },
+          {
+            "injury": "Hernia Surgery",
+            "period": "Preseason (2026)",
+            "week": "Preseason",
+            "season": 2026,
+            "severity": "medium",
+            "severityColor": "#feea5e",
+            "gamesMissed": 0,
+            "injuryReports": 0
+          }
+        ]
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": null,
+          "finish": null
+        }
+      }
+    },
+    {
       "id": 5081397,
       "name": "Dylan Sampson",
       "position": "RB",
@@ -22030,10 +21812,10 @@ window.DRAFT_DATA = {
       "boardRank": 219,
       "espnRank": 219,
       "draftRank": 189.0,
-      "adp": 168.26,
+      "adp": 168.23,
       "positionRank": "RB57",
       "auctionValue": 0.0,
-      "percentOwned": 32.18,
+      "percentOwned": 32.63,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "648115",
@@ -22082,14 +21864,133 @@ window.DRAFT_DATA = {
       }
     },
     {
+      "id": 3117256,
+      "name": "Dalton Schultz",
+      "position": "TE",
+      "team": "HOU",
+      "boardRank": 220,
+      "espnRank": 220,
+      "draftRank": 305.0,
+      "adp": 168.42,
+      "positionRank": "TE23",
+      "auctionValue": 0.0,
+      "percentOwned": 29.69,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "650143",
+        "status": "Active",
+        "date": "2026-11-27T21:50Z",
+        "headline": "Schultz (illness) doesn't have an injury designation for Sunday's game against the Ravens.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/3117256/dalton-schultz",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/dalton-schultz/",
+        "available": true,
+        "fetchedAt": "2026-08-02T01:57:39.0878476Z",
+        "items": [
+          {
+            "injury": "Calf Injury",
+            "period": "Postseason (2025)",
+            "week": "Postseason",
+            "season": 2025,
+            "severity": "medium",
+            "severityColor": "#feea5e",
+            "gamesMissed": 0,
+            "injuryReports": 0
+          },
+          {
+            "injury": "Sprained Ankle",
+            "period": "Week 1 (2024)",
+            "week": "Week 1",
+            "season": 2024,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 1
+          },
+          {
+            "injury": "Hamstring Strain",
+            "period": "Week 11 (2023)",
+            "week": "Week 11",
+            "season": 2023,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 2,
+            "injuryReports": 2
+          },
+          {
+            "injury": "PCL sprain",
+            "period": "Week 5 (2022)",
+            "week": "Week 5",
+            "season": 2022,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 1,
+            "injuryReports": 3
+          },
+          {
+            "injury": "Knee sprain",
+            "period": "Week 2 (2022)",
+            "week": "Week 2",
+            "season": 2022,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 1,
+            "injuryReports": 2
+          },
+          {
+            "injury": "Ankle sprain",
+            "period": "Preseason (2021)",
+            "week": "Preseason",
+            "season": 2021,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 0
+          }
+        ]
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/te?season=2025",
+          "overallRank": 230,
+          "positionRank": "TE27",
+          "average": 230.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 9.6,
+            "total": 76.5,
+            "games": 8,
+            "positionRank": "TE16"
+          },
+          "finish": {
+            "ppg": 11.5,
+            "total": 114.9,
+            "games": 10,
+            "positionRank": "TE7"
+          }
+        }
+      }
+    },
+    {
       "id": 4635008,
       "name": "Keon Coleman",
       "position": "WR",
       "team": "BUF",
-      "boardRank": 220,
-      "espnRank": 220,
+      "boardRank": 221,
+      "espnRank": 221,
       "draftRank": 361.0,
-      "adp": 168.33,
+      "adp": 168.47,
       "positionRank": "WR68",
       "auctionValue": 0.0,
       "percentOwned": 15.18,
@@ -22165,19 +22066,19 @@ window.DRAFT_DATA = {
       "name": "Juwan Johnson",
       "position": "TE",
       "team": "NO",
-      "boardRank": 221,
-      "espnRank": 221,
+      "boardRank": 222,
+      "espnRank": 222,
       "draftRank": 181.0,
-      "adp": 168.34,
-      "positionRank": "TE23",
+      "adp": 168.49,
+      "positionRank": "TE24",
       "auctionValue": 0.0,
-      "percentOwned": 31.41,
+      "percentOwned": 30.7,
       "injuryStatus": "OUT",
       "injuryReport": {
-        "id": "650116",
+        "id": "-2086158",
         "status": "Out",
-        "date": "2026-11-27T19:55Z",
-        "headline": "Johnson (hamstring) has been ruled out for Sunday's game at Cincinnati, Katherine Terrell of ESPN.com reports.",
+        "date": "2026-11-29T16:36Z",
+        "headline": "inactive",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/3929645/juwan-johnson",
         "type": "Hamstring",
@@ -22300,49 +22201,57 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 3117256,
-      "name": "Dalton Schultz",
-      "position": "TE",
-      "team": "HOU",
-      "boardRank": 222,
-      "espnRank": 222,
-      "draftRank": 305.0,
-      "adp": 168.36,
-      "positionRank": "TE24",
+      "id": 4241474,
+      "name": "Brian Robinson Jr.",
+      "position": "RB",
+      "team": "ATL",
+      "boardRank": 223,
+      "espnRank": 223,
+      "draftRank": 203.0,
+      "adp": 168.51,
+      "positionRank": "RB58",
       "auctionValue": 0.0,
-      "percentOwned": 29.28,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "650143",
-        "status": "Active",
-        "date": "2026-11-27T21:50Z",
-        "headline": "Schultz (illness) doesn't have an injury designation for Sunday's game against the Ravens.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/3117256/dalton-schultz",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
+      "percentOwned": 14.1,
+      "injuryStatus": "INJURY_RESERVE",
+      "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/dalton-schultz/",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/brian-robinson/",
         "available": true,
-        "fetchedAt": "2026-08-02T01:57:39.0878476Z",
+        "fetchedAt": "2026-10-27T19:27:58.8848092Z",
         "items": [
           {
-            "injury": "Calf Injury",
-            "period": "Postseason (2025)",
-            "week": "Postseason",
-            "season": 2025,
-            "severity": "medium",
-            "severityColor": "#feea5e",
-            "gamesMissed": 0,
-            "injuryReports": 0
+            "injury": "Hamstring Injury",
+            "period": "Week 6 (2026)",
+            "week": "Week 6",
+            "season": 2026,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 1,
+            "injuryReports": 1
           },
           {
-            "injury": "Sprained Ankle",
+            "injury": "Hamstring Injury",
+            "period": "Week 8 (2024)",
+            "week": "Week 8",
+            "season": 2024,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 2,
+            "injuryReports": 2
+          },
+          {
+            "injury": "Knee Injury",
+            "period": "Week 4 (2024)",
+            "week": "Week 4",
+            "season": 2024,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 1,
+            "injuryReports": 3
+          },
+          {
+            "injury": "Knee Soreness",
             "period": "Week 1 (2024)",
             "week": "Week 1",
             "season": 2024,
@@ -22353,43 +22262,23 @@ window.DRAFT_DATA = {
           },
           {
             "injury": "Hamstring Strain",
-            "period": "Week 11 (2023)",
-            "week": "Week 11",
+            "period": "Week 14 (2023)",
+            "week": "Week 14",
             "season": 2023,
             "severity": "low",
             "severityColor": "#72CF6B",
             "gamesMissed": 2,
-            "injuryReports": 2
-          },
-          {
-            "injury": "PCL sprain",
-            "period": "Week 5 (2022)",
-            "week": "Week 5",
-            "season": 2022,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 1,
             "injuryReports": 3
           },
           {
-            "injury": "Knee sprain",
-            "period": "Week 2 (2022)",
-            "week": "Week 2",
+            "injury": "Thigh strain and MCL sprain",
+            "period": "Week 17 (2022)",
+            "week": "Week 17",
             "season": 2022,
-            "severity": "low",
-            "severityColor": "#72CF6B",
+            "severity": "medium",
+            "severityColor": "#feea5e",
             "gamesMissed": 1,
-            "injuryReports": 2
-          },
-          {
-            "injury": "Ankle sprain",
-            "period": "Preseason (2021)",
-            "week": "Preseason",
-            "season": 2021,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 0
+            "injuryReports": 1
           }
         ]
       },
@@ -22397,81 +22286,23 @@ window.DRAFT_DATA = {
         "season": 2025,
         "adp": {
           "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/te?season=2025",
-          "overallRank": 230,
-          "positionRank": "TE27",
-          "average": 230.0
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
+          "overallRank": 115,
+          "positionRank": "RB42",
+          "average": 115.0
         },
         "splits": {
           "start": {
-            "ppg": 9.6,
-            "total": 76.5,
-            "games": 8,
-            "positionRank": "TE16"
+            "ppg": 3.5,
+            "total": 31.8,
+            "games": 9,
+            "positionRank": "RB66"
           },
           "finish": {
-            "ppg": 11.5,
-            "total": 114.9,
-            "games": 10,
-            "positionRank": "TE7"
-          }
-        }
-      }
-    },
-    {
-      "id": 4576297,
-      "name": "AJ Barner",
-      "position": "TE",
-      "team": "SEA",
-      "boardRank": 223,
-      "espnRank": 223,
-      "draftRank": 319.0,
-      "adp": 168.47,
-      "positionRank": "TE25",
-      "auctionValue": 0.0,
-      "percentOwned": 9.71,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "648130",
-        "status": "Active",
-        "date": "2026-11-16T05:29Z",
-        "headline": "Barner caught all three targets for 19 yards in Sunday's 21-13 win over the Raiders.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4576297/aj-barner",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/aj-barner/",
-        "available": true,
-        "fetchedAt": "2026-08-02T01:57:39.0878476Z",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/te?season=2025",
-          "overallRank": 356,
-          "positionRank": "TE54",
-          "average": 411.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 9.4,
-            "total": 75.3,
-            "games": 8,
-            "positionRank": "TE17"
-          },
-          "finish": {
-            "ppg": 8.4,
-            "total": 83.5,
-            "games": 10,
-            "positionRank": "TE14"
+            "ppg": 4.7,
+            "total": 42.0,
+            "games": 9,
+            "positionRank": "RB59"
           }
         }
       }
@@ -22484,8 +22315,8 @@ window.DRAFT_DATA = {
       "boardRank": 224,
       "espnRank": 224,
       "draftRank": 450.0,
-      "adp": 168.47,
-      "positionRank": "TE26",
+      "adp": 168.54,
+      "positionRank": "TE25",
       "auctionValue": 0.0,
       "percentOwned": 6.11,
       "injuryStatus": "ACTIVE",
@@ -22536,17 +22367,240 @@ window.DRAFT_DATA = {
       }
     },
     {
+      "id": 4249087,
+      "name": "Matt Gay",
+      "position": "K",
+      "team": "LV",
+      "boardRank": 225,
+      "espnRank": 225,
+      "draftRank": 502.0,
+      "adp": 168.54,
+      "positionRank": "K22",
+      "auctionValue": 0.0,
+      "percentOwned": 31.69,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "649433",
+        "status": "Active",
+        "date": "2026-11-24T00:32Z",
+        "headline": "Gay made his lone field-goal attempt and all three of his extra-point tries during the Raiders' 38-24 loss to the Broncos on Sunday.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4249087/matt-gay",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/matt-gay/",
+        "available": false,
+        "fetchedAt": "2026-11-09T23:47:52.0706872Z",
+        "error": "History unavailable",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/k?season=2025",
+          "overallRank": 263,
+          "positionRank": "K20",
+          "average": 263.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 6.4,
+            "total": 58.0,
+            "games": 9,
+            "positionRank": "K27"
+          },
+          "finish": {
+            "ppg": 5.8,
+            "total": 29.0,
+            "games": 5,
+            "positionRank": "K26"
+          }
+        }
+      }
+    },
+    {
+      "id": 4576297,
+      "name": "AJ Barner",
+      "position": "TE",
+      "team": "SEA",
+      "boardRank": 226,
+      "espnRank": 226,
+      "draftRank": 319.0,
+      "adp": 168.56,
+      "positionRank": "TE26",
+      "auctionValue": 0.0,
+      "percentOwned": 10.61,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/aj-barner/",
+        "available": true,
+        "fetchedAt": "2026-08-02T01:57:39.0878476Z",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/te?season=2025",
+          "overallRank": 356,
+          "positionRank": "TE54",
+          "average": 411.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 9.4,
+            "total": 75.3,
+            "games": 8,
+            "positionRank": "TE17"
+          },
+          "finish": {
+            "ppg": 8.4,
+            "total": 83.5,
+            "games": 10,
+            "positionRank": "TE14"
+          }
+        }
+      }
+    },
+    {
+      "id": 4429501,
+      "name": "Ray Davis",
+      "position": "RB",
+      "team": "BUF",
+      "boardRank": 227,
+      "espnRank": 227,
+      "draftRank": 231.0,
+      "adp": 168.62,
+      "positionRank": "RB59",
+      "auctionValue": 0.0,
+      "percentOwned": 2.37,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "650166",
+        "status": "Active",
+        "date": "2026-11-27T23:05Z",
+        "headline": "Davis turned four carries into six yards, failed to haul in his lone target and returned three kickoffs for 71 yards during Buffalo's 13-10...",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4429501/ray-davis",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/ray-davis/",
+        "available": false,
+        "fetchedAt": "2026-09-16T18:13:28.9378759Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
+          "overallRank": 155,
+          "positionRank": "RB53",
+          "average": 155.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 1.9,
+            "total": 15.4,
+            "games": 8,
+            "positionRank": "RB76"
+          },
+          "finish": {
+            "ppg": 4.9,
+            "total": 48.7,
+            "games": 10,
+            "positionRank": "RB56"
+          }
+        }
+      }
+    },
+    {
+      "id": 5123663,
+      "name": "Isaac TeSlaa",
+      "position": "WR",
+      "team": "DET",
+      "boardRank": 228,
+      "espnRank": 228,
+      "draftRank": 362.0,
+      "adp": 168.63,
+      "positionRank": "WR69",
+      "auctionValue": 0.0,
+      "percentOwned": 1.39,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "650272",
+        "status": "Active",
+        "date": "2026-11-28T04:38Z",
+        "headline": "TeSlaa failed to haul in his lone target during the Lions' 39-35 loss to the Bears on Thursday.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/5123663/isaac-teslaa",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/isaac-teslaa/",
+        "available": false,
+        "fetchedAt": "2026-09-19T17:18:38.1308938Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/wr?season=2025",
+          "overallRank": 194,
+          "positionRank": "WR67",
+          "average": 194.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 2.6,
+            "total": 20.4,
+            "games": 8,
+            "positionRank": "WR118"
+          },
+          "finish": {
+            "ppg": 5.6,
+            "total": 55.5,
+            "games": 10,
+            "positionRank": "WR67"
+          }
+        }
+      }
+    },
+    {
       "id": 4597500,
       "name": "Adonai Mitchell",
       "position": "WR",
       "team": "NYJ",
-      "boardRank": 225,
-      "espnRank": 225,
+      "boardRank": 229,
+      "espnRank": 229,
       "draftRank": 213.0,
-      "adp": 168.53,
-      "positionRank": "WR69",
+      "adp": 168.65,
+      "positionRank": "WR70",
       "auctionValue": 0.0,
-      "percentOwned": 44.36,
+      "percentOwned": 43.99,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "649309",
@@ -22609,13 +22663,13 @@ window.DRAFT_DATA = {
       "name": "Daniel Jones",
       "position": "QB",
       "team": "FA",
-      "boardRank": 226,
-      "espnRank": 226,
+      "boardRank": 230,
+      "espnRank": 230,
       "draftRank": 180.0,
-      "adp": 168.57,
+      "adp": 168.68,
       "positionRank": "QB30",
       "auctionValue": 0.0,
-      "percentOwned": 8.2,
+      "percentOwned": 7.99,
       "injuryStatus": "ACTIVE",
       "injuryReport": null,
       "injuryHistory": {
@@ -22732,290 +22786,6 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 5123663,
-      "name": "Isaac TeSlaa",
-      "position": "WR",
-      "team": "DET",
-      "boardRank": 227,
-      "espnRank": 227,
-      "draftRank": 362.0,
-      "adp": 168.6,
-      "positionRank": "WR70",
-      "auctionValue": 0.0,
-      "percentOwned": 1.39,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "650272",
-        "status": "Active",
-        "date": "2026-11-28T04:38Z",
-        "headline": "TeSlaa failed to haul in his lone target during the Lions' 39-35 loss to the Bears on Thursday.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/5123663/isaac-teslaa",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/isaac-teslaa/",
-        "available": false,
-        "fetchedAt": "2026-09-19T17:18:38.1308938Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/wr?season=2025",
-          "overallRank": 194,
-          "positionRank": "WR67",
-          "average": 194.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 2.6,
-            "total": 20.4,
-            "games": 8,
-            "positionRank": "WR118"
-          },
-          "finish": {
-            "ppg": 5.6,
-            "total": 55.5,
-            "games": 10,
-            "positionRank": "WR67"
-          }
-        }
-      }
-    },
-    {
-      "id": 4429501,
-      "name": "Ray Davis",
-      "position": "RB",
-      "team": "BUF",
-      "boardRank": 228,
-      "espnRank": 228,
-      "draftRank": 231.0,
-      "adp": 168.61,
-      "positionRank": "RB58",
-      "auctionValue": 0.0,
-      "percentOwned": 2.37,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "650166",
-        "status": "Active",
-        "date": "2026-11-27T23:05Z",
-        "headline": "Davis turned four carries into six yards, failed to haul in his lone target and returned three kickoffs for 71 yards during Buffalo's 13-10...",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4429501/ray-davis",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/ray-davis/",
-        "available": false,
-        "fetchedAt": "2026-09-16T18:13:28.9378759Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
-          "overallRank": 155,
-          "positionRank": "RB53",
-          "average": 155.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 1.9,
-            "total": 15.4,
-            "games": 8,
-            "positionRank": "RB76"
-          },
-          "finish": {
-            "ppg": 4.9,
-            "total": 48.7,
-            "games": 10,
-            "positionRank": "RB56"
-          }
-        }
-      }
-    },
-    {
-      "id": 4249087,
-      "name": "Matt Gay",
-      "position": "K",
-      "team": "LV",
-      "boardRank": 229,
-      "espnRank": 229,
-      "draftRank": 502.0,
-      "adp": 168.61,
-      "positionRank": "K22",
-      "auctionValue": 0.0,
-      "percentOwned": 32.03,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649433",
-        "status": "Active",
-        "date": "2026-11-24T00:32Z",
-        "headline": "Gay made his lone field-goal attempt and all three of his extra-point tries during the Raiders' 38-24 loss to the Broncos on Sunday.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4249087/matt-gay",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/matt-gay/",
-        "available": false,
-        "fetchedAt": "2026-11-09T23:47:52.0706872Z",
-        "error": "History unavailable",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/k?season=2025",
-          "overallRank": 263,
-          "positionRank": "K20",
-          "average": 263.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 6.4,
-            "total": 58.0,
-            "games": 9,
-            "positionRank": "K27"
-          },
-          "finish": {
-            "ppg": 5.8,
-            "total": 29.0,
-            "games": 5,
-            "positionRank": "K26"
-          }
-        }
-      }
-    },
-    {
-      "id": 4241474,
-      "name": "Brian Robinson Jr.",
-      "position": "RB",
-      "team": "ATL",
-      "boardRank": 230,
-      "espnRank": 230,
-      "draftRank": 203.0,
-      "adp": 168.64,
-      "positionRank": "RB59",
-      "auctionValue": 0.0,
-      "percentOwned": 14.22,
-      "injuryStatus": "INJURY_RESERVE",
-      "injuryReport": null,
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/brian-robinson/",
-        "available": true,
-        "fetchedAt": "2026-10-27T19:27:58.8848092Z",
-        "items": [
-          {
-            "injury": "Hamstring Injury",
-            "period": "Week 6 (2026)",
-            "week": "Week 6",
-            "season": 2026,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 1,
-            "injuryReports": 1
-          },
-          {
-            "injury": "Hamstring Injury",
-            "period": "Week 8 (2024)",
-            "week": "Week 8",
-            "season": 2024,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 2,
-            "injuryReports": 2
-          },
-          {
-            "injury": "Knee Injury",
-            "period": "Week 4 (2024)",
-            "week": "Week 4",
-            "season": 2024,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 1,
-            "injuryReports": 3
-          },
-          {
-            "injury": "Knee Soreness",
-            "period": "Week 1 (2024)",
-            "week": "Week 1",
-            "season": 2024,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 1
-          },
-          {
-            "injury": "Hamstring Strain",
-            "period": "Week 14 (2023)",
-            "week": "Week 14",
-            "season": 2023,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 2,
-            "injuryReports": 3
-          },
-          {
-            "injury": "Thigh strain and MCL sprain",
-            "period": "Week 17 (2022)",
-            "week": "Week 17",
-            "season": 2022,
-            "severity": "medium",
-            "severityColor": "#feea5e",
-            "gamesMissed": 1,
-            "injuryReports": 1
-          }
-        ]
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
-          "overallRank": 115,
-          "positionRank": "RB42",
-          "average": 115.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 3.5,
-            "total": 31.8,
-            "games": 9,
-            "positionRank": "RB66"
-          },
-          "finish": {
-            "ppg": 4.7,
-            "total": 42.0,
-            "games": 9,
-            "positionRank": "RB59"
-          }
-        }
-      }
-    },
-    {
       "id": 8439,
       "name": "Aaron Rodgers",
       "position": "QB",
@@ -23023,10 +22793,10 @@ window.DRAFT_DATA = {
       "boardRank": 231,
       "espnRank": 231,
       "draftRank": 390.0,
-      "adp": 168.65,
+      "adp": 168.72,
       "positionRank": "QB31",
       "auctionValue": 0.0,
-      "percentOwned": 20.35,
+      "percentOwned": 18.96,
       "injuryStatus": "ACTIVE",
       "injuryReport": null,
       "injuryHistory": {
@@ -23313,262 +23083,17 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4686658,
-      "name": "Mike Washington Jr.",
-      "position": "RB",
-      "team": "LV",
-      "boardRank": 232,
-      "espnRank": 232,
-      "draftRank": 197.0,
-      "adp": 168.72,
-      "positionRank": "RB60",
-      "auctionValue": 0.0,
-      "percentOwned": 16.52,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649285",
-        "status": "Active",
-        "date": "2026-11-23T02:44Z",
-        "headline": "Washington turned nine carries into 42 yards during Sunday's 38-24 defeat in Denver.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4686658/mike-washington-jr",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/mike-washington/",
-        "available": true,
-        "fetchedAt": "2026-08-24T15:03:43.1219404Z",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": null,
-          "finish": null
-        }
-      }
-    },
-    {
-      "id": 3930086,
-      "name": "Dawson Knox",
-      "position": "TE",
-      "team": "BUF",
-      "boardRank": 233,
-      "espnRank": 233,
-      "draftRank": 462.0,
-      "adp": 168.74,
-      "positionRank": "TE27",
-      "auctionValue": 0.0,
-      "percentOwned": 4.83,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "650079",
-        "status": "Active",
-        "date": "2026-11-27T15:12Z",
-        "headline": "Knox didn't catch his only target in Thursday's 13-10 win over the Chiefs.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/3930086/dawson-knox",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/dawson-knox/",
-        "available": false,
-        "fetchedAt": "2026-09-17T18:18:37.3602006Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/te?season=2025",
-          "overallRank": 314,
-          "positionRank": "TE40",
-          "average": 315.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 3.4,
-            "total": 26.8,
-            "games": 8,
-            "positionRank": "TE47"
-          },
-          "finish": {
-            "ppg": 8.1,
-            "total": 80.9,
-            "games": 10,
-            "positionRank": "TE15"
-          }
-        }
-      }
-    },
-    {
-      "id": 2985659,
-      "name": "Wil Lutz",
-      "position": "K",
-      "team": "DEN",
-      "boardRank": 234,
-      "espnRank": 234,
-      "draftRank": 492.0,
-      "adp": 168.76,
-      "positionRank": "K23",
-      "auctionValue": 0.0,
-      "percentOwned": 14.07,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649432",
-        "status": "Active",
-        "date": "2026-11-24T00:29Z",
-        "headline": "Lutz made his lone field-goal attempt and all five PATs in Sunday's 38-24 win over the Raiders.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/2985659/wil-lutz",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/wil-lutz/",
-        "available": false,
-        "fetchedAt": "2026-08-10T15:18:49.0390166Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/k?season=2025",
-          "overallRank": 170,
-          "positionRank": "K5",
-          "average": 170.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 6.6,
-            "total": 59.0,
-            "games": 9,
-            "positionRank": "K24"
-          },
-          "finish": {
-            "ppg": 8.2,
-            "total": 74.0,
-            "games": 9,
-            "positionRank": "K13"
-          }
-        }
-      }
-    },
-    {
-      "id": 4869461,
-      "name": "Trey Smack",
-      "position": "K",
-      "team": "GB",
-      "boardRank": 235,
-      "espnRank": 235,
-      "draftRank": 413.0,
-      "adp": 168.77,
-      "positionRank": "K24",
-      "auctionValue": 0.0,
-      "percentOwned": 5.43,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649916",
-        "status": "Active",
-        "date": "2026-11-26T16:23Z",
-        "headline": "Smack made both of his field-goal tries and his lone extra-point attempt Wednesday in a loss to the Rams.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4869461/trey-smack",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/trey-smack/",
-        "available": false,
-        "fetchedAt": "2026-10-01T19:36:00.2945833Z",
-        "error": "History unavailable",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": null,
-          "finish": null
-        }
-      }
-    },
-    {
-      "id": 4685261,
-      "name": "Germie Bernard",
-      "position": "WR",
-      "team": "PIT",
-      "boardRank": 236,
-      "espnRank": 236,
-      "draftRank": 300.0,
-      "adp": 168.8,
-      "positionRank": "WR71",
-      "auctionValue": 0.0,
-      "percentOwned": 37.68,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "650276",
-        "status": "Active",
-        "date": "2026-11-28T04:58Z",
-        "headline": "Bernard caught one of two targets for 58 yards during the Steelers' 27-5 win over the Broncos on Friday.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4685261/germie-bernard",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/germie-bernard/",
-        "available": true,
-        "fetchedAt": "2026-10-18T17:25:20.2319601Z",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": null,
-          "finish": null
-        }
-      }
-    },
-    {
       "id": 4569559,
       "name": "Devaughn Vele",
       "position": "WR",
       "team": "NO",
-      "boardRank": 237,
-      "espnRank": 237,
+      "boardRank": 232,
+      "espnRank": 232,
       "draftRank": 229.0,
-      "adp": 168.88,
-      "positionRank": "WR72",
+      "adp": 168.76,
+      "positionRank": "WR71",
       "auctionValue": 0.0,
-      "percentOwned": 35.26,
+      "percentOwned": 35.03,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "649268",
@@ -23641,14 +23166,200 @@ window.DRAFT_DATA = {
       }
     },
     {
+      "id": 3930086,
+      "name": "Dawson Knox",
+      "position": "TE",
+      "team": "BUF",
+      "boardRank": 233,
+      "espnRank": 233,
+      "draftRank": 462.0,
+      "adp": 168.76,
+      "positionRank": "TE27",
+      "auctionValue": 0.0,
+      "percentOwned": 4.83,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "650079",
+        "status": "Active",
+        "date": "2026-11-27T15:12Z",
+        "headline": "Knox didn't catch his only target in Thursday's 13-10 win over the Chiefs.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/3930086/dawson-knox",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/dawson-knox/",
+        "available": false,
+        "fetchedAt": "2026-09-17T18:18:37.3602006Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/te?season=2025",
+          "overallRank": 314,
+          "positionRank": "TE40",
+          "average": 315.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 3.4,
+            "total": 26.8,
+            "games": 8,
+            "positionRank": "TE47"
+          },
+          "finish": {
+            "ppg": 8.1,
+            "total": 80.9,
+            "games": 10,
+            "positionRank": "TE15"
+          }
+        }
+      }
+    },
+    {
+      "id": 4686658,
+      "name": "Mike Washington Jr.",
+      "position": "RB",
+      "team": "LV",
+      "boardRank": 234,
+      "espnRank": 234,
+      "draftRank": 197.0,
+      "adp": 168.79,
+      "positionRank": "RB60",
+      "auctionValue": 0.0,
+      "percentOwned": 16.28,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "649285",
+        "status": "Active",
+        "date": "2026-11-23T02:44Z",
+        "headline": "Washington turned nine carries into 42 yards during Sunday's 38-24 defeat in Denver.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4686658/mike-washington-jr",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/mike-washington/",
+        "available": true,
+        "fetchedAt": "2026-08-24T15:03:43.1219404Z",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": null,
+          "finish": null
+        }
+      }
+    },
+    {
+      "id": 4869461,
+      "name": "Trey Smack",
+      "position": "K",
+      "team": "GB",
+      "boardRank": 235,
+      "espnRank": 235,
+      "draftRank": 413.0,
+      "adp": 168.8,
+      "positionRank": "K23",
+      "auctionValue": 0.0,
+      "percentOwned": 5.43,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "649916",
+        "status": "Active",
+        "date": "2026-11-26T16:23Z",
+        "headline": "Smack made both of his field-goal tries and his lone extra-point attempt Wednesday in a loss to the Rams.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4869461/trey-smack",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/trey-smack/",
+        "available": false,
+        "fetchedAt": "2026-10-01T19:36:00.2945833Z",
+        "error": "History unavailable",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": null,
+          "finish": null
+        }
+      }
+    },
+    {
+      "id": 4685261,
+      "name": "Germie Bernard",
+      "position": "WR",
+      "team": "PIT",
+      "boardRank": 236,
+      "espnRank": 236,
+      "draftRank": 300.0,
+      "adp": 168.82,
+      "positionRank": "WR72",
+      "auctionValue": 0.0,
+      "percentOwned": 37.68,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "650276",
+        "status": "Active",
+        "date": "2026-11-28T04:58Z",
+        "headline": "Bernard caught one of two targets for 58 yards during the Steelers' 27-5 win over the Broncos on Friday.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4685261/germie-bernard",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/germie-bernard/",
+        "available": true,
+        "fetchedAt": "2026-10-18T17:25:20.2319601Z",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": null,
+          "finish": null
+        }
+      }
+    },
+    {
       "id": 3676833,
       "name": "KaVontae Turpin",
       "position": "WR",
       "team": "DAL",
-      "boardRank": 238,
-      "espnRank": 238,
+      "boardRank": 237,
+      "espnRank": 237,
       "draftRank": 394.0,
-      "adp": 168.88,
+      "adp": 168.82,
       "positionRank": "WR73",
       "auctionValue": 0.0,
       "percentOwned": 1.08,
@@ -23694,6 +23405,65 @@ window.DRAFT_DATA = {
       }
     },
     {
+      "id": 2985659,
+      "name": "Wil Lutz",
+      "position": "K",
+      "team": "DEN",
+      "boardRank": 238,
+      "espnRank": 238,
+      "draftRank": 492.0,
+      "adp": 168.83,
+      "positionRank": "K24",
+      "auctionValue": 0.0,
+      "percentOwned": 14.08,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "650357",
+        "status": "Active",
+        "date": "2026-11-29T01:55Z",
+        "headline": "Lutz went 1-for-2 on field-goal attempts and didn't try an extra point in Friday's loss to the Steelers.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/2985659/wil-lutz",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/wil-lutz/",
+        "available": false,
+        "fetchedAt": "2026-08-10T15:18:49.0390166Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/k?season=2025",
+          "overallRank": 170,
+          "positionRank": "K5",
+          "average": 170.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 6.6,
+            "total": 59.0,
+            "games": 9,
+            "positionRank": "K24"
+          },
+          "finish": {
+            "ppg": 8.2,
+            "total": 74.0,
+            "games": 9,
+            "positionRank": "K13"
+          }
+        }
+      }
+    },
+    {
       "id": -16015,
       "name": "Dolphins D/ST",
       "position": "D/ST",
@@ -23701,10 +23471,10 @@ window.DRAFT_DATA = {
       "boardRank": 239,
       "espnRank": 239,
       "draftRank": 527.0,
-      "adp": 168.89,
+      "adp": 168.84,
       "positionRank": "D/ST24",
       "auctionValue": 0.0,
-      "percentOwned": 2.32,
+      "percentOwned": 2.28,
       "injuryStatus": null,
       "injuryReport": null,
       "injuryHistory": null,
@@ -23741,10 +23511,10 @@ window.DRAFT_DATA = {
       "boardRank": 240,
       "espnRank": 240,
       "draftRank": 208.0,
-      "adp": 168.9,
+      "adp": 168.87,
       "positionRank": "WR74",
       "auctionValue": 0.0,
-      "percentOwned": 6.84,
+      "percentOwned": 7.27,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "648060",
@@ -23923,14 +23693,73 @@ window.DRAFT_DATA = {
       }
     },
     {
+      "id": 2576925,
+      "name": "Darren Waller",
+      "position": "TE",
+      "team": "CAR",
+      "boardRank": 241,
+      "espnRank": 241,
+      "draftRank": 374.0,
+      "adp": 168.9,
+      "positionRank": "TE28",
+      "auctionValue": 0.0,
+      "percentOwned": 26.97,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "650297",
+        "status": "Active",
+        "date": "2026-11-28T18:54Z",
+        "headline": "Waller (knee) does not carry an injury designation into Monday's game against the Buccaneers, Darin Gantt of the Panthers' official site reports.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/2576925/darren-waller",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/darren-waller/",
+        "available": false,
+        "fetchedAt": "2026-09-18T17:43:05.1821206Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/te?season=2025",
+          "overallRank": 210,
+          "positionRank": "TE24",
+          "average": 210.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 5.1,
+            "total": 45.7,
+            "games": 9,
+            "positionRank": "TE32"
+          },
+          "finish": {
+            "ppg": 4.8,
+            "total": 43.0,
+            "games": 9,
+            "positionRank": "TE34"
+          }
+        }
+      }
+    },
+    {
       "id": 3915411,
       "name": "Ty Johnson",
       "position": "RB",
       "team": "BUF",
-      "boardRank": 241,
-      "espnRank": 241,
+      "boardRank": 242,
+      "espnRank": 242,
       "draftRank": 323.0,
-      "adp": 168.91,
+      "adp": 168.93,
       "positionRank": "RB61",
       "auctionValue": 0.0,
       "percentOwned": 2.37,
@@ -23982,65 +23811,6 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 2576925,
-      "name": "Darren Waller",
-      "position": "TE",
-      "team": "CAR",
-      "boardRank": 242,
-      "espnRank": 242,
-      "draftRank": 374.0,
-      "adp": 168.94,
-      "positionRank": "TE28",
-      "auctionValue": 0.0,
-      "percentOwned": 25.65,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "650297",
-        "status": "Active",
-        "date": "2026-11-28T18:54Z",
-        "headline": "Waller (knee) does not carry an injury designation into Monday's game against the Buccaneers, Darin Gantt of the Panthers' official site reports.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/2576925/darren-waller",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/darren-waller/",
-        "available": false,
-        "fetchedAt": "2026-09-18T17:43:05.1821206Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/te?season=2025",
-          "overallRank": 210,
-          "positionRank": "TE24",
-          "average": 210.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 5.1,
-            "total": 45.7,
-            "games": 9,
-            "positionRank": "TE32"
-          },
-          "finish": {
-            "ppg": 4.8,
-            "total": 43.0,
-            "games": 9,
-            "positionRank": "TE34"
-          }
-        }
-      }
-    },
-    {
       "id": 15683,
       "name": "Justin Tucker",
       "position": "K",
@@ -24048,12 +23818,24 @@ window.DRAFT_DATA = {
       "boardRank": 243,
       "espnRank": 243,
       "draftRank": 1763.0,
-      "adp": 168.95,
+      "adp": 168.94,
       "positionRank": "K25",
       "auctionValue": 0.0,
       "percentOwned": 0.35,
       "injuryStatus": "ACTIVE",
-      "injuryReport": null,
+      "injuryReport": {
+        "id": "650418",
+        "status": "Active",
+        "date": "2026-11-29T18:09Z",
+        "headline": "Chiefs head coach Andy Reid said Sunday that Tucker will be elevated from the practice squad to handle kicking duties in Thursday's game against...",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/15683/justin-tucker",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/justin-tucker/",
@@ -24078,57 +23860,14 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4682648,
-      "name": "Malachi Fields",
-      "position": "WR",
-      "team": "NYG",
-      "boardRank": 244,
-      "espnRank": 244,
-      "draftRank": 299.0,
-      "adp": 168.99,
-      "positionRank": "WR75",
-      "auctionValue": 0.0,
-      "percentOwned": 7.83,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649494",
-        "status": "Active",
-        "date": "2026-11-24T02:06Z",
-        "headline": "Fields caught two of his five targets for 25 yards in the Giants' 23-15 win over the Jaguars on Sunday.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4682648/malachi-fields",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/malachi-fields/",
-        "available": false,
-        "fetchedAt": "2026-09-18T17:43:05.1821206Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": null,
-          "finish": null
-        }
-      }
-    },
-    {
       "id": 4570037,
       "name": "Terrance Ferguson",
       "position": "TE",
       "team": "LAR",
-      "boardRank": 245,
-      "espnRank": 245,
+      "boardRank": 244,
+      "espnRank": 244,
       "draftRank": 205.0,
-      "adp": 169.02,
+      "adp": 169.05,
       "positionRank": "TE29",
       "auctionValue": 0.0,
       "percentOwned": 8.2,
@@ -24178,188 +23917,17 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4242512,
-      "name": "Malik Willis",
-      "position": "QB",
-      "team": "MIA",
-      "boardRank": 246,
-      "espnRank": 246,
-      "draftRank": 215.0,
-      "adp": 169.08,
-      "positionRank": "QB32",
-      "auctionValue": 0.0,
-      "percentOwned": 5.78,
-      "injuryStatus": "INJURY_RESERVE",
-      "injuryReport": {
-        "id": "649352",
-        "status": "Injured Reserve",
-        "date": "2026-11-23T17:19Z",
-        "headline": "Head coach Jeff Hafley said Monday that, at this time, surgery to address Willis' groin/core injury is not foreseen, Joe Schad of The Palm...",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4242512/malik-willis",
-        "type": "Abdomen",
-        "location": "Torso",
-        "detail": "Not Specified",
-        "side": "Not Specified",
-        "returnDate": "2026-12-13"
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/malik-willis/",
-        "available": true,
-        "fetchedAt": "2026-11-14T19:57:37.4639686Z",
-        "items": [
-          {
-            "injury": "Groin Strain",
-            "period": "Week 9 (2026)",
-            "week": "Week 9",
-            "season": 2026,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 0
-          }
-        ]
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/qb?season=2025",
-          "overallRank": 354,
-          "positionRank": "QB49",
-          "average": 408.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 0.0,
-            "total": 0.0,
-            "games": 8,
-            "positionRank": "QB74"
-          },
-          "finish": {
-            "ppg": 5.1,
-            "total": 51.2,
-            "games": 10,
-            "positionRank": "QB34"
-          }
-        }
-      }
-    },
-    {
-      "id": 15864,
-      "name": "Geno Smith",
-      "position": "QB",
-      "team": "NYJ",
-      "boardRank": 247,
-      "espnRank": 247,
-      "draftRank": 388.0,
-      "adp": 169.1,
-      "positionRank": "QB33",
-      "auctionValue": 0.0,
-      "percentOwned": 19.57,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649248",
-        "status": "Active",
-        "date": "2026-11-23T00:56Z",
-        "headline": "Smith completed 17 of 21 passes for 176 yards and three touchdowns in Sunday's 27-24 win over the Chargers. He also rushed once for...",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/15864/geno-smith",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/geno-smith/",
-        "available": false,
-        "fetchedAt": "2026-09-23T18:25:53.6430237Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/qb?season=2025",
-          "overallRank": 190,
-          "positionRank": "QB25",
-          "average": 190.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 12.5,
-            "total": 100.1,
-            "games": 8,
-            "positionRank": "QB24"
-          },
-          "finish": {
-            "ppg": 10.0,
-            "total": 100.0,
-            "games": 10,
-            "positionRank": "QB24"
-          }
-        }
-      }
-    },
-    {
-      "id": 5081335,
-      "name": "Drew Stevens",
-      "position": "K",
-      "team": "WSH",
-      "boardRank": 248,
-      "espnRank": 248,
-      "draftRank": 496.0,
-      "adp": 169.11,
-      "positionRank": "K26",
-      "auctionValue": 0.0,
-      "percentOwned": 7.14,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649647",
-        "status": "Active",
-        "date": "2026-11-25T01:12Z",
-        "headline": "Stevens went 5-for-5 on field-goal attempts and made his only PAT during Monday night's 22-20 win over the Bengals.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/5081335/drew-stevens",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/drew-stevens/",
-        "available": false,
-        "fetchedAt": "2026-08-19T14:55:04.1841964Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": null,
-          "finish": null
-        }
-      }
-    },
-    {
       "id": 3886598,
       "name": "Jauan Jennings",
       "position": "WR",
       "team": "MIN",
-      "boardRank": 249,
-      "espnRank": 249,
+      "boardRank": 245,
+      "espnRank": 245,
       "draftRank": 298.0,
-      "adp": 169.12,
-      "positionRank": "WR76",
+      "adp": 169.06,
+      "positionRank": "WR75",
       "auctionValue": 0.0,
-      "percentOwned": 4.3,
+      "percentOwned": 4.4,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "649322",
@@ -24408,25 +23976,25 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4870847,
-      "name": "Ja'Kobi Lane",
-      "position": "WR",
-      "team": "BAL",
-      "boardRank": 250,
-      "espnRank": 250,
-      "draftRank": 294.0,
-      "adp": 169.13,
-      "positionRank": "WR77",
+      "id": 5081335,
+      "name": "Drew Stevens",
+      "position": "K",
+      "team": "WSH",
+      "boardRank": 246,
+      "espnRank": 246,
+      "draftRank": 496.0,
+      "adp": 169.06,
+      "positionRank": "K26",
       "auctionValue": 0.0,
-      "percentOwned": 5.62,
+      "percentOwned": 7.96,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
-        "id": "649509",
+        "id": "649647",
         "status": "Active",
-        "date": "2026-11-24T02:33Z",
-        "headline": "Lane didn't garner a target during Sunday's 35-33 loss to the Panthers.",
+        "date": "2026-11-25T01:12Z",
+        "headline": "Stevens went 5-for-5 on field-goal attempts and made his only PAT during Monday night's 22-20 win over the Bengals.",
         "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4870847/jakobi-lane",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/5081335/drew-stevens",
         "type": null,
         "location": null,
         "detail": null,
@@ -24435,9 +24003,10 @@ window.DRAFT_DATA = {
       },
       "injuryHistory": {
         "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/jakobi-lane/",
-        "available": true,
-        "fetchedAt": "2026-08-15T14:42:04.9827619Z",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/drew-stevens/",
+        "available": false,
+        "fetchedAt": "2026-08-19T14:55:04.1841964Z",
+        "error": "History not fetched",
         "items": []
       },
       "previousSeason": {
@@ -24450,30 +24019,424 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4569603,
-      "name": "Malik Washington",
-      "position": "WR",
-      "team": "MIA",
-      "boardRank": 251,
-      "espnRank": 251,
-      "draftRank": 312.0,
-      "adp": 169.17,
-      "positionRank": "WR78",
+      "id": 15864,
+      "name": "Geno Smith",
+      "position": "QB",
+      "team": "NYJ",
+      "boardRank": 247,
+      "espnRank": 247,
+      "draftRank": 388.0,
+      "adp": 169.07,
+      "positionRank": "QB32",
       "auctionValue": 0.0,
-      "percentOwned": 29.99,
+      "percentOwned": 20.54,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
-        "id": "649307",
+        "id": "649248",
         "status": "Active",
-        "date": "2026-11-23T04:22Z",
-        "headline": "Washington caught three of six targets for 30 yards in Sunday's 26-9 loss to the Bills. He rushed two times for 11 yards.",
+        "date": "2026-11-23T00:56Z",
+        "headline": "Smith completed 17 of 21 passes for 176 yards and three touchdowns in Sunday's 27-24 win over the Chargers. He also rushed once for...",
         "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4569603/malik-washington",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/15864/geno-smith",
         "type": null,
         "location": null,
         "detail": null,
         "side": null,
         "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/geno-smith/",
+        "available": false,
+        "fetchedAt": "2026-09-23T18:25:53.6430237Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/qb?season=2025",
+          "overallRank": 190,
+          "positionRank": "QB25",
+          "average": 190.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 12.5,
+            "total": 100.1,
+            "games": 8,
+            "positionRank": "QB24"
+          },
+          "finish": {
+            "ppg": 10.0,
+            "total": 100.0,
+            "games": 10,
+            "positionRank": "QB24"
+          }
+        }
+      }
+    },
+    {
+      "id": 4682648,
+      "name": "Malachi Fields",
+      "position": "WR",
+      "team": "NYG",
+      "boardRank": 248,
+      "espnRank": 248,
+      "draftRank": 299.0,
+      "adp": 169.08,
+      "positionRank": "WR76",
+      "auctionValue": 0.0,
+      "percentOwned": 7.72,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "649494",
+        "status": "Active",
+        "date": "2026-11-24T02:06Z",
+        "headline": "Fields caught two of his five targets for 25 yards in the Giants' 23-15 win over the Jaguars on Sunday.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4682648/malachi-fields",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/malachi-fields/",
+        "available": false,
+        "fetchedAt": "2026-09-18T17:43:05.1821206Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": null,
+          "finish": null
+        }
+      }
+    },
+    {
+      "id": 4258620,
+      "name": "Andre Szmyt",
+      "position": "K",
+      "team": "CLE",
+      "boardRank": 249,
+      "espnRank": 249,
+      "draftRank": 508.0,
+      "adp": 169.09,
+      "positionRank": "K27",
+      "auctionValue": 0.0,
+      "percentOwned": 10.13,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "648282",
+        "status": "Active",
+        "date": "2026-11-17T03:35Z",
+        "headline": "Szmyt made two of his three field-goal attempts and all three of his PATs in the Browns' 27-24 win over the Texans on Sunday.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4258620/andre-szmyt",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/andre-szmyt/",
+        "available": false,
+        "fetchedAt": "2026-08-02T01:57:39.0878476Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": {
+            "ppg": 5.5,
+            "total": 44.0,
+            "games": 8,
+            "positionRank": "K32"
+          },
+          "finish": {
+            "ppg": 7.2,
+            "total": 65.0,
+            "games": 9,
+            "positionRank": "K17"
+          }
+        }
+      }
+    },
+    {
+      "id": 4242512,
+      "name": "Malik Willis",
+      "position": "QB",
+      "team": "MIA",
+      "boardRank": 250,
+      "espnRank": 250,
+      "draftRank": 215.0,
+      "adp": 169.13,
+      "positionRank": "QB33",
+      "auctionValue": 0.0,
+      "percentOwned": 5.69,
+      "injuryStatus": "INJURY_RESERVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/malik-willis/",
+        "available": true,
+        "fetchedAt": "2026-11-14T19:57:37.4639686Z",
+        "items": [
+          {
+            "injury": "Groin Strain",
+            "period": "Week 9 (2026)",
+            "week": "Week 9",
+            "season": 2026,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 0
+          }
+        ]
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/qb?season=2025",
+          "overallRank": 354,
+          "positionRank": "QB49",
+          "average": 408.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 0.0,
+            "total": 0.0,
+            "games": 8,
+            "positionRank": "QB74"
+          },
+          "finish": {
+            "ppg": 5.1,
+            "total": 51.2,
+            "games": 10,
+            "positionRank": "QB34"
+          }
+        }
+      }
+    },
+    {
+      "id": 3051876,
+      "name": "Evan Engram",
+      "position": "TE",
+      "team": "DEN",
+      "boardRank": 251,
+      "espnRank": 251,
+      "draftRank": 416.0,
+      "adp": 169.18,
+      "positionRank": "TE30",
+      "auctionValue": 0.0,
+      "percentOwned": 3.54,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "650307",
+        "status": "Active",
+        "date": "2026-11-28T21:45Z",
+        "headline": "Engram failed to catch either of his two targets during the Broncos' 27-5 loss to the Steelers on Friday.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/3051876/evan-engram",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/evan-engram/",
+        "available": false,
+        "fetchedAt": "2026-09-10T17:43:27.7116154Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/te?season=2025",
+          "overallRank": 84,
+          "positionRank": "TE8",
+          "average": 84.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 6.0,
+            "total": 54.2,
+            "games": 9,
+            "positionRank": "TE30"
+          },
+          "finish": {
+            "ppg": 5.4,
+            "total": 48.6,
+            "games": 9,
+            "positionRank": "TE31"
+          }
+        }
+      }
+    },
+    {
+      "id": 2973405,
+      "name": "Kalif Raymond",
+      "position": "WR",
+      "team": "CHI",
+      "boardRank": 252,
+      "espnRank": 252,
+      "draftRank": 984.0,
+      "adp": 169.19,
+      "positionRank": "WR77",
+      "auctionValue": 0.0,
+      "percentOwned": 5.28,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "650037",
+        "status": "Active",
+        "date": "2026-11-27T01:35Z",
+        "headline": "Raymond caught three of his five targets for 20 yards during Chicago's win over the Lions on Thursday.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/2973405/kalif-raymond",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/kalif-raymond/",
+        "available": true,
+        "fetchedAt": "2026-10-02T19:22:48.3187885Z",
+        "items": [
+          {
+            "injury": "Ankle Injury",
+            "period": "Week 12 (2025)",
+            "week": "Week 12",
+            "season": 2025,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 2,
+            "injuryReports": 2
+          },
+          {
+            "injury": "Bruised Knee",
+            "period": "Week 17 (2023)",
+            "week": "Week 17",
+            "season": 2023,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 3,
+            "injuryReports": 3
+          },
+          {
+            "injury": "Ankle Soreness",
+            "period": "Week 11 (2023)",
+            "week": "Week 11",
+            "season": 2023,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 1
+          },
+          {
+            "injury": "Hamstring Strain",
+            "period": "Week 8 (2023)",
+            "week": "Week 8",
+            "season": 2023,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 1
+          },
+          {
+            "injury": "Shoulder strain",
+            "period": "Week 15 (2021)",
+            "week": "Week 15",
+            "season": 2021,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 1
+          },
+          {
+            "injury": "Thigh strain",
+            "period": "Week 1 (2021)",
+            "week": "Week 1",
+            "season": 2021,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 2
+          },
+          {
+            "injury": "Concussion",
+            "period": "Week 17 (2019)",
+            "week": "Week 17",
+            "season": 2019,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 2,
+            "injuryReports": 2
+          }
+        ]
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": {
+            "ppg": 2.8,
+            "total": 22.3,
+            "games": 8,
+            "positionRank": "WR115"
+          },
+          "finish": {
+            "ppg": 4.4,
+            "total": 44.5,
+            "games": 10,
+            "positionRank": "WR82"
+          }
+        }
+      }
+    },
+    {
+      "id": 4569603,
+      "name": "Malik Washington",
+      "position": "WR",
+      "team": "MIA",
+      "boardRank": 253,
+      "espnRank": 253,
+      "draftRank": 312.0,
+      "adp": 169.21,
+      "positionRank": "WR78",
+      "auctionValue": 0.0,
+      "percentOwned": 29.73,
+      "injuryStatus": "QUESTIONABLE",
+      "injuryReport": {
+        "id": "650477",
+        "status": "Questionable",
+        "date": "2026-11-29T20:19Z",
+        "headline": "Washington (knee) won't return to Sunday's game against the Jets.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4569603/malik-washington",
+        "type": "Knee",
+        "location": "Leg",
+        "detail": "Not Specified",
+        "side": "Not Specified",
+        "returnDate": "2026-12-06"
       },
       "injuryHistory": {
         "source": "PlayerProfiler",
@@ -24533,25 +24496,25 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4258620,
-      "name": "Andre Szmyt",
-      "position": "K",
-      "team": "CLE",
-      "boardRank": 252,
-      "espnRank": 252,
-      "draftRank": 508.0,
-      "adp": 169.17,
-      "positionRank": "K27",
+      "id": 4870847,
+      "name": "Ja'Kobi Lane",
+      "position": "WR",
+      "team": "BAL",
+      "boardRank": 254,
+      "espnRank": 254,
+      "draftRank": 294.0,
+      "adp": 169.22,
+      "positionRank": "WR79",
       "auctionValue": 0.0,
-      "percentOwned": 10.29,
+      "percentOwned": 5.49,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
-        "id": "648282",
+        "id": "649509",
         "status": "Active",
-        "date": "2026-11-17T03:35Z",
-        "headline": "Szmyt made two of his three field-goal attempts and all three of his PATs in the Browns' 27-24 win over the Texans on Sunday.",
+        "date": "2026-11-24T02:33Z",
+        "headline": "Lane didn't garner a target during Sunday's 35-33 loss to the Panthers.",
         "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4258620/andre-szmyt",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4870847/jakobi-lane",
         "type": null,
         "location": null,
         "detail": null,
@@ -24560,28 +24523,17 @@ window.DRAFT_DATA = {
       },
       "injuryHistory": {
         "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/andre-szmyt/",
-        "available": false,
-        "fetchedAt": "2026-08-02T01:57:39.0878476Z",
-        "error": "History not fetched",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/jakobi-lane/",
+        "available": true,
+        "fetchedAt": "2026-08-15T14:42:04.9827619Z",
         "items": []
       },
       "previousSeason": {
         "season": 2025,
         "adp": null,
         "splits": {
-          "start": {
-            "ppg": 5.5,
-            "total": 44.0,
-            "games": 8,
-            "positionRank": "K32"
-          },
-          "finish": {
-            "ppg": 7.2,
-            "total": 65.0,
-            "games": 9,
-            "positionRank": "K17"
-          }
+          "start": null,
+          "finish": null
         }
       }
     },
@@ -24590,13 +24542,13 @@ window.DRAFT_DATA = {
       "name": "Tyreek Hill",
       "position": "WR",
       "team": "FA",
-      "boardRank": 253,
-      "espnRank": 253,
+      "boardRank": 255,
+      "espnRank": 255,
       "draftRank": 1729.0,
-      "adp": 169.17,
-      "positionRank": "WR79",
+      "adp": 169.23,
+      "positionRank": "WR80",
       "auctionValue": 0.0,
-      "percentOwned": 12.23,
+      "percentOwned": 11.97,
       "injuryStatus": "QUESTIONABLE",
       "injuryReport": null,
       "injuryHistory": {
@@ -24763,25 +24715,25 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 3051876,
-      "name": "Evan Engram",
-      "position": "TE",
-      "team": "DEN",
-      "boardRank": 254,
-      "espnRank": 254,
-      "draftRank": 416.0,
-      "adp": 169.18,
-      "positionRank": "TE30",
+      "id": 4360939,
+      "name": "Rashod Bateman",
+      "position": "WR",
+      "team": "BAL",
+      "boardRank": 256,
+      "espnRank": 256,
+      "draftRank": 227.0,
+      "adp": 169.24,
+      "positionRank": "WR81",
       "auctionValue": 0.0,
-      "percentOwned": 3.54,
+      "percentOwned": 6.75,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
-        "id": "650307",
+        "id": "650499",
         "status": "Active",
-        "date": "2026-11-28T21:45Z",
-        "headline": "Engram failed to catch either of his two targets during the Broncos' 27-5 loss to the Steelers on Friday.",
+        "date": "2026-11-29T20:57Z",
+        "headline": "Bateman (head/stinger) returned to Sunday's game against the Texans following his prior exit from the contest, Jeff Zrebiec of The Athletic reports.",
         "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/3051876/evan-engram",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4360939/rashod-bateman",
         "type": null,
         "location": null,
         "detail": null,
@@ -24790,9 +24742,188 @@ window.DRAFT_DATA = {
       },
       "injuryHistory": {
         "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/evan-engram/",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/rashod-bateman/",
+        "available": true,
+        "fetchedAt": "2026-09-23T18:25:53.6430237Z",
+        "items": [
+          {
+            "injury": "Illness",
+            "period": "Week 17 (2025)",
+            "week": "Week 17",
+            "season": 2025,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 1,
+            "injuryReports": 1
+          },
+          {
+            "injury": "Ankle Injury",
+            "period": "Week 10 (2025)",
+            "week": "Week 10",
+            "season": 2025,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 3,
+            "injuryReports": 3
+          },
+          {
+            "injury": "Foot Injury",
+            "period": "Week 15 (2024)",
+            "week": "Week 15",
+            "season": 2024,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 1
+          },
+          {
+            "injury": "Groin Strain",
+            "period": "Week 5 (2024)",
+            "week": "Week 5",
+            "season": 2024,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 1
+          },
+          {
+            "injury": "Illness",
+            "period": "Week 13 (2023)",
+            "week": "Week 13",
+            "season": 2023,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 1
+          },
+          {
+            "injury": "Foot Soreness",
+            "period": "Week 11 (2023)",
+            "week": "Week 11",
+            "season": 2023,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 1
+          },
+          {
+            "injury": "Hamstring Strain",
+            "period": "Week 3 (2023)",
+            "week": "Week 3",
+            "season": 2023,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 2,
+            "injuryReports": 2
+          },
+          {
+            "injury": "LisFranc injury",
+            "period": "Week 8 (2022)",
+            "week": "Week 8",
+            "season": 2022,
+            "severity": "high",
+            "severityColor": "#F35757",
+            "gamesMissed": 9,
+            "injuryReports": 9
+          },
+          {
+            "injury": "Foot sprain",
+            "period": "Week 4 (2022)",
+            "week": "Week 4",
+            "season": 2022,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 2,
+            "injuryReports": 3
+          },
+          {
+            "injury": "Undisclosed injury",
+            "period": "Preseason (2022)",
+            "week": "Preseason",
+            "season": 2022,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 0
+          },
+          {
+            "injury": "Groin strain",
+            "period": "Week 8 (2021)",
+            "week": "Week 8",
+            "season": 2021,
+            "severity": "low",
+            "severityColor": "#72CF6B",
+            "gamesMissed": 0,
+            "injuryReports": 1
+          },
+          {
+            "injury": "Groin strain",
+            "period": "Preseason (2021)",
+            "week": "Preseason",
+            "season": 2021,
+            "severity": "medium",
+            "severityColor": "#feea5e",
+            "gamesMissed": 5,
+            "injuryReports": 5
+          }
+        ]
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/wr?season=2025",
+          "overallRank": 174,
+          "positionRank": "WR62",
+          "average": 174.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 5.7,
+            "total": 45.4,
+            "games": 8,
+            "positionRank": "WR75"
+          },
+          "finish": {
+            "ppg": 1.9,
+            "total": 19.3,
+            "games": 10,
+            "positionRank": "WR122"
+          }
+        }
+      }
+    },
+    {
+      "id": 4241464,
+      "name": "Mac Jones",
+      "position": "QB",
+      "team": "SF",
+      "boardRank": 257,
+      "espnRank": 257,
+      "draftRank": 458.0,
+      "adp": 169.24,
+      "positionRank": "QB34",
+      "auctionValue": 0.0,
+      "percentOwned": 6.97,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "650160",
+        "status": "Active",
+        "date": "2026-11-27T22:40Z",
+        "headline": "Head coach Kyle Shanahan announced that Jones will start in place of Brock Purdy (ankle) on Sunday against the Seahawks.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4241464/mac-jones",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/mac-jones/",
         "available": false,
-        "fetchedAt": "2026-09-10T17:43:27.7116154Z",
+        "fetchedAt": "2026-09-09T17:51:41.3048091Z",
         "error": "History not fetched",
         "items": []
       },
@@ -24800,23 +24931,23 @@ window.DRAFT_DATA = {
         "season": 2025,
         "adp": {
           "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/te?season=2025",
-          "overallRank": 84,
-          "positionRank": "TE8",
-          "average": 84.0
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/qb?season=2025",
+          "overallRank": 368,
+          "positionRank": "QB56",
+          "average": 426.0
         },
         "splits": {
           "start": {
-            "ppg": 6.0,
-            "total": 54.2,
+            "ppg": 11.9,
+            "total": 107.4,
             "games": 9,
-            "positionRank": "TE30"
+            "positionRank": "QB26"
           },
           "finish": {
-            "ppg": 5.4,
-            "total": 48.6,
+            "ppg": 4.3,
+            "total": 38.5,
             "games": 9,
-            "positionRank": "TE31"
+            "positionRank": "QB36"
           }
         }
       }
@@ -24826,11 +24957,11 @@ window.DRAFT_DATA = {
       "name": "Odell Beckham Jr.",
       "position": "WR",
       "team": "MIN",
-      "boardRank": 255,
-      "espnRank": 255,
+      "boardRank": 258,
+      "espnRank": 258,
       "draftRank": 978.0,
-      "adp": 169.23,
-      "positionRank": "WR80",
+      "adp": 169.28,
+      "positionRank": "WR82",
       "auctionValue": 0.0,
       "percentOwned": 0.74,
       "injuryStatus": "ACTIVE",
@@ -25023,190 +25154,14 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 2973405,
-      "name": "Kalif Raymond",
-      "position": "WR",
-      "team": "CHI",
-      "boardRank": 256,
-      "espnRank": 256,
-      "draftRank": 984.0,
-      "adp": 169.24,
-      "positionRank": "WR81",
-      "auctionValue": 0.0,
-      "percentOwned": 5.28,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "650037",
-        "status": "Active",
-        "date": "2026-11-27T01:35Z",
-        "headline": "Raymond caught three of his five targets for 20 yards during Chicago's win over the Lions on Thursday.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/2973405/kalif-raymond",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/kalif-raymond/",
-        "available": true,
-        "fetchedAt": "2026-10-02T19:22:48.3187885Z",
-        "items": [
-          {
-            "injury": "Ankle Injury",
-            "period": "Week 12 (2025)",
-            "week": "Week 12",
-            "season": 2025,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 2,
-            "injuryReports": 2
-          },
-          {
-            "injury": "Bruised Knee",
-            "period": "Week 17 (2023)",
-            "week": "Week 17",
-            "season": 2023,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 3,
-            "injuryReports": 3
-          },
-          {
-            "injury": "Ankle Soreness",
-            "period": "Week 11 (2023)",
-            "week": "Week 11",
-            "season": 2023,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 1
-          },
-          {
-            "injury": "Hamstring Strain",
-            "period": "Week 8 (2023)",
-            "week": "Week 8",
-            "season": 2023,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 1
-          },
-          {
-            "injury": "Shoulder strain",
-            "period": "Week 15 (2021)",
-            "week": "Week 15",
-            "season": 2021,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 1
-          },
-          {
-            "injury": "Thigh strain",
-            "period": "Week 1 (2021)",
-            "week": "Week 1",
-            "season": 2021,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 2
-          },
-          {
-            "injury": "Concussion",
-            "period": "Week 17 (2019)",
-            "week": "Week 17",
-            "season": 2019,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 2,
-            "injuryReports": 2
-          }
-        ]
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": {
-            "ppg": 2.8,
-            "total": 22.3,
-            "games": 8,
-            "positionRank": "WR115"
-          },
-          "finish": {
-            "ppg": 4.4,
-            "total": 44.5,
-            "games": 10,
-            "positionRank": "WR82"
-          }
-        }
-      }
-    },
-    {
-      "id": 4360967,
-      "name": "Brevyn Spann-Ford",
-      "position": "TE",
-      "team": "DAL",
-      "boardRank": 257,
-      "espnRank": 257,
-      "draftRank": 1220.0,
-      "adp": 169.3,
-      "positionRank": "TE31",
-      "auctionValue": 0.0,
-      "percentOwned": 0.38,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "650061",
-        "status": "Active",
-        "date": "2026-11-27T02:44Z",
-        "headline": "Spann-Ford caught his lone target for 15 yards during Dallas' loss to the Eagles on Thursday.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4360967/brevyn-spann-ford",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/brevyn-spann-ford/",
-        "available": false,
-        "fetchedAt": "2026-08-02T01:57:39.0878476Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": {
-            "ppg": 0.5,
-            "total": 4.4,
-            "games": 9,
-            "positionRank": "TE86"
-          },
-          "finish": {
-            "ppg": 2.2,
-            "total": 19.6,
-            "games": 9,
-            "positionRank": "TE61"
-          }
-        }
-      }
-    },
-    {
       "id": 4912274,
       "name": "Sione Vaki",
       "position": "RB",
       "team": "DET",
-      "boardRank": 258,
-      "espnRank": 258,
+      "boardRank": 259,
+      "espnRank": 259,
       "draftRank": 407.0,
-      "adp": 169.33,
+      "adp": 169.3,
       "positionRank": "RB62",
       "auctionValue": 0.0,
       "percentOwned": 1.65,
@@ -25252,25 +25207,25 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4360939,
-      "name": "Rashod Bateman",
-      "position": "WR",
-      "team": "BAL",
-      "boardRank": 259,
-      "espnRank": 259,
-      "draftRank": 227.0,
-      "adp": 169.34,
-      "positionRank": "WR82",
+      "id": 4360967,
+      "name": "Brevyn Spann-Ford",
+      "position": "TE",
+      "team": "DAL",
+      "boardRank": 260,
+      "espnRank": 260,
+      "draftRank": 1220.0,
+      "adp": 169.31,
+      "positionRank": "TE31",
       "auctionValue": 0.0,
-      "percentOwned": 6.77,
+      "percentOwned": 0.38,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
-        "id": "649970",
+        "id": "650061",
         "status": "Active",
-        "date": "2026-11-26T22:03Z",
-        "headline": "Bateman (groin) was a full participant in Thursday's practice, Jonas Shaffer of TheBaltimoreBanner.com reports.",
+        "date": "2026-11-27T02:44Z",
+        "headline": "Spann-Ford caught his lone target for 15 yards during Dallas' loss to the Eagles on Thursday.",
         "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4360939/rashod-bateman",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4360967/brevyn-spann-ford",
         "type": null,
         "location": null,
         "detail": null,
@@ -25279,154 +25234,370 @@ window.DRAFT_DATA = {
       },
       "injuryHistory": {
         "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/rashod-bateman/",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/brevyn-spann-ford/",
+        "available": false,
+        "fetchedAt": "2026-08-02T01:57:39.0878476Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": {
+            "ppg": 0.5,
+            "total": 4.4,
+            "games": 9,
+            "positionRank": "TE86"
+          },
+          "finish": {
+            "ppg": 2.2,
+            "total": 19.6,
+            "games": 9,
+            "positionRank": "TE61"
+          }
+        }
+      }
+    },
+    {
+      "id": -16010,
+      "name": "Titans D/ST",
+      "position": "D/ST",
+      "team": "TEN",
+      "boardRank": 261,
+      "espnRank": 261,
+      "draftRank": 512.0,
+      "adp": 169.36,
+      "positionRank": "D/ST25",
+      "auctionValue": 0.0,
+      "percentOwned": 2.02,
+      "injuryStatus": null,
+      "injuryReport": null,
+      "injuryHistory": null,
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/dst?season=2025",
+          "overallRank": 284,
+          "positionRank": "D/ST30",
+          "average": 285.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 4.1,
+            "total": 37.0,
+            "games": 9,
+            "positionRank": "D/ST23"
+          },
+          "finish": {
+            "ppg": 5.3,
+            "total": 48.0,
+            "games": 9,
+            "positionRank": "D/ST20"
+          }
+        }
+      }
+    },
+    {
+      "id": 4723820,
+      "name": "Omar Cooper Jr.",
+      "position": "WR",
+      "team": "NYJ",
+      "boardRank": 262,
+      "espnRank": 262,
+      "draftRank": 309.0,
+      "adp": 169.37,
+      "positionRank": "WR83",
+      "auctionValue": 0.0,
+      "percentOwned": 34.59,
+      "injuryStatus": "OUT",
+      "injuryReport": {
+        "id": "-2086110",
+        "status": "Out",
+        "date": "2026-11-29T16:33Z",
+        "headline": "inactive",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4723820/omar-cooper-jr",
+        "type": "Ankle",
+        "location": "Leg",
+        "detail": "Not Specified",
+        "side": "Right",
+        "returnDate": "2026-12-13"
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/omar-cooper/",
         "available": true,
-        "fetchedAt": "2026-09-23T18:25:53.6430237Z",
+        "fetchedAt": "2026-11-16T23:45:39.3561965Z",
         "items": [
           {
-            "injury": "Illness",
-            "period": "Week 17 (2025)",
-            "week": "Week 17",
-            "season": 2025,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 1,
-            "injuryReports": 1
-          },
-          {
             "injury": "Ankle Injury",
-            "period": "Week 10 (2025)",
-            "week": "Week 10",
-            "season": 2025,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 3,
-            "injuryReports": 3
-          },
-          {
-            "injury": "Foot Injury",
-            "period": "Week 15 (2024)",
-            "week": "Week 15",
-            "season": 2024,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 1
-          },
-          {
-            "injury": "Groin Strain",
-            "period": "Week 5 (2024)",
-            "week": "Week 5",
-            "season": 2024,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 1
-          },
-          {
-            "injury": "Illness",
-            "period": "Week 13 (2023)",
-            "week": "Week 13",
-            "season": 2023,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 1
-          },
-          {
-            "injury": "Foot Soreness",
-            "period": "Week 11 (2023)",
-            "week": "Week 11",
-            "season": 2023,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 1
-          },
-          {
-            "injury": "Hamstring Strain",
-            "period": "Week 3 (2023)",
-            "week": "Week 3",
-            "season": 2023,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 2,
-            "injuryReports": 2
-          },
-          {
-            "injury": "LisFranc injury",
-            "period": "Week 8 (2022)",
-            "week": "Week 8",
-            "season": 2022,
-            "severity": "high",
-            "severityColor": "#F35757",
-            "gamesMissed": 9,
-            "injuryReports": 9
-          },
-          {
-            "injury": "Foot sprain",
-            "period": "Week 4 (2022)",
-            "week": "Week 4",
-            "season": 2022,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 2,
-            "injuryReports": 3
-          },
-          {
-            "injury": "Undisclosed injury",
-            "period": "Preseason (2022)",
-            "week": "Preseason",
-            "season": 2022,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 0
-          },
-          {
-            "injury": "Groin strain",
-            "period": "Week 8 (2021)",
-            "week": "Week 8",
-            "season": 2021,
-            "severity": "low",
-            "severityColor": "#72CF6B",
-            "gamesMissed": 0,
-            "injuryReports": 1
-          },
-          {
-            "injury": "Groin strain",
-            "period": "Preseason (2021)",
-            "week": "Preseason",
-            "season": 2021,
+            "period": "Week 1 (2026)",
+            "week": "Week 1",
+            "season": 2026,
             "severity": "medium",
             "severityColor": "#feea5e",
-            "gamesMissed": 5,
-            "injuryReports": 5
+            "gamesMissed": 4,
+            "injuryReports": 4
           }
         ]
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": null,
+          "finish": null
+        }
+      }
+    },
+    {
+      "id": 2578570,
+      "name": "Jacoby Brissett",
+      "position": "QB",
+      "team": "BAL",
+      "boardRank": 263,
+      "espnRank": 263,
+      "draftRank": 322.0,
+      "adp": 169.38,
+      "positionRank": "QB35",
+      "auctionValue": 0.0,
+      "percentOwned": 11.86,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/jacoby-brissett/",
+        "available": false,
+        "fetchedAt": "2026-08-31T20:09:45.6538876Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/qb?season=2025",
+          "overallRank": 459,
+          "positionRank": "QB91",
+          "average": 700.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 8.2,
+            "total": 65.5,
+            "games": 8,
+            "positionRank": "QB31"
+          },
+          "finish": {
+            "ppg": 18.7,
+            "total": 186.8,
+            "games": 10,
+            "positionRank": "QB6"
+          }
+        }
+      }
+    },
+    {
+      "id": 4360438,
+      "name": "Brandon Aiyuk",
+      "position": "WR",
+      "team": "FA",
+      "boardRank": 264,
+      "espnRank": 264,
+      "draftRank": 1342.0,
+      "adp": 169.38,
+      "positionRank": "WR84",
+      "auctionValue": 0.0,
+      "percentOwned": 20.23,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/brandon-aiyuk/",
+        "available": false,
+        "fetchedAt": "2026-11-04T21:20:46.1032343Z",
+        "error": "History not fetched",
+        "items": []
       },
       "previousSeason": {
         "season": 2025,
         "adp": {
           "source": "FantasyData historical 2025 PPR ADP",
           "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/wr?season=2025",
-          "overallRank": 174,
-          "positionRank": "WR62",
-          "average": 174.0
+          "overallRank": 141,
+          "positionRank": "WR53",
+          "average": 141.0
         },
         "splits": {
           "start": {
-            "ppg": 5.7,
-            "total": 45.4,
-            "games": 8,
-            "positionRank": "WR75"
+            "ppg": 0.0,
+            "total": 0.0,
+            "games": 9,
+            "positionRank": "WR187"
           },
           "finish": {
-            "ppg": 1.9,
-            "total": 19.3,
-            "games": 10,
-            "positionRank": "WR122"
+            "ppg": 0.0,
+            "total": 0.0,
+            "games": 9,
+            "positionRank": "WR186"
           }
+        }
+      }
+    },
+    {
+      "id": 3116407,
+      "name": "Mason Rudolph",
+      "position": "QB",
+      "team": "PIT",
+      "boardRank": 265,
+      "espnRank": 265,
+      "draftRank": 1332.0,
+      "adp": 169.39,
+      "positionRank": "QB36",
+      "auctionValue": 0.0,
+      "percentOwned": 2.35,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "650188",
+        "status": "Active",
+        "date": "2026-11-28T00:12Z",
+        "headline": "Rudolph completed nine of 15 passes for 142 yards and a touchdown in Friday's 27-5 win over the Broncos.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/3116407/mason-rudolph",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/mason-rudolph/",
+        "available": false,
+        "fetchedAt": "2026-11-26T23:53:35.5478565Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/qb?season=2025",
+          "overallRank": 353,
+          "positionRank": "QB48",
+          "average": 400.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 0.1,
+            "total": 0.5,
+            "games": 8,
+            "positionRank": "QB55"
+          },
+          "finish": {
+            "ppg": 1.5,
+            "total": 14.5,
+            "games": 10,
+            "positionRank": "QB50"
+          }
+        }
+      }
+    },
+    {
+      "id": 16002,
+      "name": "Kyle Juszczyk",
+      "position": "RB",
+      "team": "SF",
+      "boardRank": 266,
+      "espnRank": 266,
+      "draftRank": 1002.0,
+      "adp": 169.42,
+      "positionRank": "RB63",
+      "auctionValue": 0.0,
+      "percentOwned": 0.41,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "649513",
+        "status": "Active",
+        "date": "2026-11-24T02:40Z",
+        "headline": "Juszczyk caught both of his targets for 13 yards during Sunday night's 35-10 win over the Vikings.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/16002/kyle-juszczyk",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/kyle-juszczyk/",
+        "available": false,
+        "fetchedAt": "2026-08-10T15:18:49.0390166Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": {
+            "ppg": 3.6,
+            "total": 32.3,
+            "games": 9,
+            "positionRank": "RB65"
+          },
+          "finish": {
+            "ppg": 3.0,
+            "total": 26.9,
+            "games": 9,
+            "positionRank": "RB69"
+          }
+        }
+      }
+    },
+    {
+      "id": 4384852,
+      "name": "Dohnte Meyers",
+      "position": "WR",
+      "team": "CIN",
+      "boardRank": 267,
+      "espnRank": 267,
+      "draftRank": 1207.0,
+      "adp": 169.42,
+      "positionRank": "WR85",
+      "auctionValue": 0.0,
+      "percentOwned": 1.99,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "649632",
+        "status": "Active",
+        "date": "2026-11-25T00:29Z",
+        "headline": "Meyers caught one of two passes for two yards, returned six kickoffs for 150 yards and returned one punt for five yards during the...",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4384852/dohnte-meyers",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/dohnte-meyers/",
+        "available": false,
+        "fetchedAt": "2026-09-27T18:29:12.1470236Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": null,
+          "finish": null
         }
       }
     },
@@ -25435,13 +25606,13 @@ window.DRAFT_DATA = {
       "name": "Xavier Hutchinson",
       "position": "WR",
       "team": "HOU",
-      "boardRank": 260,
-      "espnRank": 260,
+      "boardRank": 268,
+      "espnRank": 268,
       "draftRank": 332.0,
-      "adp": 169.34,
-      "positionRank": "WR83",
+      "adp": 169.43,
+      "positionRank": "WR86",
       "auctionValue": 0.0,
-      "percentOwned": 36.51,
+      "percentOwned": 35.78,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "648775",
@@ -25484,70 +25655,17 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4723820,
-      "name": "Omar Cooper Jr.",
-      "position": "WR",
-      "team": "NYJ",
-      "boardRank": 261,
-      "espnRank": 261,
-      "draftRank": 309.0,
-      "adp": 169.35,
-      "positionRank": "WR84",
-      "auctionValue": 0.0,
-      "percentOwned": 35.66,
-      "injuryStatus": "OUT",
-      "injuryReport": {
-        "id": "650084",
-        "status": "Out",
-        "date": "2026-11-27T15:56Z",
-        "headline": "Head coach Aaron Glenn announced Friday that Cooper (ankle/groin) will remain out for Sunday's game against the Dolphins, Brian Costello of the New York...",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4723820/omar-cooper-jr",
-        "type": "Ankle",
-        "location": "Leg",
-        "detail": "Not Specified",
-        "side": "Right",
-        "returnDate": "2026-12-13"
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/omar-cooper/",
-        "available": true,
-        "fetchedAt": "2026-11-16T23:45:39.3561965Z",
-        "items": [
-          {
-            "injury": "Ankle Injury",
-            "period": "Week 1 (2026)",
-            "week": "Week 1",
-            "season": 2026,
-            "severity": "medium",
-            "severityColor": "#feea5e",
-            "gamesMissed": 4,
-            "injuryReports": 4
-          }
-        ]
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": null,
-          "finish": null
-        }
-      }
-    },
-    {
-      "id": -16010,
-      "name": "Titans D/ST",
+      "id": -16013,
+      "name": "Raiders D/ST",
       "position": "D/ST",
-      "team": "TEN",
-      "boardRank": 262,
-      "espnRank": 262,
-      "draftRank": 512.0,
-      "adp": 169.36,
-      "positionRank": "D/ST25",
+      "team": "LV",
+      "boardRank": 269,
+      "espnRank": 269,
+      "draftRank": 524.0,
+      "adp": 169.43,
+      "positionRank": "D/ST26",
       "auctionValue": 0.0,
-      "percentOwned": 2.04,
+      "percentOwned": 3.39,
       "injuryStatus": null,
       "injuryReport": null,
       "injuryHistory": null,
@@ -25556,22 +25674,109 @@ window.DRAFT_DATA = {
         "adp": {
           "source": "FantasyData historical 2025 PPR ADP",
           "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/dst?season=2025",
-          "overallRank": 284,
-          "positionRank": "D/ST30",
-          "average": 285.0
+          "overallRank": 270,
+          "positionRank": "D/ST27",
+          "average": 271.0
         },
         "splits": {
           "start": {
-            "ppg": 4.1,
-            "total": 37.0,
-            "games": 9,
-            "positionRank": "D/ST23"
+            "ppg": 3.4,
+            "total": 27.0,
+            "games": 8,
+            "positionRank": "D/ST25"
           },
           "finish": {
-            "ppg": 5.3,
-            "total": 48.0,
+            "ppg": 4.9,
+            "total": 49.0,
+            "games": 10,
+            "positionRank": "D/ST22"
+          }
+        }
+      }
+    },
+    {
+      "id": -16022,
+      "name": "Cardinals D/ST",
+      "position": "D/ST",
+      "team": "ARI",
+      "boardRank": 270,
+      "espnRank": 270,
+      "draftRank": 526.0,
+      "adp": 169.43,
+      "positionRank": "D/ST27",
+      "auctionValue": 0.0,
+      "percentOwned": 0.5,
+      "injuryStatus": null,
+      "injuryReport": null,
+      "injuryHistory": null,
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/dst?season=2025",
+          "overallRank": 207,
+          "positionRank": "D/ST13",
+          "average": 207.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 5.6,
+            "total": 45.0,
+            "games": 8,
+            "positionRank": "D/ST18"
+          },
+          "finish": {
+            "ppg": 3.2,
+            "total": 32.0,
+            "games": 10,
+            "positionRank": "D/ST25"
+          }
+        }
+      }
+    },
+    {
+      "id": 4241457,
+      "name": "Najee Harris",
+      "position": "RB",
+      "team": "FA",
+      "boardRank": 271,
+      "espnRank": 271,
+      "draftRank": 232.0,
+      "adp": 169.45,
+      "positionRank": "RB64",
+      "auctionValue": 0.0,
+      "percentOwned": 1.27,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/najee-harris/",
+        "available": false,
+        "fetchedAt": "2026-09-10T17:43:27.7116154Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
+          "overallRank": 123,
+          "positionRank": "RB45",
+          "average": 123.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 1.3,
+            "total": 11.6,
             "games": 9,
-            "positionRank": "D/ST20"
+            "positionRank": "RB84"
+          },
+          "finish": {
+            "ppg": 0.0,
+            "total": 0.0,
+            "games": 9,
+            "positionRank": "RB157"
           }
         }
       }
@@ -25581,13 +25786,13 @@ window.DRAFT_DATA = {
       "name": "DeMario Douglas",
       "position": "WR",
       "team": "NE",
-      "boardRank": 263,
-      "espnRank": 263,
+      "boardRank": 272,
+      "espnRank": 272,
       "draftRank": 336.0,
-      "adp": 169.38,
-      "positionRank": "WR85",
+      "adp": 169.45,
+      "positionRank": "WR87",
       "auctionValue": 0.0,
-      "percentOwned": 48.73,
+      "percentOwned": 48.16,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "650121",
@@ -25676,237 +25881,17 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4241464,
-      "name": "Mac Jones",
-      "position": "QB",
-      "team": "SF",
-      "boardRank": 264,
-      "espnRank": 264,
-      "draftRank": 458.0,
-      "adp": 169.4,
-      "positionRank": "QB34",
-      "auctionValue": 0.0,
-      "percentOwned": 5.0,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "650160",
-        "status": "Active",
-        "date": "2026-11-27T22:40Z",
-        "headline": "Head coach Kyle Shanahan announced that Jones will start in place of Brock Purdy (ankle) on Sunday against the Seahawks.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4241464/mac-jones",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/mac-jones/",
-        "available": false,
-        "fetchedAt": "2026-09-09T17:51:41.3048091Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/qb?season=2025",
-          "overallRank": 368,
-          "positionRank": "QB56",
-          "average": 426.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 11.9,
-            "total": 107.4,
-            "games": 9,
-            "positionRank": "QB26"
-          },
-          "finish": {
-            "ppg": 4.3,
-            "total": 38.5,
-            "games": 9,
-            "positionRank": "QB36"
-          }
-        }
-      }
-    },
-    {
-      "id": 4384852,
-      "name": "Dohnte Meyers",
-      "position": "WR",
-      "team": "CIN",
-      "boardRank": 265,
-      "espnRank": 265,
-      "draftRank": 1207.0,
-      "adp": 169.4,
-      "positionRank": "WR86",
-      "auctionValue": 0.0,
-      "percentOwned": 1.89,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649632",
-        "status": "Active",
-        "date": "2026-11-25T00:29Z",
-        "headline": "Meyers caught one of two passes for two yards, returned six kickoffs for 150 yards and returned one punt for five yards during the...",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4384852/dohnte-meyers",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/dohnte-meyers/",
-        "available": false,
-        "fetchedAt": "2026-09-27T18:29:12.1470236Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": null,
-          "finish": null
-        }
-      }
-    },
-    {
-      "id": 4429086,
-      "name": "Michael Mayer",
-      "position": "TE",
-      "team": "LV",
-      "boardRank": 266,
-      "espnRank": 266,
-      "draftRank": 421.0,
-      "adp": 169.41,
-      "positionRank": "TE32",
-      "auctionValue": 0.0,
-      "percentOwned": 26.28,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649278",
-        "status": "Active",
-        "date": "2026-11-23T02:20Z",
-        "headline": "Mayer posted one catch (on four targets) for four yards during Sunday's 38-24 defeat at Denver.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4429086/michael-mayer",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/michael-mayer/",
-        "available": false,
-        "fetchedAt": "2026-09-22T18:08:52.8032636Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/te?season=2025",
-          "overallRank": 324,
-          "positionRank": "TE42",
-          "average": 329.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 4.3,
-            "total": 34.3,
-            "games": 8,
-            "positionRank": "TE36"
-          },
-          "finish": {
-            "ppg": 4.5,
-            "total": 45.1,
-            "games": 10,
-            "positionRank": "TE35"
-          }
-        }
-      }
-    },
-    {
-      "id": 2578570,
-      "name": "Jacoby Brissett",
-      "position": "QB",
-      "team": "BAL",
-      "boardRank": 267,
-      "espnRank": 267,
-      "draftRank": 322.0,
-      "adp": 169.44,
-      "positionRank": "QB35",
-      "auctionValue": 0.0,
-      "percentOwned": 11.99,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649226",
-        "status": "Active",
-        "date": "2026-11-23T00:13Z",
-        "headline": "Brissett completed 24 of 37 passes for 276 yards and a touchdown with an interception in Sunday's 35-33 loss to the Panthers. He added...",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/2578570/jacoby-brissett",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/jacoby-brissett/",
-        "available": false,
-        "fetchedAt": "2026-08-31T20:09:45.6538876Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/qb?season=2025",
-          "overallRank": 459,
-          "positionRank": "QB91",
-          "average": 700.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 8.2,
-            "total": 65.5,
-            "games": 8,
-            "positionRank": "QB31"
-          },
-          "finish": {
-            "ppg": 18.7,
-            "total": 186.8,
-            "games": 10,
-            "positionRank": "QB6"
-          }
-        }
-      }
-    },
-    {
       "id": 4360423,
       "name": "Michael Penix Jr.",
       "position": "QB",
       "team": "ATL",
-      "boardRank": 268,
-      "espnRank": 268,
+      "boardRank": 273,
+      "espnRank": 273,
       "draftRank": 446.0,
-      "adp": 169.45,
-      "positionRank": "QB36",
+      "adp": 169.47,
+      "positionRank": "QB37",
       "auctionValue": 0.0,
-      "percentOwned": 8.42,
+      "percentOwned": 8.3,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "648005",
@@ -25955,419 +25940,15 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4241457,
-      "name": "Najee Harris",
-      "position": "RB",
-      "team": "FA",
-      "boardRank": 269,
-      "espnRank": 269,
-      "draftRank": 232.0,
-      "adp": 169.46,
-      "positionRank": "RB63",
-      "auctionValue": 0.0,
-      "percentOwned": 1.28,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": null,
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/najee-harris/",
-        "available": false,
-        "fetchedAt": "2026-09-10T17:43:27.7116154Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
-          "overallRank": 123,
-          "positionRank": "RB45",
-          "average": 123.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 1.3,
-            "total": 11.6,
-            "games": 9,
-            "positionRank": "RB84"
-          },
-          "finish": {
-            "ppg": 0.0,
-            "total": 0.0,
-            "games": 9,
-            "positionRank": "RB157"
-          }
-        }
-      }
-    },
-    {
-      "id": 4429084,
-      "name": "Anthony Richardson Sr.",
-      "position": "QB",
-      "team": "IND",
-      "boardRank": 270,
-      "espnRank": 270,
-      "draftRank": 480.0,
-      "adp": 169.46,
-      "positionRank": "QB37",
-      "auctionValue": 0.0,
-      "percentOwned": 3.92,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": null,
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/anthony-richardson/",
-        "available": false,
-        "fetchedAt": "2026-11-21T20:55:34.3778443Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/qb?season=2025",
-          "overallRank": 254,
-          "positionRank": "QB30",
-          "average": 254.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 0.2,
-            "total": 2.2,
-            "games": 9,
-            "positionRank": "QB49"
-          },
-          "finish": {
-            "ppg": 0.0,
-            "total": 0.0,
-            "games": 9,
-            "positionRank": "QB65"
-          }
-        }
-      }
-    },
-    {
-      "id": 16002,
-      "name": "Kyle Juszczyk",
-      "position": "RB",
-      "team": "SF",
-      "boardRank": 271,
-      "espnRank": 271,
-      "draftRank": 1002.0,
-      "adp": 169.47,
-      "positionRank": "RB64",
-      "auctionValue": 0.0,
-      "percentOwned": 0.41,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649513",
-        "status": "Active",
-        "date": "2026-11-24T02:40Z",
-        "headline": "Juszczyk caught both of his targets for 13 yards during Sunday night's 35-10 win over the Vikings.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/16002/kyle-juszczyk",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/kyle-juszczyk/",
-        "available": false,
-        "fetchedAt": "2026-08-10T15:18:49.0390166Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": {
-            "ppg": 3.6,
-            "total": 32.3,
-            "games": 9,
-            "positionRank": "RB65"
-          },
-          "finish": {
-            "ppg": 3.0,
-            "total": 26.9,
-            "games": 9,
-            "positionRank": "RB69"
-          }
-        }
-      }
-    },
-    {
-      "id": 3116407,
-      "name": "Mason Rudolph",
-      "position": "QB",
-      "team": "PIT",
-      "boardRank": 272,
-      "espnRank": 272,
-      "draftRank": 1332.0,
-      "adp": 169.47,
-      "positionRank": "QB38",
-      "auctionValue": 0.0,
-      "percentOwned": 2.35,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "650188",
-        "status": "Active",
-        "date": "2026-11-28T00:12Z",
-        "headline": "Rudolph completed nine of 15 passes for 142 yards and a touchdown in Friday's 27-5 win over the Broncos.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/3116407/mason-rudolph",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/mason-rudolph/",
-        "available": false,
-        "fetchedAt": "2026-11-26T23:53:35.5478565Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/qb?season=2025",
-          "overallRank": 353,
-          "positionRank": "QB48",
-          "average": 400.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 0.1,
-            "total": 0.5,
-            "games": 8,
-            "positionRank": "QB55"
-          },
-          "finish": {
-            "ppg": 1.5,
-            "total": 14.5,
-            "games": 10,
-            "positionRank": "QB50"
-          }
-        }
-      }
-    },
-    {
-      "id": 4819231,
-      "name": "Kaleb Johnson",
-      "position": "RB",
-      "team": "GB",
-      "boardRank": 273,
-      "espnRank": 273,
-      "draftRank": 385.0,
-      "adp": 169.48,
-      "positionRank": "RB65",
-      "auctionValue": 0.0,
-      "percentOwned": 6.88,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649907",
-        "status": "Active",
-        "date": "2026-11-26T05:32Z",
-        "headline": "Johnson rushed eight times for 13 yards and brought in one of two targets for 19 yards in the Packers' 26-13 loss to the...",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4819231/kaleb-johnson",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/kaleb-johnson/",
-        "available": false,
-        "fetchedAt": "2026-11-06T20:56:16.5901687Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
-          "overallRank": 74,
-          "positionRank": "RB28",
-          "average": 74.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 0.7,
-            "total": 5.9,
-            "games": 8,
-            "positionRank": "RB98"
-          },
-          "finish": {
-            "ppg": 0.5,
-            "total": 5.2,
-            "games": 10,
-            "positionRank": "RB100"
-          }
-        }
-      }
-    },
-    {
-      "id": -16020,
-      "name": "Jets D/ST",
-      "position": "D/ST",
-      "team": "NYJ",
-      "boardRank": 274,
-      "espnRank": 274,
-      "draftRank": 410.0,
-      "adp": 169.48,
-      "positionRank": "D/ST26",
-      "auctionValue": 0.0,
-      "percentOwned": 32.94,
-      "injuryStatus": null,
-      "injuryReport": null,
-      "injuryHistory": null,
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/dst?season=2025",
-          "overallRank": 222,
-          "positionRank": "D/ST16",
-          "average": 222.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 2.2,
-            "total": 18.0,
-            "games": 8,
-            "positionRank": "D/ST29"
-          },
-          "finish": {
-            "ppg": 1.6,
-            "total": 14.0,
-            "games": 9,
-            "positionRank": "D/ST31"
-          }
-        }
-      }
-    },
-    {
-      "id": 3925357,
-      "name": "Calvin Ridley",
-      "position": "WR",
-      "team": "TEN",
-      "boardRank": 275,
-      "espnRank": 275,
-      "draftRank": 210.0,
-      "adp": 169.5,
-      "positionRank": "WR87",
-      "auctionValue": 0.0,
-      "percentOwned": 4.43,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649263",
-        "status": "Active",
-        "date": "2026-11-23T01:41Z",
-        "headline": "Ridley caught five of six targets for 68 yards and a touchdown during Sunday's 51-30 loss to the Cowboys.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/3925357/calvin-ridley",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/calvin-ridley/",
-        "available": false,
-        "fetchedAt": "2026-10-03T18:00:10.9570616Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/wr?season=2025",
-          "overallRank": 61,
-          "positionRank": "WR27",
-          "average": 61.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 5.0,
-            "total": 45.0,
-            "games": 9,
-            "positionRank": "WR82"
-          },
-          "finish": {
-            "ppg": 0.3,
-            "total": 2.3,
-            "games": 9,
-            "positionRank": "WR177"
-          }
-        }
-      }
-    },
-    {
-      "id": -16013,
-      "name": "Raiders D/ST",
-      "position": "D/ST",
-      "team": "LV",
-      "boardRank": 276,
-      "espnRank": 276,
-      "draftRank": 524.0,
-      "adp": 169.5,
-      "positionRank": "D/ST27",
-      "auctionValue": 0.0,
-      "percentOwned": 3.39,
-      "injuryStatus": null,
-      "injuryReport": null,
-      "injuryHistory": null,
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/dst?season=2025",
-          "overallRank": 270,
-          "positionRank": "D/ST27",
-          "average": 271.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 3.4,
-            "total": 27.0,
-            "games": 8,
-            "positionRank": "D/ST25"
-          },
-          "finish": {
-            "ppg": 4.9,
-            "total": 49.0,
-            "games": 10,
-            "positionRank": "D/ST22"
-          }
-        }
-      }
-    },
-    {
       "id": 4429013,
       "name": "Tank Bigsby",
       "position": "RB",
       "team": "PHI",
-      "boardRank": 277,
-      "espnRank": 277,
+      "boardRank": 274,
+      "espnRank": 274,
       "draftRank": 222.0,
-      "adp": 169.51,
-      "positionRank": "RB66",
+      "adp": 169.48,
+      "positionRank": "RB65",
       "auctionValue": 0.0,
       "percentOwned": 4.44,
       "injuryStatus": "INJURY_RESERVE",
@@ -26426,141 +26007,23 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": -16022,
-      "name": "Cardinals D/ST",
-      "position": "D/ST",
-      "team": "ARI",
-      "boardRank": 278,
-      "espnRank": 278,
-      "draftRank": 526.0,
-      "adp": 169.51,
-      "positionRank": "D/ST28",
-      "auctionValue": 0.0,
-      "percentOwned": 0.5,
-      "injuryStatus": null,
-      "injuryReport": null,
-      "injuryHistory": null,
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/dst?season=2025",
-          "overallRank": 207,
-          "positionRank": "D/ST13",
-          "average": 207.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 5.6,
-            "total": 45.0,
-            "games": 8,
-            "positionRank": "D/ST18"
-          },
-          "finish": {
-            "ppg": 3.2,
-            "total": 32.0,
-            "games": 10,
-            "positionRank": "D/ST25"
-          }
-        }
-      }
-    },
-    {
-      "id": 4360438,
-      "name": "Brandon Aiyuk",
-      "position": "WR",
-      "team": "FA",
-      "boardRank": 279,
-      "espnRank": 279,
-      "draftRank": 1342.0,
-      "adp": 169.51,
-      "positionRank": "WR88",
-      "auctionValue": 0.0,
-      "percentOwned": 20.43,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": null,
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/brandon-aiyuk/",
-        "available": false,
-        "fetchedAt": "2026-11-04T21:20:46.1032343Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/wr?season=2025",
-          "overallRank": 141,
-          "positionRank": "WR53",
-          "average": 141.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 0.0,
-            "total": 0.0,
-            "games": 9,
-            "positionRank": "WR187"
-          },
-          "finish": {
-            "ppg": 0.0,
-            "total": 0.0,
-            "games": 9,
-            "positionRank": "WR186"
-          }
-        }
-      }
-    },
-    {
-      "id": 3051392,
-      "name": "Ezekiel Elliott",
-      "position": "RB",
-      "team": "FA",
-      "boardRank": 280,
-      "espnRank": 280,
-      "draftRank": 1745.0,
-      "adp": 169.51,
-      "positionRank": "RB67",
-      "auctionValue": 0.0,
-      "percentOwned": 0.12,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": null,
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/ezekiel-elliott/",
-        "available": false,
-        "fetchedAt": "2026-08-10T15:18:49.0390166Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": null,
-          "finish": null
-        }
-      }
-    },
-    {
       "id": 3124084,
       "name": "Joey Slye",
       "position": "K",
       "team": "TEN",
-      "boardRank": 281,
-      "espnRank": 281,
+      "boardRank": 275,
+      "espnRank": 275,
       "draftRank": 505.0,
-      "adp": 169.54,
+      "adp": 169.48,
       "positionRank": "K28",
       "auctionValue": 0.0,
-      "percentOwned": 1.13,
+      "percentOwned": 1.12,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
-        "id": "650302",
+        "id": "650386",
         "status": "Active",
-        "date": "2026-11-28T19:19Z",
-        "headline": "The Titans signed Matthew Wright to the practice squad and elevated him to the active roster Saturday in the event that Slye (personal) is...",
+        "date": "2026-11-29T16:37Z",
+        "headline": "Slye (personal) is active for Sunday's game against the Jaguars.",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/3124084/joey-slye",
         "type": null,
@@ -26603,14 +26066,698 @@ window.DRAFT_DATA = {
       }
     },
     {
+      "id": 3925357,
+      "name": "Calvin Ridley",
+      "position": "WR",
+      "team": "TEN",
+      "boardRank": 276,
+      "espnRank": 276,
+      "draftRank": 210.0,
+      "adp": 169.49,
+      "positionRank": "WR88",
+      "auctionValue": 0.0,
+      "percentOwned": 4.42,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/calvin-ridley/",
+        "available": false,
+        "fetchedAt": "2026-10-03T18:00:10.9570616Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/wr?season=2025",
+          "overallRank": 61,
+          "positionRank": "WR27",
+          "average": 61.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 5.0,
+            "total": 45.0,
+            "games": 9,
+            "positionRank": "WR82"
+          },
+          "finish": {
+            "ppg": 0.3,
+            "total": 2.3,
+            "games": 9,
+            "positionRank": "WR177"
+          }
+        }
+      }
+    },
+    {
+      "id": 4819231,
+      "name": "Kaleb Johnson",
+      "position": "RB",
+      "team": "GB",
+      "boardRank": 277,
+      "espnRank": 277,
+      "draftRank": 385.0,
+      "adp": 169.49,
+      "positionRank": "RB66",
+      "auctionValue": 0.0,
+      "percentOwned": 6.88,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "649907",
+        "status": "Active",
+        "date": "2026-11-26T05:32Z",
+        "headline": "Johnson rushed eight times for 13 yards and brought in one of two targets for 19 yards in the Packers' 26-13 loss to the...",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4819231/kaleb-johnson",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/kaleb-johnson/",
+        "available": false,
+        "fetchedAt": "2026-11-06T20:56:16.5901687Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
+          "overallRank": 74,
+          "positionRank": "RB28",
+          "average": 74.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 0.7,
+            "total": 5.9,
+            "games": 8,
+            "positionRank": "RB98"
+          },
+          "finish": {
+            "ppg": 0.5,
+            "total": 5.2,
+            "games": 10,
+            "positionRank": "RB100"
+          }
+        }
+      }
+    },
+    {
+      "id": 11252,
+      "name": "Joe Flacco",
+      "position": "QB",
+      "team": "CIN",
+      "boardRank": 278,
+      "espnRank": 278,
+      "draftRank": 457.0,
+      "adp": 169.49,
+      "positionRank": "QB38",
+      "auctionValue": 0.0,
+      "percentOwned": 0.19,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "648453",
+        "status": "Active",
+        "date": "2026-11-18T15:36Z",
+        "headline": "Flacco took the field for the Bengals' final possession of Sunday's 38-18 win over the Steelers, attempting no passes while handing off to running...",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/11252/joe-flacco",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/joe-flacco/",
+        "available": false,
+        "fetchedAt": "2026-08-02T01:57:39.0878476Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/qb?season=2025",
+          "overallRank": 271,
+          "positionRank": "QB34",
+          "average": 272.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 14.0,
+            "total": 125.7,
+            "games": 9,
+            "positionRank": "QB21"
+          },
+          "finish": {
+            "ppg": 5.7,
+            "total": 51.7,
+            "games": 9,
+            "positionRank": "QB33"
+          }
+        }
+      }
+    },
+    {
+      "id": -16020,
+      "name": "Jets D/ST",
+      "position": "D/ST",
+      "team": "NYJ",
+      "boardRank": 279,
+      "espnRank": 279,
+      "draftRank": 410.0,
+      "adp": 169.5,
+      "positionRank": "D/ST28",
+      "auctionValue": 0.0,
+      "percentOwned": 32.61,
+      "injuryStatus": null,
+      "injuryReport": null,
+      "injuryHistory": null,
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/dst?season=2025",
+          "overallRank": 222,
+          "positionRank": "D/ST16",
+          "average": 222.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 2.2,
+            "total": 18.0,
+            "games": 8,
+            "positionRank": "D/ST29"
+          },
+          "finish": {
+            "ppg": 1.6,
+            "total": 14.0,
+            "games": 9,
+            "positionRank": "D/ST31"
+          }
+        }
+      }
+    },
+    {
+      "id": 4429084,
+      "name": "Anthony Richardson Sr.",
+      "position": "QB",
+      "team": "IND",
+      "boardRank": 280,
+      "espnRank": 280,
+      "draftRank": 480.0,
+      "adp": 169.5,
+      "positionRank": "QB39",
+      "auctionValue": 0.0,
+      "percentOwned": 4.28,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/anthony-richardson/",
+        "available": false,
+        "fetchedAt": "2026-11-21T20:55:34.3778443Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/qb?season=2025",
+          "overallRank": 254,
+          "positionRank": "QB30",
+          "average": 254.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 0.2,
+            "total": 2.2,
+            "games": 9,
+            "positionRank": "QB49"
+          },
+          "finish": {
+            "ppg": 0.0,
+            "total": 0.0,
+            "games": 9,
+            "positionRank": "QB65"
+          }
+        }
+      }
+    },
+    {
+      "id": 3051392,
+      "name": "Ezekiel Elliott",
+      "position": "RB",
+      "team": "FA",
+      "boardRank": 281,
+      "espnRank": 281,
+      "draftRank": 1745.0,
+      "adp": 169.51,
+      "positionRank": "RB67",
+      "auctionValue": 0.0,
+      "percentOwned": 0.12,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/ezekiel-elliott/",
+        "available": false,
+        "fetchedAt": "2026-08-10T15:18:49.0390166Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": null,
+          "finish": null
+        }
+      }
+    },
+    {
+      "id": 4869748,
+      "name": "Zavion Thomas",
+      "position": "WR",
+      "team": "CHI",
+      "boardRank": 282,
+      "espnRank": 282,
+      "draftRank": 1030.0,
+      "adp": 169.52,
+      "positionRank": "WR89",
+      "auctionValue": 0.0,
+      "percentOwned": 0.77,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "649479",
+        "status": "Active",
+        "date": "2026-11-24T01:35Z",
+        "headline": "Thomas brought in two of three targets for 56 yards and added a 30-yard carry during the Bears' 21-13 win over the Saints on...",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4869748/zavion-thomas",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/zavion-thomas/",
+        "available": false,
+        "fetchedAt": "2026-10-04T18:11:46.667146Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": null,
+          "finish": null
+        }
+      }
+    },
+    {
+      "id": 4710855,
+      "name": "Konata Mumpfield",
+      "position": "WR",
+      "team": "LAR",
+      "boardRank": 283,
+      "espnRank": 283,
+      "draftRank": 1134.0,
+      "adp": 169.53,
+      "positionRank": "WR90",
+      "auctionValue": 0.0,
+      "percentOwned": 16.47,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "649908",
+        "status": "Active",
+        "date": "2026-11-26T05:42Z",
+        "headline": "Mumpfield brought in four of five targets for 69 yards in the Rams' 26-13 win over the Packers on Wednesday night.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4710855/konata-mumpfield",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/konata-mumpfield/",
+        "available": false,
+        "fetchedAt": "2026-11-24T02:16:41.9015816Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": {
+            "ppg": 1.2,
+            "total": 9.2,
+            "games": 8,
+            "positionRank": "WR152"
+          },
+          "finish": {
+            "ppg": 1.6,
+            "total": 16.0,
+            "games": 10,
+            "positionRank": "WR129"
+          }
+        }
+      }
+    },
+    {
+      "id": 4682745,
+      "name": "Jaylen Wright",
+      "position": "RB",
+      "team": "MIA",
+      "boardRank": 284,
+      "espnRank": 284,
+      "draftRank": 314.0,
+      "adp": 169.54,
+      "positionRank": "RB68",
+      "auctionValue": 0.0,
+      "percentOwned": 2.41,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "649529",
+        "status": "Active",
+        "date": "2026-11-24T03:12Z",
+        "headline": "Wright carried the ball five times for 10 yards and returned three kickoffs for 79 yards during Miami's loss to the Bills on Sunday.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4682745/jaylen-wright",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/jaylen-wright/",
+        "available": false,
+        "fetchedAt": "2026-09-17T18:18:37.3602006Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
+          "overallRank": 204,
+          "positionRank": "RB63",
+          "average": 204.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 0.4,
+            "total": 3.8,
+            "games": 9,
+            "positionRank": "RB104"
+          },
+          "finish": {
+            "ppg": 4.9,
+            "total": 44.4,
+            "games": 9,
+            "positionRank": "RB57"
+          }
+        }
+      }
+    },
+    {
+      "id": 4429299,
+      "name": "Tahj Brooks",
+      "position": "RB",
+      "team": "CIN",
+      "boardRank": 285,
+      "espnRank": 285,
+      "draftRank": 400.0,
+      "adp": 169.54,
+      "positionRank": "RB69",
+      "auctionValue": 0.0,
+      "percentOwned": 0.16,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/tahj-brooks/",
+        "available": false,
+        "fetchedAt": "2026-11-02T23:08:17.4111613Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
+          "overallRank": 239,
+          "positionRank": "RB70",
+          "average": 239.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 0.2,
+            "total": 1.8,
+            "games": 9,
+            "positionRank": "RB109"
+          },
+          "finish": {
+            "ppg": 0.5,
+            "total": 4.7,
+            "games": 9,
+            "positionRank": "RB102"
+          }
+        }
+      }
+    },
+    {
+      "id": 4429086,
+      "name": "Michael Mayer",
+      "position": "TE",
+      "team": "LV",
+      "boardRank": 286,
+      "espnRank": 286,
+      "draftRank": 421.0,
+      "adp": 169.54,
+      "positionRank": "TE32",
+      "auctionValue": 0.0,
+      "percentOwned": 27.68,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "649278",
+        "status": "Active",
+        "date": "2026-11-23T02:20Z",
+        "headline": "Mayer posted one catch (on four targets) for four yards during Sunday's 38-24 defeat at Denver.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4429086/michael-mayer",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/michael-mayer/",
+        "available": false,
+        "fetchedAt": "2026-09-22T18:08:52.8032636Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/te?season=2025",
+          "overallRank": 324,
+          "positionRank": "TE42",
+          "average": 329.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 4.3,
+            "total": 34.3,
+            "games": 8,
+            "positionRank": "TE36"
+          },
+          "finish": {
+            "ppg": 4.5,
+            "total": 45.1,
+            "games": 10,
+            "positionRank": "TE35"
+          }
+        }
+      }
+    },
+    {
+      "id": -16001,
+      "name": "Falcons D/ST",
+      "position": "D/ST",
+      "team": "ATL",
+      "boardRank": 287,
+      "espnRank": 287,
+      "draftRank": 520.0,
+      "adp": 169.55,
+      "positionRank": "D/ST29",
+      "auctionValue": 0.0,
+      "percentOwned": 1.4,
+      "injuryStatus": null,
+      "injuryReport": null,
+      "injuryHistory": null,
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/dst?season=2025",
+          "overallRank": 280,
+          "positionRank": "D/ST29",
+          "average": 281.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 7.4,
+            "total": 59.0,
+            "games": 8,
+            "positionRank": "D/ST9"
+          },
+          "finish": {
+            "ppg": 6.7,
+            "total": 67.0,
+            "games": 10,
+            "positionRank": "D/ST14"
+          }
+        }
+      }
+    },
+    {
+      "id": 4685397,
+      "name": "Jordan James",
+      "position": "RB",
+      "team": "SF",
+      "boardRank": 288,
+      "espnRank": 288,
+      "draftRank": 356.0,
+      "adp": 169.56,
+      "positionRank": "RB70",
+      "auctionValue": 0.0,
+      "percentOwned": 0.45,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "649528",
+        "status": "Active",
+        "date": "2026-11-24T03:09Z",
+        "headline": "James rushed twice for seven yards during Sunday night's 35-10 win over the Vikings.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4685397/jordan-james",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/jordan-james/",
+        "available": false,
+        "fetchedAt": "2026-09-23T18:25:53.6430237Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
+          "overallRank": 311,
+          "positionRank": "RB85",
+          "average": 312.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 0.0,
+            "total": 0.0,
+            "games": 9,
+            "positionRank": "RB135"
+          },
+          "finish": {
+            "ppg": 0.0,
+            "total": 0.0,
+            "games": 9,
+            "positionRank": "RB146"
+          }
+        }
+      }
+    },
+    {
+      "id": 4431268,
+      "name": "Chimere Dike",
+      "position": "WR",
+      "team": "TEN",
+      "boardRank": 289,
+      "espnRank": 289,
+      "draftRank": 1023.0,
+      "adp": 169.56,
+      "positionRank": "WR91",
+      "auctionValue": 0.0,
+      "percentOwned": 4.91,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/chimere-dike/",
+        "available": false,
+        "fetchedAt": "2026-11-24T02:16:41.9015816Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": {
+            "ppg": 6.0,
+            "total": 54.1,
+            "games": 9,
+            "positionRank": "WR69"
+          },
+          "finish": {
+            "ppg": 8.8,
+            "total": 79.5,
+            "games": 9,
+            "positionRank": "WR35"
+          }
+        }
+      }
+    },
+    {
       "id": 4242392,
       "name": "Brock Wright",
       "position": "TE",
       "team": "DET",
-      "boardRank": 282,
-      "espnRank": 282,
+      "boardRank": 290,
+      "espnRank": 290,
       "draftRank": 1139.0,
-      "adp": 169.54,
+      "adp": 169.56,
       "positionRank": "TE33",
       "auctionValue": 0.0,
       "percentOwned": 0.1,
@@ -26662,194 +26809,17 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4600981,
-      "name": "Pat Bryant",
-      "position": "WR",
-      "team": "DEN",
-      "boardRank": 283,
-      "espnRank": 283,
-      "draftRank": 380.0,
-      "adp": 169.55,
-      "positionRank": "WR89",
-      "auctionValue": 0.0,
-      "percentOwned": 8.24,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "650179",
-        "status": "Active",
-        "date": "2026-11-27T23:39Z",
-        "headline": "Bryant caught four of seven targets for 42 yards in Friday's 27-5 loss to the Steelers.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4600981/pat-bryant",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/pat-bryant/",
-        "available": false,
-        "fetchedAt": "2026-11-09T23:47:52.0706872Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/wr?season=2025",
-          "overallRank": 264,
-          "positionRank": "WR82",
-          "average": 264.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 2.8,
-            "total": 25.6,
-            "games": 9,
-            "positionRank": "WR114"
-          },
-          "finish": {
-            "ppg": 5.9,
-            "total": 53.2,
-            "games": 9,
-            "positionRank": "WR62"
-          }
-        }
-      }
-    },
-    {
-      "id": 4682745,
-      "name": "Jaylen Wright",
-      "position": "RB",
-      "team": "MIA",
-      "boardRank": 284,
-      "espnRank": 284,
-      "draftRank": 314.0,
-      "adp": 169.56,
-      "positionRank": "RB68",
-      "auctionValue": 0.0,
-      "percentOwned": 2.42,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649529",
-        "status": "Active",
-        "date": "2026-11-24T03:12Z",
-        "headline": "Wright carried the ball five times for 10 yards and returned three kickoffs for 79 yards during Miami's loss to the Bills on Sunday.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4682745/jaylen-wright",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/jaylen-wright/",
-        "available": false,
-        "fetchedAt": "2026-09-17T18:18:37.3602006Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
-          "overallRank": 204,
-          "positionRank": "RB63",
-          "average": 204.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 0.4,
-            "total": 3.8,
-            "games": 9,
-            "positionRank": "RB104"
-          },
-          "finish": {
-            "ppg": 4.9,
-            "total": 44.4,
-            "games": 9,
-            "positionRank": "RB57"
-          }
-        }
-      }
-    },
-    {
-      "id": 11252,
-      "name": "Joe Flacco",
-      "position": "QB",
-      "team": "CIN",
-      "boardRank": 285,
-      "espnRank": 285,
-      "draftRank": 457.0,
-      "adp": 169.56,
-      "positionRank": "QB39",
-      "auctionValue": 0.0,
-      "percentOwned": 0.19,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "648453",
-        "status": "Active",
-        "date": "2026-11-18T15:36Z",
-        "headline": "Flacco took the field for the Bengals' final possession of Sunday's 38-18 win over the Steelers, attempting no passes while handing off to running...",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/11252/joe-flacco",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/joe-flacco/",
-        "available": false,
-        "fetchedAt": "2026-08-02T01:57:39.0878476Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/qb?season=2025",
-          "overallRank": 271,
-          "positionRank": "QB34",
-          "average": 272.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 14.0,
-            "total": 125.7,
-            "games": 9,
-            "positionRank": "QB21"
-          },
-          "finish": {
-            "ppg": 5.7,
-            "total": 51.7,
-            "games": 9,
-            "positionRank": "QB33"
-          }
-        }
-      }
-    },
-    {
       "id": 4715355,
       "name": "Darius Cooper",
       "position": "WR",
       "team": "PHI",
-      "boardRank": 286,
-      "espnRank": 286,
+      "boardRank": 291,
+      "espnRank": 291,
       "draftRank": 1250.0,
-      "adp": 169.56,
-      "positionRank": "WR90",
+      "adp": 169.57,
+      "positionRank": "WR92",
       "auctionValue": 0.0,
-      "percentOwned": 5.77,
+      "percentOwned": 5.78,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "650062",
@@ -26886,11 +26856,11 @@ window.DRAFT_DATA = {
       "name": "Jacob Saylors",
       "position": "RB",
       "team": "DET",
-      "boardRank": 287,
-      "espnRank": 287,
+      "boardRank": 292,
+      "espnRank": 292,
       "draftRank": 348.0,
-      "adp": 169.57,
-      "positionRank": "RB69",
+      "adp": 169.58,
+      "positionRank": "RB71",
       "auctionValue": 0.0,
       "percentOwned": 0.34,
       "injuryStatus": "ACTIVE",
@@ -26935,17 +26905,76 @@ window.DRAFT_DATA = {
       }
     },
     {
+      "id": 3127310,
+      "name": "Drew Sample",
+      "position": "TE",
+      "team": "CIN",
+      "boardRank": 293,
+      "espnRank": 293,
+      "draftRank": 475.0,
+      "adp": 169.58,
+      "positionRank": "TE34",
+      "auctionValue": 0.0,
+      "percentOwned": 0.2,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "649651",
+        "status": "Active",
+        "date": "2026-11-25T01:20Z",
+        "headline": "Sample caught his lone target for nine yards during the Bengals' 22-20 loss to the Commanders on Monday.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/3127310/drew-sample",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/drew-sample/",
+        "available": false,
+        "fetchedAt": "2026-10-30T19:27:24.8880994Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/te?season=2025",
+          "overallRank": 411,
+          "positionRank": "TE75",
+          "average": 573.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 1.5,
+            "total": 13.4,
+            "games": 9,
+            "positionRank": "TE72"
+          },
+          "finish": {
+            "ppg": 2.1,
+            "total": 18.5,
+            "games": 9,
+            "positionRank": "TE62"
+          }
+        }
+      }
+    },
+    {
       "id": -16029,
       "name": "Panthers D/ST",
       "position": "D/ST",
       "team": "CAR",
-      "boardRank": 288,
-      "espnRank": 288,
+      "boardRank": 294,
+      "espnRank": 294,
       "draftRank": 515.0,
-      "adp": 169.57,
-      "positionRank": "D/ST29",
+      "adp": 169.58,
+      "positionRank": "D/ST30",
       "auctionValue": 0.0,
-      "percentOwned": 14.8,
+      "percentOwned": 14.25,
       "injuryStatus": null,
       "injuryReport": null,
       "injuryHistory": null,
@@ -26975,55 +27004,15 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": -16001,
-      "name": "Falcons D/ST",
-      "position": "D/ST",
-      "team": "ATL",
-      "boardRank": 289,
-      "espnRank": 289,
-      "draftRank": 520.0,
-      "adp": 169.58,
-      "positionRank": "D/ST30",
-      "auctionValue": 0.0,
-      "percentOwned": 1.41,
-      "injuryStatus": null,
-      "injuryReport": null,
-      "injuryHistory": null,
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/dst?season=2025",
-          "overallRank": 280,
-          "positionRank": "D/ST29",
-          "average": 281.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 7.4,
-            "total": 59.0,
-            "games": 8,
-            "positionRank": "D/ST9"
-          },
-          "finish": {
-            "ppg": 6.7,
-            "total": 67.0,
-            "games": 10,
-            "positionRank": "D/ST14"
-          }
-        }
-      }
-    },
-    {
       "id": 4240472,
       "name": "Noah Gray",
       "position": "TE",
       "team": "KC",
-      "boardRank": 290,
-      "espnRank": 290,
+      "boardRank": 295,
+      "espnRank": 295,
       "draftRank": 470.0,
       "adp": 169.59,
-      "positionRank": "TE34",
+      "positionRank": "TE35",
       "auctionValue": 0.0,
       "percentOwned": 0.24,
       "injuryStatus": "ACTIVE",
@@ -27074,68 +27063,15 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4710855,
-      "name": "Konata Mumpfield",
-      "position": "WR",
-      "team": "LAR",
-      "boardRank": 291,
-      "espnRank": 291,
-      "draftRank": 1134.0,
-      "adp": 169.59,
-      "positionRank": "WR91",
-      "auctionValue": 0.0,
-      "percentOwned": 16.46,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649908",
-        "status": "Active",
-        "date": "2026-11-26T05:42Z",
-        "headline": "Mumpfield brought in four of five targets for 69 yards in the Rams' 26-13 win over the Packers on Wednesday night.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4710855/konata-mumpfield",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/konata-mumpfield/",
-        "available": false,
-        "fetchedAt": "2026-11-24T02:16:41.9015816Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": {
-            "ppg": 1.2,
-            "total": 9.2,
-            "games": 8,
-            "positionRank": "WR152"
-          },
-          "finish": {
-            "ppg": 1.6,
-            "total": 16.0,
-            "games": 10,
-            "positionRank": "WR129"
-          }
-        }
-      }
-    },
-    {
       "id": 2573401,
       "name": "Tyler Higbee",
       "position": "TE",
       "team": "LAR",
-      "boardRank": 292,
-      "espnRank": 292,
+      "boardRank": 296,
+      "espnRank": 296,
       "draftRank": 472.0,
-      "adp": 169.6,
-      "positionRank": "TE35",
+      "adp": 169.59,
+      "positionRank": "TE36",
       "auctionValue": 0.0,
       "percentOwned": 9.57,
       "injuryStatus": "QUESTIONABLE",
@@ -27190,13 +27126,13 @@ window.DRAFT_DATA = {
       "name": "Ryan Fitzgerald",
       "position": "K",
       "team": "CAR",
-      "boardRank": 293,
-      "espnRank": 293,
+      "boardRank": 297,
+      "espnRank": 297,
       "draftRank": 504.0,
-      "adp": 169.61,
+      "adp": 169.59,
       "positionRank": "K29",
       "auctionValue": 0.0,
-      "percentOwned": 5.68,
+      "percentOwned": 5.63,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "649429",
@@ -27245,25 +27181,25 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4869748,
-      "name": "Zavion Thomas",
-      "position": "WR",
+      "id": 4685504,
+      "name": "Sam Roush",
+      "position": "TE",
       "team": "CHI",
-      "boardRank": 294,
-      "espnRank": 294,
-      "draftRank": 1030.0,
-      "adp": 169.62,
-      "positionRank": "WR92",
+      "boardRank": 298,
+      "espnRank": 298,
+      "draftRank": 1242.0,
+      "adp": 169.59,
+      "positionRank": "TE37",
       "auctionValue": 0.0,
-      "percentOwned": 0.77,
+      "percentOwned": 0.1,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
-        "id": "649479",
+        "id": "650111",
         "status": "Active",
-        "date": "2026-11-24T01:35Z",
-        "headline": "Thomas brought in two of three targets for 56 yards and added a 30-yard carry during the Bears' 21-13 win over the Saints on...",
+        "date": "2026-11-27T19:32Z",
+        "headline": "Roush is likely to work as Chicago's top tight end for the next few weeks, as Courtney Cronin and Adam Schefter of ESPN report...",
         "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4869748/zavion-thomas",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4685504/sam-roush",
         "type": null,
         "location": null,
         "detail": null,
@@ -27272,9 +27208,9 @@ window.DRAFT_DATA = {
       },
       "injuryHistory": {
         "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/zavion-thomas/",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/sam-roush/",
         "available": false,
-        "fetchedAt": "2026-10-04T18:11:46.667146Z",
+        "fetchedAt": "2026-10-24T17:28:49.1747046Z",
         "error": "History not fetched",
         "items": []
       },
@@ -27288,225 +27224,25 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4429299,
-      "name": "Tahj Brooks",
-      "position": "RB",
-      "team": "CIN",
-      "boardRank": 295,
-      "espnRank": 295,
-      "draftRank": 400.0,
-      "adp": 169.63,
-      "positionRank": "RB70",
-      "auctionValue": 0.0,
-      "percentOwned": 0.16,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": null,
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/tahj-brooks/",
-        "available": false,
-        "fetchedAt": "2026-11-02T23:08:17.4111613Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
-          "overallRank": 239,
-          "positionRank": "RB70",
-          "average": 239.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 0.2,
-            "total": 1.8,
-            "games": 9,
-            "positionRank": "RB109"
-          },
-          "finish": {
-            "ppg": 0.5,
-            "total": 4.7,
-            "games": 9,
-            "positionRank": "RB102"
-          }
-        }
-      }
-    },
-    {
-      "id": 3128720,
-      "name": "Nick Chubb",
-      "position": "RB",
-      "team": "FA",
-      "boardRank": 296,
-      "espnRank": 296,
-      "draftRank": 1731.0,
-      "adp": 169.63,
-      "positionRank": "RB71",
-      "auctionValue": 0.0,
-      "percentOwned": 0.1,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": null,
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/nick-chubb/",
-        "available": false,
-        "fetchedAt": "2026-08-02T01:57:39.0878476Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
-          "overallRank": 112,
-          "positionRank": "RB40",
-          "average": 112.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 7.9,
-            "total": 62.9,
-            "games": 8,
-            "positionRank": "RB40"
-          },
-          "finish": {
-            "ppg": 2.9,
-            "total": 28.8,
-            "games": 10,
-            "positionRank": "RB70"
-          }
-        }
-      }
-    },
-    {
-      "id": 3149687,
-      "name": "Chris Brooks",
-      "position": "RB",
-      "team": "GB",
-      "boardRank": 297,
-      "espnRank": 297,
-      "draftRank": 324.0,
-      "adp": 169.64,
-      "positionRank": "RB72",
-      "auctionValue": 0.0,
-      "percentOwned": 1.52,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649912",
-        "status": "Active",
-        "date": "2026-11-26T15:44Z",
-        "headline": "Brooks rushed once for four yards and caught four of five targets for 22 yards in Wednesday's Thanksgiving Eve loss to the Rams.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/3149687/chris-brooks",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/chris-brooks/",
-        "available": false,
-        "fetchedAt": "2026-11-09T23:47:52.0706872Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": {
-            "ppg": 1.6,
-            "total": 12.6,
-            "games": 8,
-            "positionRank": "RB81"
-          },
-          "finish": {
-            "ppg": 2.4,
-            "total": 24.5,
-            "games": 10,
-            "positionRank": "RB73"
-          }
-        }
-      }
-    },
-    {
-      "id": 4382466,
-      "name": "Jalen Nailor",
+      "id": 4600981,
+      "name": "Pat Bryant",
       "position": "WR",
-      "team": "LV",
-      "boardRank": 298,
-      "espnRank": 298,
-      "draftRank": 220.0,
-      "adp": 169.65,
-      "positionRank": "WR93",
-      "auctionValue": 0.0,
-      "percentOwned": 2.75,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649308",
-        "status": "Active",
-        "date": "2026-11-23T04:25Z",
-        "headline": "Nailor caught one of five targets for 16 yards during Sunday's 38-24 loss to the Broncos.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4382466/jalen-nailor",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/jalen-nailor/",
-        "available": false,
-        "fetchedAt": "2026-09-17T18:18:37.3602006Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": {
-            "ppg": 5.2,
-            "total": 41.3,
-            "games": 8,
-            "positionRank": "WR80"
-          },
-          "finish": {
-            "ppg": 6.2,
-            "total": 62.0,
-            "games": 10,
-            "positionRank": "WR58"
-          }
-        }
-      }
-    },
-    {
-      "id": 4685397,
-      "name": "Jordan James",
-      "position": "RB",
-      "team": "SF",
+      "team": "DEN",
       "boardRank": 299,
       "espnRank": 299,
-      "draftRank": 356.0,
-      "adp": 169.65,
-      "positionRank": "RB73",
+      "draftRank": 380.0,
+      "adp": 169.61,
+      "positionRank": "WR93",
       "auctionValue": 0.0,
-      "percentOwned": 0.45,
+      "percentOwned": 8.24,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
-        "id": "649528",
+        "id": "650179",
         "status": "Active",
-        "date": "2026-11-24T03:09Z",
-        "headline": "James rushed twice for seven yards during Sunday night's 35-10 win over the Vikings.",
+        "date": "2026-11-27T23:39Z",
+        "headline": "Bryant caught four of seven targets for 42 yards in Friday's 27-5 loss to the Steelers.",
         "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4685397/jordan-james",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4600981/pat-bryant",
         "type": null,
         "location": null,
         "detail": null,
@@ -27515,174 +27251,9 @@ window.DRAFT_DATA = {
       },
       "injuryHistory": {
         "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/jordan-james/",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/pat-bryant/",
         "available": false,
-        "fetchedAt": "2026-09-23T18:25:53.6430237Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
-          "overallRank": 311,
-          "positionRank": "RB85",
-          "average": 312.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 0.0,
-            "total": 0.0,
-            "games": 9,
-            "positionRank": "RB135"
-          },
-          "finish": {
-            "ppg": 0.0,
-            "total": 0.0,
-            "games": 9,
-            "positionRank": "RB146"
-          }
-        }
-      }
-    },
-    {
-      "id": 4040761,
-      "name": "Devin Singletary",
-      "position": "RB",
-      "team": "NYG",
-      "boardRank": 300,
-      "espnRank": 300,
-      "draftRank": 1334.0,
-      "adp": 169.65,
-      "positionRank": "RB74",
-      "auctionValue": 0.0,
-      "percentOwned": 10.85,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649516",
-        "status": "Active",
-        "date": "2026-11-24T02:48Z",
-        "headline": "Singletary finished with one carry for five yards and one catch for five yards in Sunday's 23-18 win over the Jaguars.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4040761/devin-singletary",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/devin-singletary/",
-        "available": false,
-        "fetchedAt": "2026-10-24T17:28:49.1747046Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
-          "overallRank": 277,
-          "positionRank": "RB80",
-          "average": 278.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 2.4,
-            "total": 21.3,
-            "games": 9,
-            "positionRank": "RB74"
-          },
-          "finish": {
-            "ppg": 10.5,
-            "total": 94.6,
-            "games": 9,
-            "positionRank": "RB26"
-          }
-        }
-      }
-    },
-    {
-      "id": 10621,
-      "name": "Nick Folk",
-      "position": "K",
-      "team": "FA",
-      "boardRank": 301,
-      "espnRank": 301,
-      "draftRank": 369.0,
-      "adp": 169.66,
-      "positionRank": "K30",
-      "auctionValue": 0.0,
-      "percentOwned": 1.67,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": null,
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/nick-folk/",
-        "available": false,
-        "fetchedAt": "2026-09-15T18:15:50.045384Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/k?season=2025",
-          "overallRank": 410,
-          "positionRank": "K28",
-          "average": 567.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 9.4,
-            "total": 75.0,
-            "games": 8,
-            "positionRank": "K9"
-          },
-          "finish": {
-            "ppg": 5.7,
-            "total": 51.0,
-            "games": 9,
-            "positionRank": "K27"
-          }
-        }
-      }
-    },
-    {
-      "id": 4603186,
-      "name": "Jack Bech",
-      "position": "WR",
-      "team": "LV",
-      "boardRank": 302,
-      "espnRank": 302,
-      "draftRank": 395.0,
-      "adp": 169.66,
-      "positionRank": "WR94",
-      "auctionValue": 0.0,
-      "percentOwned": 8.61,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649257",
-        "status": "Active",
-        "date": "2026-11-23T01:31Z",
-        "headline": "Bech caught eight of nine targets for 88 yards and a touchdown during Sunday's 38-24 loss to the Broncos.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4603186/jack-bech",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/jack-bech/",
-        "available": false,
-        "fetchedAt": "2026-11-24T02:16:41.9015816Z",
+        "fetchedAt": "2026-11-09T23:47:52.0706872Z",
         "error": "History not fetched",
         "items": []
       },
@@ -27691,152 +27262,22 @@ window.DRAFT_DATA = {
         "adp": {
           "source": "FantasyData historical 2025 PPR ADP",
           "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/wr?season=2025",
-          "overallRank": 236,
-          "positionRank": "WR74",
-          "average": 236.0
+          "overallRank": 264,
+          "positionRank": "WR82",
+          "average": 264.0
         },
         "splits": {
           "start": {
-            "ppg": 1.8,
-            "total": 14.3,
-            "games": 8,
-            "positionRank": "WR136"
-          },
-          "finish": {
             "ppg": 2.8,
-            "total": 28.1,
-            "games": 10,
-            "positionRank": "WR106"
-          }
-        }
-      }
-    },
-    {
-      "id": 4912218,
-      "name": "Cyrus Allen",
-      "position": "WR",
-      "team": "KC",
-      "boardRank": 303,
-      "espnRank": 303,
-      "draftRank": 423.0,
-      "adp": 169.66,
-      "positionRank": "WR95",
-      "auctionValue": 0.0,
-      "percentOwned": 0.72,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "650161",
-        "status": "Active",
-        "date": "2026-11-27T22:41Z",
-        "headline": "Allen caught his lone target for 19 yards during the Chiefs' 13-10 loss to the Bills on Thursday.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4912218/cyrus-allen",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/cyrus-allen/",
-        "available": false,
-        "fetchedAt": "2026-11-07T19:28:42.6599303Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": null,
-          "finish": null
-        }
-      }
-    },
-    {
-      "id": -16011,
-      "name": "Colts D/ST",
-      "position": "D/ST",
-      "team": "IND",
-      "boardRank": 304,
-      "espnRank": 304,
-      "draftRank": 427.0,
-      "adp": 169.66,
-      "positionRank": "D/ST31",
-      "auctionValue": 0.0,
-      "percentOwned": 8.53,
-      "injuryStatus": null,
-      "injuryReport": null,
-      "injuryHistory": null,
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/dst?season=2025",
-          "overallRank": 269,
-          "positionRank": "D/ST26",
-          "average": 270.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 7.3,
-            "total": 66.0,
+            "total": 25.6,
             "games": 9,
-            "positionRank": "D/ST10"
+            "positionRank": "WR114"
           },
           "finish": {
-            "ppg": 2.4,
-            "total": 22.0,
+            "ppg": 5.9,
+            "total": 53.2,
             "games": 9,
-            "positionRank": "D/ST30"
-          }
-        }
-      }
-    },
-    {
-      "id": 4432762,
-      "name": "Shedeur Sanders",
-      "position": "QB",
-      "team": "CLE",
-      "boardRank": 305,
-      "espnRank": 305,
-      "draftRank": 430.0,
-      "adp": 169.66,
-      "positionRank": "QB40",
-      "auctionValue": 0.0,
-      "percentOwned": 1.15,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": null,
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/shedeur-sanders/",
-        "available": false,
-        "fetchedAt": "2026-08-02T01:57:39.0878476Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/qb?season=2025",
-          "overallRank": 256,
-          "positionRank": "QB31",
-          "average": 256.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 0.0,
-            "total": 0.0,
-            "games": 8,
-            "positionRank": "QB80"
-          },
-          "finish": {
-            "ppg": 9.4,
-            "total": 84.9,
-            "games": 9,
-            "positionRank": "QB27"
+            "positionRank": "WR62"
           }
         }
       }
@@ -27846,11 +27287,11 @@ window.DRAFT_DATA = {
       "name": "Savion Williams",
       "position": "WR",
       "team": "GB",
-      "boardRank": 306,
-      "espnRank": 306,
+      "boardRank": 300,
+      "espnRank": 300,
       "draftRank": 1015.0,
-      "adp": 169.66,
-      "positionRank": "WR96",
+      "adp": 169.63,
+      "positionRank": "WR94",
       "auctionValue": 0.0,
       "percentOwned": 0.74,
       "injuryStatus": "ACTIVE",
@@ -27895,25 +27336,25 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4431268,
-      "name": "Chimere Dike",
+      "id": 5092508,
+      "name": "Colbie Young",
       "position": "WR",
-      "team": "TEN",
-      "boardRank": 307,
-      "espnRank": 307,
-      "draftRank": 1023.0,
-      "adp": 169.66,
-      "positionRank": "WR97",
+      "team": "CIN",
+      "boardRank": 301,
+      "espnRank": 301,
+      "draftRank": 1066.0,
+      "adp": 169.63,
+      "positionRank": "WR95",
       "auctionValue": 0.0,
-      "percentOwned": 4.89,
+      "percentOwned": 0.08,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
-        "id": "649276",
+        "id": "649652",
         "status": "Active",
-        "date": "2026-11-23T02:13Z",
-        "headline": "Dike caught six of seven targets for 69 yards during Sunday's 51-30 loss to the Cowboys.",
+        "date": "2026-11-25T01:21Z",
+        "headline": "Young caught one of two targets for a four-yard touchdown during Monday night's 22-20 loss to the Commanders.",
         "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4431268/chimere-dike",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/5092508/colbie-young",
         "type": null,
         "location": null,
         "detail": null,
@@ -27922,50 +27363,9 @@ window.DRAFT_DATA = {
       },
       "injuryHistory": {
         "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/chimere-dike/",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/colbie-young/",
         "available": false,
-        "fetchedAt": "2026-11-24T02:16:41.9015816Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": {
-            "ppg": 6.0,
-            "total": 54.1,
-            "games": 9,
-            "positionRank": "WR69"
-          },
-          "finish": {
-            "ppg": 8.8,
-            "total": 79.5,
-            "games": 9,
-            "positionRank": "WR35"
-          }
-        }
-      }
-    },
-    {
-      "id": 5160110,
-      "name": "Jahdae Walker",
-      "position": "WR",
-      "team": "CHI",
-      "boardRank": 308,
-      "espnRank": 308,
-      "draftRank": 1243.0,
-      "adp": 169.66,
-      "positionRank": "WR98",
-      "auctionValue": 0.0,
-      "percentOwned": 0.09,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": null,
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/jahdae-walker/",
-        "available": false,
-        "fetchedAt": "2026-10-27T19:27:58.8848092Z",
+        "fetchedAt": "2026-10-21T18:42:51.2042777Z",
         "error": "History not fetched",
         "items": []
       },
@@ -27979,186 +27379,15 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4431466,
-      "name": "Jordan Watkins",
-      "position": "WR",
-      "team": "SF",
-      "boardRank": 309,
-      "espnRank": 309,
-      "draftRank": 1409.0,
-      "adp": 169.66,
-      "positionRank": "WR99",
-      "auctionValue": 0.0,
-      "percentOwned": 0.95,
-      "injuryStatus": "OUT",
-      "injuryReport": {
-        "id": "650165",
-        "status": "Out",
-        "date": "2026-11-27T23:00Z",
-        "headline": "Watkins (groin) has been ruled out for Sunday's game against the Seahawks.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4431466/jordan-watkins",
-        "type": "Groin",
-        "location": "Groin",
-        "detail": "Not Specified",
-        "side": "Not Specified",
-        "returnDate": "2026-12-06"
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/jordan-watkins/",
-        "available": false,
-        "fetchedAt": "2026-09-19T17:18:38.1308938Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": {
-            "ppg": 0.5,
-            "total": 4.6,
-            "games": 9,
-            "positionRank": "WR169"
-          },
-          "finish": {
-            "ppg": 0.3,
-            "total": 2.9,
-            "games": 9,
-            "positionRank": "WR175"
-          }
-        }
-      }
-    },
-    {
-      "id": 3127310,
-      "name": "Drew Sample",
-      "position": "TE",
-      "team": "CIN",
-      "boardRank": 310,
-      "espnRank": 310,
-      "draftRank": 475.0,
-      "adp": 169.67,
-      "positionRank": "TE36",
-      "auctionValue": 0.0,
-      "percentOwned": 0.21,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649651",
-        "status": "Active",
-        "date": "2026-11-25T01:20Z",
-        "headline": "Sample caught his lone target for nine yards during the Bengals' 22-20 loss to the Commanders on Monday.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/3127310/drew-sample",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/drew-sample/",
-        "available": false,
-        "fetchedAt": "2026-10-30T19:27:24.8880994Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/te?season=2025",
-          "overallRank": 411,
-          "positionRank": "TE75",
-          "average": 573.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 1.5,
-            "total": 13.4,
-            "games": 9,
-            "positionRank": "TE72"
-          },
-          "finish": {
-            "ppg": 2.1,
-            "total": 18.5,
-            "games": 9,
-            "positionRank": "TE62"
-          }
-        }
-      }
-    },
-    {
-      "id": 4372096,
-      "name": "Luke Schoonmaker",
-      "position": "TE",
-      "team": "DAL",
-      "boardRank": 311,
-      "espnRank": 311,
-      "draftRank": 1078.0,
-      "adp": 169.67,
-      "positionRank": "TE37",
-      "auctionValue": 0.0,
-      "percentOwned": 0.11,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "650285",
-        "status": "Active",
-        "date": "2026-11-28T05:17Z",
-        "headline": "Schoonmaker wasn't targeted in Thursday's loss to the Eagles.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4372096/luke-schoonmaker",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/luke-schoonmaker/",
-        "available": false,
-        "fetchedAt": "2026-08-02T01:57:39.0878476Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/te?season=2025",
-          "overallRank": 363,
-          "positionRank": "TE57",
-          "average": 419.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 1.6,
-            "total": 14.3,
-            "games": 9,
-            "positionRank": "TE69"
-          },
-          "finish": {
-            "ppg": 1.7,
-            "total": 15.3,
-            "games": 9,
-            "positionRank": "TE69"
-          }
-        }
-      }
-    },
-    {
       "id": 4383396,
       "name": "Hunter Luepke",
       "position": "RB",
       "team": "DAL",
-      "boardRank": 312,
-      "espnRank": 312,
+      "boardRank": 302,
+      "espnRank": 302,
       "draftRank": 1096.0,
-      "adp": 169.67,
-      "positionRank": "RB75",
+      "adp": 169.63,
+      "positionRank": "RB72",
       "auctionValue": 0.0,
       "percentOwned": 0.12,
       "injuryStatus": "ACTIVE",
@@ -28191,186 +27420,25 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4685504,
-      "name": "Sam Roush",
-      "position": "TE",
-      "team": "CHI",
-      "boardRank": 313,
-      "espnRank": 313,
-      "draftRank": 1242.0,
-      "adp": 169.67,
-      "positionRank": "TE38",
-      "auctionValue": 0.0,
-      "percentOwned": 0.1,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "650111",
-        "status": "Active",
-        "date": "2026-11-27T19:32Z",
-        "headline": "Roush is likely to work as Chicago's top tight end for the next few weeks, as Courtney Cronin and Adam Schefter of ESPN report...",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4685504/sam-roush",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/sam-roush/",
-        "available": false,
-        "fetchedAt": "2026-10-24T17:28:49.1747046Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": null,
-          "finish": null
-        }
-      }
-    },
-    {
-      "id": 4431545,
-      "name": "Will Shipley",
-      "position": "RB",
-      "team": "PHI",
-      "boardRank": 314,
-      "espnRank": 314,
-      "draftRank": 357.0,
-      "adp": 169.68,
-      "positionRank": "RB76",
-      "auctionValue": 0.0,
-      "percentOwned": 2.93,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "650043",
-        "status": "Active",
-        "date": "2026-11-27T01:52Z",
-        "headline": "Shipley carried the ball 10 times for 46 yards and failed to catch his only target in Thursday's 39-38 win over the Cowboys.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4431545/will-shipley",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/will-shipley/",
-        "available": false,
-        "fetchedAt": "2026-11-25T23:40:15.6577212Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
-          "overallRank": 186,
-          "positionRank": "RB58",
-          "average": 186.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 0.7,
-            "total": 5.9,
-            "games": 8,
-            "positionRank": "RB99"
-          },
-          "finish": {
-            "ppg": 1.3,
-            "total": 11.6,
-            "games": 9,
-            "positionRank": "RB88"
-          }
-        }
-      }
-    },
-    {
-      "id": 3924327,
-      "name": "Drew Lock",
-      "position": "QB",
-      "team": "SEA",
-      "boardRank": 315,
-      "espnRank": 315,
-      "draftRank": 1268.0,
-      "adp": 169.68,
-      "positionRank": "QB41",
-      "auctionValue": 0.0,
-      "percentOwned": 7.03,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "650164",
-        "status": "Active",
-        "date": "2026-11-27T22:57Z",
-        "headline": "Lock (elbow) does not carry an injury designation into Sunday's game against the 49ers.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/3924327/drew-lock",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/drew-lock/",
-        "available": false,
-        "fetchedAt": "2026-10-30T19:27:24.8880994Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/qb?season=2025",
-          "overallRank": 379,
-          "positionRank": "QB62",
-          "average": 466.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 0.1,
-            "total": 0.5,
-            "games": 8,
-            "positionRank": "QB54"
-          },
-          "finish": {
-            "ppg": -0.0,
-            "total": -0.4,
-            "games": 10,
-            "positionRank": "QB98"
-          }
-        }
-      }
-    },
-    {
-      "id": 4430656,
-      "name": "Myles Price",
+      "id": 4382466,
+      "name": "Jalen Nailor",
       "position": "WR",
-      "team": "MIN",
-      "boardRank": 316,
-      "espnRank": 316,
-      "draftRank": 1323.0,
-      "adp": 169.68,
-      "positionRank": "WR100",
+      "team": "LV",
+      "boardRank": 303,
+      "espnRank": 303,
+      "draftRank": 220.0,
+      "adp": 169.64,
+      "positionRank": "WR96",
       "auctionValue": 0.0,
-      "percentOwned": 2.05,
+      "percentOwned": 2.74,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
-        "id": "650147",
+        "id": "649308",
         "status": "Active",
-        "date": "2026-11-27T22:01Z",
-        "headline": "Price (knee/groin) doesn't have an injury designation for Sunday's game against the Falcons, Emily Leiker of the Minnesota Star Tribune reports.",
+        "date": "2026-11-23T04:25Z",
+        "headline": "Nailor caught one of five targets for 16 yards during Sunday's 38-24 loss to the Broncos.",
         "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4430656/myles-price",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4382466/jalen-nailor",
         "type": null,
         "location": null,
         "detail": null,
@@ -28379,156 +27447,7 @@ window.DRAFT_DATA = {
       },
       "injuryHistory": {
         "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/myles-price/",
-        "available": false,
-        "fetchedAt": "2026-10-27T19:27:58.8848092Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": null,
-          "finish": null
-        }
-      }
-    },
-    {
-      "id": 4372066,
-      "name": "Jake Moody",
-      "position": "K",
-      "team": "ATL",
-      "boardRank": 317,
-      "espnRank": 317,
-      "draftRank": 2112.0,
-      "adp": 169.68,
-      "positionRank": "K31",
-      "auctionValue": 0.0,
-      "percentOwned": 0.14,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "648291",
-        "status": "Active",
-        "date": "2026-11-17T03:56Z",
-        "headline": "Moody went 2-for-2 on field-goal attempts and made his only PAT during Sunday's 35-13 loss to the Chiefs.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4372066/jake-moody",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/jake-moody/",
-        "available": false,
-        "fetchedAt": "2026-11-04T21:20:46.1032343Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/k?season=2025",
-          "overallRank": 246,
-          "positionRank": "K19",
-          "average": 246.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 6.4,
-            "total": 32.0,
-            "games": 5,
-            "positionRank": "K29"
-          },
-          "finish": {
-            "ppg": 5.0,
-            "total": 45.0,
-            "games": 9,
-            "positionRank": "K30"
-          }
-        }
-      }
-    },
-    {
-      "id": 4596334,
-      "name": "Keaton Mitchell",
-      "position": "RB",
-      "team": "LAC",
-      "boardRank": 318,
-      "espnRank": 318,
-      "draftRank": 190.0,
-      "adp": 169.69,
-      "positionRank": "RB77",
-      "auctionValue": 0.0,
-      "percentOwned": 7.81,
-      "injuryStatus": "OUT",
-      "injuryReport": {
-        "id": "650152",
-        "status": "Out",
-        "date": "2026-11-27T22:20Z",
-        "headline": "Mitchell (knee) has been ruled out for Sunday's game against the Patriots.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4596334/keaton-mitchell",
-        "type": "Knee",
-        "location": "Leg",
-        "detail": "Not Specified",
-        "side": "Not Specified",
-        "returnDate": "2026-12-06"
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/keaton-mitchell/",
-        "available": false,
-        "fetchedAt": "2026-09-28T20:35:39.2521371Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
-          "overallRank": 221,
-          "positionRank": "RB66",
-          "average": 221.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 1.2,
-            "total": 9.4,
-            "games": 8,
-            "positionRank": "RB86"
-          },
-          "finish": {
-            "ppg": 4.9,
-            "total": 48.8,
-            "games": 10,
-            "positionRank": "RB55"
-          }
-        }
-      }
-    },
-    {
-      "id": 4240603,
-      "name": "Malik Davis",
-      "position": "RB",
-      "team": "DAL",
-      "boardRank": 319,
-      "espnRank": 319,
-      "draftRank": 329.0,
-      "adp": 169.69,
-      "positionRank": "RB78",
-      "auctionValue": 0.0,
-      "percentOwned": 0.41,
-      "injuryStatus": "INJURY_RESERVE",
-      "injuryReport": null,
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/malik-davis/",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/jalen-nailor/",
         "available": false,
         "fetchedAt": "2026-09-17T18:18:37.3602006Z",
         "error": "History not fetched",
@@ -28539,75 +27458,16 @@ window.DRAFT_DATA = {
         "adp": null,
         "splits": {
           "start": {
-            "ppg": 0.2,
-            "total": 0.6,
-            "games": 3,
-            "positionRank": "RB113"
-          },
-          "finish": {
-            "ppg": 4.5,
-            "total": 40.3,
-            "games": 9,
-            "positionRank": "RB60"
-          }
-        }
-      }
-    },
-    {
-      "id": 4040655,
-      "name": "Darnell Mooney",
-      "position": "WR",
-      "team": "NYG",
-      "boardRank": 320,
-      "espnRank": 320,
-      "draftRank": 409.0,
-      "adp": 169.69,
-      "positionRank": "WR101",
-      "auctionValue": 0.0,
-      "percentOwned": 0.64,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649507",
-        "status": "Active",
-        "date": "2026-11-24T02:30Z",
-        "headline": "Mooney did not catch any of his five targets during Sunday's 23-18 win versus the Jaguars.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4040655/darnell-mooney",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/darnell-mooney/",
-        "available": false,
-        "fetchedAt": "2026-11-03T21:03:43.3792318Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/wr?season=2025",
-          "overallRank": 133,
-          "positionRank": "WR51",
-          "average": 133.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 3.7,
-            "total": 29.3,
+            "ppg": 5.2,
+            "total": 41.3,
             "games": 8,
-            "positionRank": "WR99"
+            "positionRank": "WR80"
           },
           "finish": {
-            "ppg": 5.6,
-            "total": 55.5,
+            "ppg": 6.2,
+            "total": 62.0,
             "games": 10,
-            "positionRank": "WR66"
+            "positionRank": "WR58"
           }
         }
       }
@@ -28617,11 +27477,11 @@ window.DRAFT_DATA = {
       "name": "Dontayvion Wicks",
       "position": "WR",
       "team": "PHI",
-      "boardRank": 321,
-      "espnRank": 321,
+      "boardRank": 304,
+      "espnRank": 304,
       "draftRank": 228.0,
-      "adp": 169.7,
-      "positionRank": "WR102",
+      "adp": 169.64,
+      "positionRank": "WR97",
       "auctionValue": 0.0,
       "percentOwned": 10.12,
       "injuryStatus": "INJURY_RESERVE",
@@ -28720,19 +27580,824 @@ window.DRAFT_DATA = {
       }
     },
     {
+      "id": 4431545,
+      "name": "Will Shipley",
+      "position": "RB",
+      "team": "PHI",
+      "boardRank": 305,
+      "espnRank": 305,
+      "draftRank": 357.0,
+      "adp": 169.64,
+      "positionRank": "RB73",
+      "auctionValue": 0.0,
+      "percentOwned": 2.93,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "650043",
+        "status": "Active",
+        "date": "2026-11-27T01:52Z",
+        "headline": "Shipley carried the ball 10 times for 46 yards and failed to catch his only target in Thursday's 39-38 win over the Cowboys.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4431545/will-shipley",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/will-shipley/",
+        "available": false,
+        "fetchedAt": "2026-11-25T23:40:15.6577212Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
+          "overallRank": 186,
+          "positionRank": "RB58",
+          "average": 186.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 0.7,
+            "total": 5.9,
+            "games": 8,
+            "positionRank": "RB99"
+          },
+          "finish": {
+            "ppg": 1.3,
+            "total": 11.6,
+            "games": 9,
+            "positionRank": "RB88"
+          }
+        }
+      }
+    },
+    {
+      "id": 4372096,
+      "name": "Luke Schoonmaker",
+      "position": "TE",
+      "team": "DAL",
+      "boardRank": 306,
+      "espnRank": 306,
+      "draftRank": 1078.0,
+      "adp": 169.64,
+      "positionRank": "TE38",
+      "auctionValue": 0.0,
+      "percentOwned": 0.11,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "650285",
+        "status": "Active",
+        "date": "2026-11-28T05:17Z",
+        "headline": "Schoonmaker wasn't targeted in Thursday's loss to the Eagles.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4372096/luke-schoonmaker",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/luke-schoonmaker/",
+        "available": false,
+        "fetchedAt": "2026-08-02T01:57:39.0878476Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/te?season=2025",
+          "overallRank": 363,
+          "positionRank": "TE57",
+          "average": 419.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 1.6,
+            "total": 14.3,
+            "games": 9,
+            "positionRank": "TE69"
+          },
+          "finish": {
+            "ppg": 1.7,
+            "total": 15.3,
+            "games": 9,
+            "positionRank": "TE69"
+          }
+        }
+      }
+    },
+    {
+      "id": 3924327,
+      "name": "Drew Lock",
+      "position": "QB",
+      "team": "SEA",
+      "boardRank": 307,
+      "espnRank": 307,
+      "draftRank": 1268.0,
+      "adp": 169.64,
+      "positionRank": "QB40",
+      "auctionValue": 0.0,
+      "percentOwned": 6.69,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "650164",
+        "status": "Active",
+        "date": "2026-11-27T22:57Z",
+        "headline": "Lock (elbow) does not carry an injury designation into Sunday's game against the 49ers.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/3924327/drew-lock",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/drew-lock/",
+        "available": false,
+        "fetchedAt": "2026-10-30T19:27:24.8880994Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/qb?season=2025",
+          "overallRank": 379,
+          "positionRank": "QB62",
+          "average": 466.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 0.1,
+            "total": 0.5,
+            "games": 8,
+            "positionRank": "QB54"
+          },
+          "finish": {
+            "ppg": -0.0,
+            "total": -0.4,
+            "games": 10,
+            "positionRank": "QB98"
+          }
+        }
+      }
+    },
+    {
+      "id": 4430656,
+      "name": "Myles Price",
+      "position": "WR",
+      "team": "MIN",
+      "boardRank": 308,
+      "espnRank": 308,
+      "draftRank": 1323.0,
+      "adp": 169.64,
+      "positionRank": "WR98",
+      "auctionValue": 0.0,
+      "percentOwned": 1.98,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "650147",
+        "status": "Active",
+        "date": "2026-11-27T22:01Z",
+        "headline": "Price (knee/groin) doesn't have an injury designation for Sunday's game against the Falcons, Emily Leiker of the Minnesota Star Tribune reports.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4430656/myles-price",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/myles-price/",
+        "available": false,
+        "fetchedAt": "2026-10-27T19:27:58.8848092Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": null,
+          "finish": null
+        }
+      }
+    },
+    {
+      "id": 10621,
+      "name": "Nick Folk",
+      "position": "K",
+      "team": "FA",
+      "boardRank": 309,
+      "espnRank": 309,
+      "draftRank": 369.0,
+      "adp": 169.65,
+      "positionRank": "K30",
+      "auctionValue": 0.0,
+      "percentOwned": 1.64,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/nick-folk/",
+        "available": false,
+        "fetchedAt": "2026-09-15T18:15:50.045384Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/k?season=2025",
+          "overallRank": 410,
+          "positionRank": "K28",
+          "average": 567.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 9.4,
+            "total": 75.0,
+            "games": 8,
+            "positionRank": "K9"
+          },
+          "finish": {
+            "ppg": 5.7,
+            "total": 51.0,
+            "games": 9,
+            "positionRank": "K27"
+          }
+        }
+      }
+    },
+    {
+      "id": 4432762,
+      "name": "Shedeur Sanders",
+      "position": "QB",
+      "team": "CLE",
+      "boardRank": 310,
+      "espnRank": 310,
+      "draftRank": 430.0,
+      "adp": 169.65,
+      "positionRank": "QB41",
+      "auctionValue": 0.0,
+      "percentOwned": 1.13,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/shedeur-sanders/",
+        "available": false,
+        "fetchedAt": "2026-08-02T01:57:39.0878476Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/qb?season=2025",
+          "overallRank": 256,
+          "positionRank": "QB31",
+          "average": 256.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 0.0,
+            "total": 0.0,
+            "games": 8,
+            "positionRank": "QB80"
+          },
+          "finish": {
+            "ppg": 9.4,
+            "total": 84.9,
+            "games": 9,
+            "positionRank": "QB27"
+          }
+        }
+      }
+    },
+    {
+      "id": 4362887,
+      "name": "Justin Fields",
+      "position": "QB",
+      "team": "KC",
+      "boardRank": 311,
+      "espnRank": 311,
+      "draftRank": 454.0,
+      "adp": 169.65,
+      "positionRank": "QB42",
+      "auctionValue": 0.0,
+      "percentOwned": 0.22,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/justin-fields/",
+        "available": false,
+        "fetchedAt": "2026-08-02T01:57:39.0878476Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/qb?season=2025",
+          "overallRank": 119,
+          "positionRank": "QB15",
+          "average": 119.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 14.5,
+            "total": 116.4,
+            "games": 8,
+            "positionRank": "QB20"
+          },
+          "finish": {
+            "ppg": 2.9,
+            "total": 26.3,
+            "games": 9,
+            "positionRank": "QB43"
+          }
+        }
+      }
+    },
+    {
+      "id": 4603186,
+      "name": "Jack Bech",
+      "position": "WR",
+      "team": "LV",
+      "boardRank": 312,
+      "espnRank": 312,
+      "draftRank": 395.0,
+      "adp": 169.66,
+      "positionRank": "WR99",
+      "auctionValue": 0.0,
+      "percentOwned": 8.57,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/jack-bech/",
+        "available": false,
+        "fetchedAt": "2026-11-24T02:16:41.9015816Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/wr?season=2025",
+          "overallRank": 236,
+          "positionRank": "WR74",
+          "average": 236.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 1.8,
+            "total": 14.3,
+            "games": 8,
+            "positionRank": "WR136"
+          },
+          "finish": {
+            "ppg": 2.8,
+            "total": 28.1,
+            "games": 10,
+            "positionRank": "WR106"
+          }
+        }
+      }
+    },
+    {
+      "id": 4040761,
+      "name": "Devin Singletary",
+      "position": "RB",
+      "team": "NYG",
+      "boardRank": 313,
+      "espnRank": 313,
+      "draftRank": 1334.0,
+      "adp": 169.66,
+      "positionRank": "RB74",
+      "auctionValue": 0.0,
+      "percentOwned": 10.53,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "649516",
+        "status": "Active",
+        "date": "2026-11-24T02:48Z",
+        "headline": "Singletary finished with one carry for five yards and one catch for five yards in Sunday's 23-18 win over the Jaguars.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4040761/devin-singletary",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/devin-singletary/",
+        "available": false,
+        "fetchedAt": "2026-10-24T17:28:49.1747046Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
+          "overallRank": 277,
+          "positionRank": "RB80",
+          "average": 278.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 2.4,
+            "total": 21.3,
+            "games": 9,
+            "positionRank": "RB74"
+          },
+          "finish": {
+            "ppg": 10.5,
+            "total": 94.6,
+            "games": 9,
+            "positionRank": "RB26"
+          }
+        }
+      }
+    },
+    {
+      "id": 3128720,
+      "name": "Nick Chubb",
+      "position": "RB",
+      "team": "FA",
+      "boardRank": 314,
+      "espnRank": 314,
+      "draftRank": 1731.0,
+      "adp": 169.66,
+      "positionRank": "RB75",
+      "auctionValue": 0.0,
+      "percentOwned": 0.1,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/nick-chubb/",
+        "available": false,
+        "fetchedAt": "2026-08-02T01:57:39.0878476Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
+          "overallRank": 112,
+          "positionRank": "RB40",
+          "average": 112.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 7.9,
+            "total": 62.9,
+            "games": 8,
+            "positionRank": "RB40"
+          },
+          "finish": {
+            "ppg": 2.9,
+            "total": 28.8,
+            "games": 10,
+            "positionRank": "RB70"
+          }
+        }
+      }
+    },
+    {
+      "id": 4372066,
+      "name": "Jake Moody",
+      "position": "K",
+      "team": "ATL",
+      "boardRank": 315,
+      "espnRank": 315,
+      "draftRank": 2112.0,
+      "adp": 169.66,
+      "positionRank": "K31",
+      "auctionValue": 0.0,
+      "percentOwned": 0.14,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "648291",
+        "status": "Active",
+        "date": "2026-11-17T03:56Z",
+        "headline": "Moody went 2-for-2 on field-goal attempts and made his only PAT during Sunday's 35-13 loss to the Chiefs.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4372066/jake-moody",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/jake-moody/",
+        "available": false,
+        "fetchedAt": "2026-11-04T21:20:46.1032343Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/k?season=2025",
+          "overallRank": 246,
+          "positionRank": "K19",
+          "average": 246.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 6.4,
+            "total": 32.0,
+            "games": 5,
+            "positionRank": "K29"
+          },
+          "finish": {
+            "ppg": 5.0,
+            "total": 45.0,
+            "games": 9,
+            "positionRank": "K30"
+          }
+        }
+      }
+    },
+    {
+      "id": 4596334,
+      "name": "Keaton Mitchell",
+      "position": "RB",
+      "team": "LAC",
+      "boardRank": 316,
+      "espnRank": 316,
+      "draftRank": 190.0,
+      "adp": 169.68,
+      "positionRank": "RB76",
+      "auctionValue": 0.0,
+      "percentOwned": 7.62,
+      "injuryStatus": "OUT",
+      "injuryReport": {
+        "id": "-2086389",
+        "status": "Out",
+        "date": "2026-11-29T19:37Z",
+        "headline": "inactive",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4596334/keaton-mitchell",
+        "type": "Knee",
+        "location": "Leg",
+        "detail": "Not Specified",
+        "side": "Not Specified",
+        "returnDate": "2026-12-06"
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/keaton-mitchell/",
+        "available": false,
+        "fetchedAt": "2026-09-28T20:35:39.2521371Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
+          "overallRank": 221,
+          "positionRank": "RB66",
+          "average": 221.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 1.2,
+            "total": 9.4,
+            "games": 8,
+            "positionRank": "RB86"
+          },
+          "finish": {
+            "ppg": 4.9,
+            "total": 48.8,
+            "games": 10,
+            "positionRank": "RB55"
+          }
+        }
+      }
+    },
+    {
+      "id": 4912218,
+      "name": "Cyrus Allen",
+      "position": "WR",
+      "team": "KC",
+      "boardRank": 317,
+      "espnRank": 317,
+      "draftRank": 423.0,
+      "adp": 169.68,
+      "positionRank": "WR100",
+      "auctionValue": 0.0,
+      "percentOwned": 0.72,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "650161",
+        "status": "Active",
+        "date": "2026-11-27T22:41Z",
+        "headline": "Allen caught his lone target for 19 yards during the Chiefs' 13-10 loss to the Bills on Thursday.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4912218/cyrus-allen",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/cyrus-allen/",
+        "available": false,
+        "fetchedAt": "2026-11-07T19:28:42.6599303Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": null,
+          "finish": null
+        }
+      }
+    },
+    {
+      "id": -16011,
+      "name": "Colts D/ST",
+      "position": "D/ST",
+      "team": "IND",
+      "boardRank": 318,
+      "espnRank": 318,
+      "draftRank": 427.0,
+      "adp": 169.68,
+      "positionRank": "D/ST31",
+      "auctionValue": 0.0,
+      "percentOwned": 8.29,
+      "injuryStatus": null,
+      "injuryReport": null,
+      "injuryHistory": null,
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/dst?season=2025",
+          "overallRank": 269,
+          "positionRank": "D/ST26",
+          "average": 270.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 7.3,
+            "total": 66.0,
+            "games": 9,
+            "positionRank": "D/ST10"
+          },
+          "finish": {
+            "ppg": 2.4,
+            "total": 22.0,
+            "games": 9,
+            "positionRank": "D/ST30"
+          }
+        }
+      }
+    },
+    {
+      "id": 5160110,
+      "name": "Jahdae Walker",
+      "position": "WR",
+      "team": "CHI",
+      "boardRank": 319,
+      "espnRank": 319,
+      "draftRank": 1243.0,
+      "adp": 169.68,
+      "positionRank": "WR101",
+      "auctionValue": 0.0,
+      "percentOwned": 0.09,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/jahdae-walker/",
+        "available": false,
+        "fetchedAt": "2026-10-27T19:27:58.8848092Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": null,
+          "finish": null
+        }
+      }
+    },
+    {
+      "id": 4686728,
+      "name": "Gunnar Helm",
+      "position": "TE",
+      "team": "TEN",
+      "boardRank": 320,
+      "espnRank": 320,
+      "draftRank": 317.0,
+      "adp": 169.69,
+      "positionRank": "TE39",
+      "auctionValue": 0.0,
+      "percentOwned": 2.25,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/gunnar-helm/",
+        "available": false,
+        "fetchedAt": "2026-11-15T20:25:33.4552646Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/te?season=2025",
+          "overallRank": 374,
+          "positionRank": "TE61",
+          "average": 454.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 5.0,
+            "total": 44.7,
+            "games": 9,
+            "positionRank": "TE33"
+          },
+          "finish": {
+            "ppg": 5.5,
+            "total": 49.5,
+            "games": 9,
+            "positionRank": "TE28"
+          }
+        }
+      }
+    },
+    {
       "id": 4887558,
       "name": "Emanuel Wilson",
       "position": "RB",
       "team": "SEA",
-      "boardRank": 322,
-      "espnRank": 322,
+      "boardRank": 321,
+      "espnRank": 321,
       "draftRank": 358.0,
-      "adp": 169.7,
-      "positionRank": "RB79",
+      "adp": 169.69,
+      "positionRank": "RB77",
       "auctionValue": 0.0,
-      "percentOwned": 14.4,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": null,
+      "percentOwned": 14.08,
+      "injuryStatus": "OUT",
+      "injuryReport": {
+        "id": "650467",
+        "status": "Out",
+        "date": "2026-11-29T20:07Z",
+        "headline": "Wilson (coach's decision) is inactive for Sunday's Week 12 matchup against the 49ers, Brady Henderson of ESPN.com reports.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4887558/emanuel-wilson",
+        "type": "Coach's Decision",
+        "location": "Other",
+        "detail": null,
+        "side": "Not Specified",
+        "returnDate": "2026-12-07"
+      },
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/emanuel-wilson/",
@@ -28777,136 +28442,30 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4241479,
-      "name": "Tua Tagovailoa",
-      "position": "QB",
-      "team": "FA",
-      "boardRank": 323,
-      "espnRank": 323,
-      "draftRank": 424.0,
-      "adp": 169.7,
-      "positionRank": "QB42",
+      "id": 4368003,
+      "name": "Andrei Iosivas",
+      "position": "WR",
+      "team": "CIN",
+      "boardRank": 322,
+      "espnRank": 322,
+      "draftRank": 383.0,
+      "adp": 169.69,
+      "positionRank": "WR102",
       "auctionValue": 0.0,
-      "percentOwned": 0.34,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": null,
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/tua-tagovailoa/",
-        "available": false,
-        "fetchedAt": "2026-09-16T18:13:28.9378759Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/qb?season=2025",
-          "overallRank": 165,
-          "positionRank": "QB21",
-          "average": 165.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 12.6,
-            "total": 113.1,
-            "games": 9,
-            "positionRank": "QB23"
-          },
-          "finish": {
-            "ppg": 6.2,
-            "total": 56.2,
-            "games": 9,
-            "positionRank": "QB32"
-          }
-        }
-      }
-    },
-    {
-      "id": 4569923,
-      "name": "Andy Borregales",
-      "position": "K",
-      "team": "NE",
-      "boardRank": 324,
-      "espnRank": 324,
-      "draftRank": 497.0,
-      "adp": 169.7,
-      "positionRank": "K32",
-      "auctionValue": 0.0,
-      "percentOwned": 0.88,
+      "percentOwned": 0.44,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
-        "id": "647915",
+        "id": "650390",
         "status": "Active",
-        "date": "2026-11-15T19:38Z",
-        "headline": "Borregales made his sole field-goal attempt and one PAT in the Patriots' 35-10 loss to the Lions in Munich on Sunday.",
+        "date": "2026-11-29T16:42Z",
+        "headline": "Iosivas (thumb) is listed as active for Sunday's game against the Saints.",
         "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4569923/andy-borregales",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4368003/andrei-iosivas",
         "type": null,
         "location": null,
         "detail": null,
         "side": null,
         "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/andy-borregales/",
-        "available": false,
-        "fetchedAt": "2026-10-05T21:30:43.8730384Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/k?season=2025",
-          "overallRank": 392,
-          "positionRank": "K24",
-          "average": 500.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 7.6,
-            "total": 68.0,
-            "games": 9,
-            "positionRank": "K16"
-          },
-          "finish": {
-            "ppg": 9.1,
-            "total": 82.0,
-            "games": 9,
-            "positionRank": "K8"
-          }
-        }
-      }
-    },
-    {
-      "id": 4368003,
-      "name": "Andrei Iosivas",
-      "position": "WR",
-      "team": "CIN",
-      "boardRank": 325,
-      "espnRank": 325,
-      "draftRank": 383.0,
-      "adp": 169.71,
-      "positionRank": "WR103",
-      "auctionValue": 0.0,
-      "percentOwned": 0.24,
-      "injuryStatus": "QUESTIONABLE",
-      "injuryReport": {
-        "id": "650306",
-        "status": "Questionable",
-        "date": "2026-11-28T21:28Z",
-        "headline": "The Bengals activated from Iosivas (thumb) from injured reserve Saturday, but he is still listed as questionable for Sunday's game against the Saints, Charlie...",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4368003/andrei-iosivas",
-        "type": "Thumb",
-        "location": "Arm",
-        "detail": "Surgery",
-        "side": "Left",
-        "returnDate": "2026-11-29"
       },
       "injuryHistory": {
         "source": "PlayerProfiler",
@@ -28942,587 +28501,15 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4240391,
-      "name": "Tommy DeVito",
-      "position": "QB",
-      "team": "NE",
-      "boardRank": 326,
-      "espnRank": 326,
-      "draftRank": 483.0,
-      "adp": 169.71,
-      "positionRank": "QB43",
-      "auctionValue": 0.0,
-      "percentOwned": 1.29,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649469",
-        "status": "Active",
-        "date": "2026-11-24T01:15Z",
-        "headline": "Patriots head coach Mike Vrabel said Monday that DeVito is the team's starting quarterback, Mike Reiss of ESPN.com reports. \"We're excited about that. He...",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4240391/tommy-devito",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/tommy-devito/",
-        "available": false,
-        "fetchedAt": "2026-11-16T23:45:39.3561965Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/qb?season=2025",
-          "overallRank": 372,
-          "positionRank": "QB59",
-          "average": 446.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 0.0,
-            "total": 0.0,
-            "games": 9,
-            "positionRank": "QB83"
-          },
-          "finish": {
-            "ppg": 0.0,
-            "total": 0.0,
-            "games": 9,
-            "positionRank": "QB93"
-          }
-        }
-      }
-    },
-    {
-      "id": 4686728,
-      "name": "Gunnar Helm",
-      "position": "TE",
-      "team": "TEN",
-      "boardRank": 327,
-      "espnRank": 327,
-      "draftRank": 317.0,
-      "adp": 169.72,
-      "positionRank": "TE39",
-      "auctionValue": 0.0,
-      "percentOwned": 2.29,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649300",
-        "status": "Active",
-        "date": "2026-11-23T03:51Z",
-        "headline": "Helm caught two of three targets for 14 yards in Sunday's 51-30 loss to the Cowboys.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4686728/gunnar-helm",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/gunnar-helm/",
-        "available": false,
-        "fetchedAt": "2026-11-15T20:25:33.4552646Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/te?season=2025",
-          "overallRank": 374,
-          "positionRank": "TE61",
-          "average": 454.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 5.0,
-            "total": 44.7,
-            "games": 9,
-            "positionRank": "TE33"
-          },
-          "finish": {
-            "ppg": 5.5,
-            "total": 49.5,
-            "games": 9,
-            "positionRank": "TE28"
-          }
-        }
-      }
-    },
-    {
-      "id": 4258595,
-      "name": "Cole Kmet",
-      "position": "TE",
-      "team": "CHI",
-      "boardRank": 328,
-      "espnRank": 328,
-      "draftRank": 467.0,
-      "adp": 169.72,
-      "positionRank": "TE40",
-      "auctionValue": 0.0,
-      "percentOwned": 0.35,
-      "injuryStatus": "INJURY_RESERVE",
-      "injuryReport": null,
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/cole-kmet/",
-        "available": false,
-        "fetchedAt": "2026-11-03T21:03:43.3792318Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/te?season=2025",
-          "overallRank": 267,
-          "positionRank": "TE31",
-          "average": 267.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 3.8,
-            "total": 30.2,
-            "games": 8,
-            "positionRank": "TE44"
-          },
-          "finish": {
-            "ppg": 5.0,
-            "total": 50.5,
-            "games": 10,
-            "positionRank": "TE32"
-          }
-        }
-      }
-    },
-    {
-      "id": 5092508,
-      "name": "Colbie Young",
-      "position": "WR",
-      "team": "CIN",
-      "boardRank": 329,
-      "espnRank": 329,
-      "draftRank": 1066.0,
-      "adp": 169.72,
-      "positionRank": "WR104",
-      "auctionValue": 0.0,
-      "percentOwned": 0.08,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649652",
-        "status": "Active",
-        "date": "2026-11-25T01:21Z",
-        "headline": "Young caught one of two targets for a four-yard touchdown during Monday night's 22-20 loss to the Commanders.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/5092508/colbie-young",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/colbie-young/",
-        "available": false,
-        "fetchedAt": "2026-10-21T18:42:51.2042777Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": null,
-          "finish": null
-        }
-      }
-    },
-    {
-      "id": 3115293,
-      "name": "Kyle Allen",
-      "position": "QB",
-      "team": "BUF",
-      "boardRank": 330,
-      "espnRank": 330,
-      "draftRank": 1264.0,
-      "adp": 169.72,
-      "positionRank": "QB44",
-      "auctionValue": 0.0,
-      "percentOwned": 0.09,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": null,
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/kyle-allen/",
-        "available": false,
-        "fetchedAt": "2026-10-22T18:36:02.0400948Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/qb?season=2025",
-          "overallRank": 376,
-          "positionRank": "QB60",
-          "average": 456.0
-        },
-        "splits": {
-          "start": {
-            "ppg": -0.0,
-            "total": -0.2,
-            "games": 8,
-            "positionRank": "QB88"
-          },
-          "finish": {
-            "ppg": -0.0,
-            "total": -0.1,
-            "games": 10,
-            "positionRank": "QB96"
-          }
-        }
-      }
-    },
-    {
-      "id": 4429022,
-      "name": "Kayshon Boutte",
-      "position": "WR",
-      "team": "HOU",
-      "boardRank": 331,
-      "espnRank": 331,
-      "draftRank": 311.0,
-      "adp": 169.73,
-      "positionRank": "WR105",
-      "auctionValue": 0.0,
-      "percentOwned": 4.44,
-      "injuryStatus": "OUT",
-      "injuryReport": {
-        "id": "650142",
-        "status": "Out",
-        "date": "2026-11-27T21:37Z",
-        "headline": "Boutte (hip) has been ruled out for Sunday's game against the Ravens.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4429022/kayshon-boutte",
-        "type": "Hip",
-        "location": "Leg",
-        "detail": "Not Specified",
-        "side": "Not Specified",
-        "returnDate": "2026-12-06"
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/kayshon-boutte/",
-        "available": false,
-        "fetchedAt": "2026-11-09T23:47:52.0706872Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": {
-            "ppg": 10.7,
-            "total": 96.1,
-            "games": 9,
-            "positionRank": "WR37"
-          },
-          "finish": {
-            "ppg": 3.1,
-            "total": 28.0,
-            "games": 9,
-            "positionRank": "WR104"
-          }
-        }
-      }
-    },
-    {
-      "id": 4362887,
-      "name": "Justin Fields",
-      "position": "QB",
-      "team": "KC",
-      "boardRank": 332,
-      "espnRank": 332,
-      "draftRank": 454.0,
-      "adp": 169.73,
-      "positionRank": "QB45",
-      "auctionValue": 0.0,
-      "percentOwned": 0.22,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": null,
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/justin-fields/",
-        "available": false,
-        "fetchedAt": "2026-08-02T01:57:39.0878476Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/qb?season=2025",
-          "overallRank": 119,
-          "positionRank": "QB15",
-          "average": 119.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 14.5,
-            "total": 116.4,
-            "games": 8,
-            "positionRank": "QB20"
-          },
-          "finish": {
-            "ppg": 2.9,
-            "total": 26.3,
-            "games": 9,
-            "positionRank": "QB43"
-          }
-        }
-      }
-    },
-    {
-      "id": 3044720,
-      "name": "Joshua Dobbs",
-      "position": "QB",
-      "team": "DET",
-      "boardRank": 333,
-      "espnRank": 333,
-      "draftRank": 1248.0,
-      "adp": 169.74,
-      "positionRank": "QB46",
-      "auctionValue": 0.0,
-      "percentOwned": 0.07,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": null,
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/joshua-dobbs/",
-        "available": false,
-        "fetchedAt": "2026-08-11T15:17:49.3568126Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/qb?season=2025",
-          "overallRank": 341,
-          "positionRank": "QB43",
-          "average": 379.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 0.0,
-            "total": 0.1,
-            "games": 9,
-            "positionRank": "QB56"
-          },
-          "finish": {
-            "ppg": 0.2,
-            "total": 2.0,
-            "games": 9,
-            "positionRank": "QB58"
-          }
-        }
-      }
-    },
-    {
-      "id": 4586312,
-      "name": "Jaylin Noel",
-      "position": "WR",
-      "team": "HOU",
-      "boardRank": 334,
-      "espnRank": 334,
-      "draftRank": 230.0,
-      "adp": 169.75,
-      "positionRank": "WR106",
-      "auctionValue": 0.0,
-      "percentOwned": 3.36,
-      "injuryStatus": "INJURY_RESERVE",
-      "injuryReport": null,
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/jaylin-noel/",
-        "available": false,
-        "fetchedAt": "2026-09-28T20:35:39.2521371Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/wr?season=2025",
-          "overallRank": 252,
-          "positionRank": "WR78",
-          "average": 252.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 4.6,
-            "total": 36.6,
-            "games": 8,
-            "positionRank": "WR88"
-          },
-          "finish": {
-            "ppg": 3.1,
-            "total": 31.5,
-            "games": 10,
-            "positionRank": "WR102"
-          }
-        }
-      }
-    },
-    {
-      "id": -16018,
-      "name": "Saints D/ST",
-      "position": "D/ST",
-      "team": "NO",
-      "boardRank": 335,
-      "espnRank": 335,
-      "draftRank": 364.0,
-      "adp": 169.75,
-      "positionRank": "D/ST32",
-      "auctionValue": 0.0,
-      "percentOwned": 2.91,
-      "injuryStatus": null,
-      "injuryReport": null,
-      "injuryHistory": null,
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/dst?season=2025",
-          "overallRank": 272,
-          "positionRank": "D/ST28",
-          "average": 273.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 4.8,
-            "total": 43.0,
-            "games": 9,
-            "positionRank": "D/ST22"
-          },
-          "finish": {
-            "ppg": 8.7,
-            "total": 78.0,
-            "games": 9,
-            "positionRank": "D/ST6"
-          }
-        }
-      }
-    },
-    {
-      "id": 4426875,
-      "name": "Sam Howell",
-      "position": "QB",
-      "team": "DAL",
-      "boardRank": 336,
-      "espnRank": 336,
-      "draftRank": 487.0,
-      "adp": 169.75,
-      "positionRank": "QB47",
-      "auctionValue": 0.0,
-      "percentOwned": 0.09,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": null,
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/sam-howell/",
-        "available": false,
-        "fetchedAt": "2026-11-20T22:15:35.8182734Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/qb?season=2025",
-          "overallRank": 389,
-          "positionRank": "QB67",
-          "average": 491.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 0.0,
-            "total": 0.0,
-            "games": 8,
-            "positionRank": "QB78"
-          },
-          "finish": {
-            "ppg": 0.0,
-            "total": 0.0,
-            "games": 9,
-            "positionRank": "QB88"
-          }
-        }
-      }
-    },
-    {
-      "id": 4245144,
-      "name": "Tay Martin",
-      "position": "WR",
-      "team": "DET",
-      "boardRank": 337,
-      "espnRank": 337,
-      "draftRank": 1182.0,
-      "adp": 169.75,
-      "positionRank": "WR107",
-      "auctionValue": 0.0,
-      "percentOwned": 0.04,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": null,
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/tay-martin/",
-        "available": false,
-        "fetchedAt": "2026-11-20T22:15:35.8182734Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": {
-            "ppg": 1.4,
-            "total": 4.3,
-            "games": 3,
-            "positionRank": "WR147"
-          },
-          "finish": null
-        }
-      }
-    },
-    {
       "id": 4040612,
       "name": "Luke Farrell",
       "position": "TE",
       "team": "SF",
-      "boardRank": 338,
-      "espnRank": 338,
+      "boardRank": 323,
+      "espnRank": 323,
       "draftRank": 1239.0,
-      "adp": 169.75,
-      "positionRank": "TE41",
+      "adp": 169.69,
+      "positionRank": "TE40",
       "auctionValue": 0.0,
       "percentOwned": 0.06,
       "injuryStatus": "ACTIVE",
@@ -29573,14 +28560,648 @@ window.DRAFT_DATA = {
       }
     },
     {
+      "id": 4431466,
+      "name": "Jordan Watkins",
+      "position": "WR",
+      "team": "SF",
+      "boardRank": 324,
+      "espnRank": 324,
+      "draftRank": 1409.0,
+      "adp": 169.69,
+      "positionRank": "WR103",
+      "auctionValue": 0.0,
+      "percentOwned": 0.9,
+      "injuryStatus": "OUT",
+      "injuryReport": {
+        "id": "-2086467",
+        "status": "Out",
+        "date": "2026-11-29T20:00Z",
+        "headline": "inactive",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4431466/jordan-watkins",
+        "type": "Groin",
+        "location": "Groin",
+        "detail": "Not Specified",
+        "side": "Not Specified",
+        "returnDate": "2026-12-06"
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/jordan-watkins/",
+        "available": false,
+        "fetchedAt": "2026-09-19T17:18:38.1308938Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": {
+            "ppg": 0.5,
+            "total": 4.6,
+            "games": 9,
+            "positionRank": "WR169"
+          },
+          "finish": {
+            "ppg": 0.3,
+            "total": 2.9,
+            "games": 9,
+            "positionRank": "WR175"
+          }
+        }
+      }
+    },
+    {
+      "id": 4240603,
+      "name": "Malik Davis",
+      "position": "RB",
+      "team": "DAL",
+      "boardRank": 325,
+      "espnRank": 325,
+      "draftRank": 329.0,
+      "adp": 169.7,
+      "positionRank": "RB78",
+      "auctionValue": 0.0,
+      "percentOwned": 0.41,
+      "injuryStatus": "INJURY_RESERVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/malik-davis/",
+        "available": false,
+        "fetchedAt": "2026-09-17T18:18:37.3602006Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": {
+            "ppg": 0.2,
+            "total": 0.6,
+            "games": 3,
+            "positionRank": "RB113"
+          },
+          "finish": {
+            "ppg": 4.5,
+            "total": 40.3,
+            "games": 9,
+            "positionRank": "RB60"
+          }
+        }
+      }
+    },
+    {
+      "id": 4241479,
+      "name": "Tua Tagovailoa",
+      "position": "QB",
+      "team": "FA",
+      "boardRank": 326,
+      "espnRank": 326,
+      "draftRank": 424.0,
+      "adp": 169.7,
+      "positionRank": "QB43",
+      "auctionValue": 0.0,
+      "percentOwned": 0.34,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/tua-tagovailoa/",
+        "available": false,
+        "fetchedAt": "2026-09-16T18:13:28.9378759Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/qb?season=2025",
+          "overallRank": 165,
+          "positionRank": "QB21",
+          "average": 165.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 12.6,
+            "total": 113.1,
+            "games": 9,
+            "positionRank": "QB23"
+          },
+          "finish": {
+            "ppg": 6.2,
+            "total": 56.2,
+            "games": 9,
+            "positionRank": "QB32"
+          }
+        }
+      }
+    },
+    {
+      "id": 4569923,
+      "name": "Andy Borregales",
+      "position": "K",
+      "team": "NE",
+      "boardRank": 327,
+      "espnRank": 327,
+      "draftRank": 497.0,
+      "adp": 169.7,
+      "positionRank": "K32",
+      "auctionValue": 0.0,
+      "percentOwned": 0.88,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/andy-borregales/",
+        "available": false,
+        "fetchedAt": "2026-10-05T21:30:43.8730384Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/k?season=2025",
+          "overallRank": 392,
+          "positionRank": "K24",
+          "average": 500.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 7.6,
+            "total": 68.0,
+            "games": 9,
+            "positionRank": "K16"
+          },
+          "finish": {
+            "ppg": 9.1,
+            "total": 82.0,
+            "games": 9,
+            "positionRank": "K8"
+          }
+        }
+      }
+    },
+    {
+      "id": 3149687,
+      "name": "Chris Brooks",
+      "position": "RB",
+      "team": "GB",
+      "boardRank": 328,
+      "espnRank": 328,
+      "draftRank": 324.0,
+      "adp": 169.71,
+      "positionRank": "RB79",
+      "auctionValue": 0.0,
+      "percentOwned": 1.52,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "649912",
+        "status": "Active",
+        "date": "2026-11-26T15:44Z",
+        "headline": "Brooks rushed once for four yards and caught four of five targets for 22 yards in Wednesday's Thanksgiving Eve loss to the Rams.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/3149687/chris-brooks",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/chris-brooks/",
+        "available": false,
+        "fetchedAt": "2026-11-09T23:47:52.0706872Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": {
+            "ppg": 1.6,
+            "total": 12.6,
+            "games": 8,
+            "positionRank": "RB81"
+          },
+          "finish": {
+            "ppg": 2.4,
+            "total": 24.5,
+            "games": 10,
+            "positionRank": "RB73"
+          }
+        }
+      }
+    },
+    {
+      "id": 4586312,
+      "name": "Jaylin Noel",
+      "position": "WR",
+      "team": "HOU",
+      "boardRank": 329,
+      "espnRank": 329,
+      "draftRank": 230.0,
+      "adp": 169.72,
+      "positionRank": "WR104",
+      "auctionValue": 0.0,
+      "percentOwned": 3.32,
+      "injuryStatus": "INJURY_RESERVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/jaylin-noel/",
+        "available": false,
+        "fetchedAt": "2026-09-28T20:35:39.2521371Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/wr?season=2025",
+          "overallRank": 252,
+          "positionRank": "WR78",
+          "average": 252.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 4.6,
+            "total": 36.6,
+            "games": 8,
+            "positionRank": "WR88"
+          },
+          "finish": {
+            "ppg": 3.1,
+            "total": 31.5,
+            "games": 10,
+            "positionRank": "WR102"
+          }
+        }
+      }
+    },
+    {
+      "id": 4258595,
+      "name": "Cole Kmet",
+      "position": "TE",
+      "team": "CHI",
+      "boardRank": 330,
+      "espnRank": 330,
+      "draftRank": 467.0,
+      "adp": 169.72,
+      "positionRank": "TE41",
+      "auctionValue": 0.0,
+      "percentOwned": 0.34,
+      "injuryStatus": "INJURY_RESERVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/cole-kmet/",
+        "available": false,
+        "fetchedAt": "2026-11-03T21:03:43.3792318Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/te?season=2025",
+          "overallRank": 267,
+          "positionRank": "TE31",
+          "average": 267.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 3.8,
+            "total": 30.2,
+            "games": 8,
+            "positionRank": "TE44"
+          },
+          "finish": {
+            "ppg": 5.0,
+            "total": 50.5,
+            "games": 10,
+            "positionRank": "TE32"
+          }
+        }
+      }
+    },
+    {
+      "id": 3043116,
+      "name": "Demarcus Robinson",
+      "position": "WR",
+      "team": "SF",
+      "boardRank": 331,
+      "espnRank": 331,
+      "draftRank": 1137.0,
+      "adp": 169.72,
+      "positionRank": "WR105",
+      "auctionValue": 0.0,
+      "percentOwned": 1.73,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/demarcus-robinson/",
+        "available": false,
+        "fetchedAt": "2026-10-17T17:16:28.2709879Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": {
+            "ppg": 2.3,
+            "total": 20.8,
+            "games": 9,
+            "positionRank": "WR123"
+          },
+          "finish": {
+            "ppg": 4.2,
+            "total": 37.4,
+            "games": 9,
+            "positionRank": "WR86"
+          }
+        }
+      }
+    },
+    {
+      "id": 3115293,
+      "name": "Kyle Allen",
+      "position": "QB",
+      "team": "BUF",
+      "boardRank": 332,
+      "espnRank": 332,
+      "draftRank": 1264.0,
+      "adp": 169.72,
+      "positionRank": "QB44",
+      "auctionValue": 0.0,
+      "percentOwned": 0.09,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/kyle-allen/",
+        "available": false,
+        "fetchedAt": "2026-10-22T18:36:02.0400948Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/qb?season=2025",
+          "overallRank": 376,
+          "positionRank": "QB60",
+          "average": 456.0
+        },
+        "splits": {
+          "start": {
+            "ppg": -0.0,
+            "total": -0.2,
+            "games": 8,
+            "positionRank": "QB88"
+          },
+          "finish": {
+            "ppg": -0.0,
+            "total": -0.1,
+            "games": 10,
+            "positionRank": "QB96"
+          }
+        }
+      }
+    },
+    {
+      "id": 4429022,
+      "name": "Kayshon Boutte",
+      "position": "WR",
+      "team": "HOU",
+      "boardRank": 333,
+      "espnRank": 333,
+      "draftRank": 311.0,
+      "adp": 169.73,
+      "positionRank": "WR106",
+      "auctionValue": 0.0,
+      "percentOwned": 4.34,
+      "injuryStatus": "OUT",
+      "injuryReport": {
+        "id": "-2086169",
+        "status": "Out",
+        "date": "2026-11-29T16:37Z",
+        "headline": "inactive",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4429022/kayshon-boutte",
+        "type": "Hip",
+        "location": "Leg",
+        "detail": "Not Specified",
+        "side": "Not Specified",
+        "returnDate": "2026-12-06"
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/kayshon-boutte/",
+        "available": false,
+        "fetchedAt": "2026-11-09T23:47:52.0706872Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": {
+            "ppg": 10.7,
+            "total": 96.1,
+            "games": 9,
+            "positionRank": "WR37"
+          },
+          "finish": {
+            "ppg": 3.1,
+            "total": 28.0,
+            "games": 9,
+            "positionRank": "WR104"
+          }
+        }
+      }
+    },
+    {
+      "id": -16018,
+      "name": "Saints D/ST",
+      "position": "D/ST",
+      "team": "NO",
+      "boardRank": 334,
+      "espnRank": 334,
+      "draftRank": 364.0,
+      "adp": 169.73,
+      "positionRank": "D/ST32",
+      "auctionValue": 0.0,
+      "percentOwned": 2.86,
+      "injuryStatus": null,
+      "injuryReport": null,
+      "injuryHistory": null,
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/dst?season=2025",
+          "overallRank": 272,
+          "positionRank": "D/ST28",
+          "average": 273.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 4.8,
+            "total": 43.0,
+            "games": 9,
+            "positionRank": "D/ST22"
+          },
+          "finish": {
+            "ppg": 8.7,
+            "total": 78.0,
+            "games": 9,
+            "positionRank": "D/ST6"
+          }
+        }
+      }
+    },
+    {
+      "id": 4040655,
+      "name": "Darnell Mooney",
+      "position": "WR",
+      "team": "NYG",
+      "boardRank": 335,
+      "espnRank": 335,
+      "draftRank": 409.0,
+      "adp": 169.73,
+      "positionRank": "WR107",
+      "auctionValue": 0.0,
+      "percentOwned": 0.64,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "649507",
+        "status": "Active",
+        "date": "2026-11-24T02:30Z",
+        "headline": "Mooney did not catch any of his five targets during Sunday's 23-18 win versus the Jaguars.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4040655/darnell-mooney",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/darnell-mooney/",
+        "available": false,
+        "fetchedAt": "2026-11-03T21:03:43.3792318Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/wr?season=2025",
+          "overallRank": 133,
+          "positionRank": "WR51",
+          "average": 133.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 3.7,
+            "total": 29.3,
+            "games": 8,
+            "positionRank": "WR99"
+          },
+          "finish": {
+            "ppg": 5.6,
+            "total": 55.5,
+            "games": 10,
+            "positionRank": "WR66"
+          }
+        }
+      }
+    },
+    {
+      "id": 4240391,
+      "name": "Tommy DeVito",
+      "position": "QB",
+      "team": "NE",
+      "boardRank": 336,
+      "espnRank": 336,
+      "draftRank": 483.0,
+      "adp": 169.73,
+      "positionRank": "QB45",
+      "auctionValue": 0.0,
+      "percentOwned": 1.43,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "649469",
+        "status": "Active",
+        "date": "2026-11-24T01:15Z",
+        "headline": "Patriots head coach Mike Vrabel said Monday that DeVito is the team's starting quarterback, Mike Reiss of ESPN.com reports. \"We're excited about that. He...",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4240391/tommy-devito",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/tommy-devito/",
+        "available": false,
+        "fetchedAt": "2026-11-16T23:45:39.3561965Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/qb?season=2025",
+          "overallRank": 372,
+          "positionRank": "QB59",
+          "average": 446.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 0.0,
+            "total": 0.0,
+            "games": 9,
+            "positionRank": "QB83"
+          },
+          "finish": {
+            "ppg": 0.0,
+            "total": 0.0,
+            "games": 9,
+            "positionRank": "QB93"
+          }
+        }
+      }
+    },
+    {
       "id": 5092436,
       "name": "Jude McAtamney",
       "position": "K",
       "team": "FA",
-      "boardRank": 339,
-      "espnRank": 339,
+      "boardRank": 337,
+      "espnRank": 337,
       "draftRank": 2450.0,
-      "adp": 169.75,
+      "adp": 169.73,
       "positionRank": "K33",
       "auctionValue": 0.0,
       "percentOwned": 0.03,
@@ -29610,211 +29231,17 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4362921,
-      "name": "Tyquan Thornton",
-      "position": "WR",
-      "team": "KC",
-      "boardRank": 340,
-      "espnRank": 340,
-      "draftRank": 338.0,
-      "adp": 169.76,
-      "positionRank": "WR108",
-      "auctionValue": 0.0,
-      "percentOwned": 0.38,
-      "injuryStatus": "INJURY_RESERVE",
-      "injuryReport": null,
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/tyquan-thornton/",
-        "available": false,
-        "fetchedAt": "2026-11-07T19:28:42.6599303Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": {
-            "ppg": 7.0,
-            "total": 63.1,
-            "games": 9,
-            "positionRank": "WR58"
-          },
-          "finish": {
-            "ppg": 2.0,
-            "total": 17.7,
-            "games": 9,
-            "positionRank": "WR121"
-          }
-        }
-      }
-    },
-    {
-      "id": 4695404,
-      "name": "Isaiah Davis",
-      "position": "RB",
-      "team": "NYJ",
-      "boardRank": 341,
-      "espnRank": 341,
-      "draftRank": 347.0,
-      "adp": 169.76,
-      "positionRank": "RB80",
-      "auctionValue": 0.0,
-      "percentOwned": 0.87,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649313",
-        "status": "Active",
-        "date": "2026-11-23T04:40Z",
-        "headline": "Davis didn't play an offensive snap in Sunday's 27-24 win over the Chargers.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4695404/isaiah-davis",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/isaiah-davis/",
-        "available": false,
-        "fetchedAt": "2026-11-16T23:45:39.3561965Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": {
-            "ppg": 4.8,
-            "total": 38.6,
-            "games": 8,
-            "positionRank": "RB52"
-          },
-          "finish": {
-            "ppg": 3.6,
-            "total": 32.6,
-            "games": 9,
-            "positionRank": "RB64"
-          }
-        }
-      }
-    },
-    {
-      "id": 2969939,
-      "name": "Jameis Winston",
-      "position": "QB",
-      "team": "NYG",
-      "boardRank": 342,
-      "espnRank": 342,
-      "draftRank": 478.0,
-      "adp": 169.76,
-      "positionRank": "QB48",
-      "auctionValue": 0.0,
-      "percentOwned": 2.34,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": null,
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/jameis-winston/",
-        "available": false,
-        "fetchedAt": "2026-08-02T01:57:39.0878476Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/qb?season=2025",
-          "overallRank": 321,
-          "positionRank": "QB40",
-          "average": 323.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 0.0,
-            "total": 0.0,
-            "games": 9,
-            "positionRank": "QB71"
-          },
-          "finish": {
-            "ppg": 4.8,
-            "total": 43.3,
-            "games": 9,
-            "positionRank": "QB35"
-          }
-        }
-      }
-    },
-    {
-      "id": 4430968,
-      "name": "Kimani Vidal",
-      "position": "RB",
-      "team": "LAC",
-      "boardRank": 343,
-      "espnRank": 343,
-      "draftRank": 313.0,
-      "adp": 169.77,
-      "positionRank": "RB81",
-      "auctionValue": 0.0,
-      "percentOwned": 9.95,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649256",
-        "status": "Active",
-        "date": "2026-11-23T01:29Z",
-        "headline": "Vidal carried the ball seven times for 36 yards and caught both his targets for 18 yards in Sunday's 27-24 loss to the Jets.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4430968/kimani-vidal",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/kimani-vidal/",
-        "available": false,
-        "fetchedAt": "2026-10-08T19:58:52.648974Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": {
-            "ppg": 9.3,
-            "total": 55.9,
-            "games": 6,
-            "positionRank": "RB30"
-          },
-          "finish": {
-            "ppg": 7.2,
-            "total": 65.0,
-            "games": 9,
-            "positionRank": "RB42"
-          }
-        }
-      }
-    },
-    {
       "id": 4243331,
       "name": "Cade Otton",
       "position": "TE",
       "team": "TB",
-      "boardRank": 344,
-      "espnRank": 344,
+      "boardRank": 338,
+      "espnRank": 338,
       "draftRank": 377.0,
-      "adp": 169.77,
+      "adp": 169.74,
       "positionRank": "TE42",
       "auctionValue": 0.0,
-      "percentOwned": 3.87,
+      "percentOwned": 4.14,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "649306",
@@ -29863,25 +29290,131 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 5220680,
-      "name": "Ted Hurst III",
-      "position": "WR",
-      "team": "TB",
-      "boardRank": 345,
-      "espnRank": 345,
-      "draftRank": 397.0,
-      "adp": 169.77,
-      "positionRank": "WR109",
+      "id": 4426875,
+      "name": "Sam Howell",
+      "position": "QB",
+      "team": "DAL",
+      "boardRank": 339,
+      "espnRank": 339,
+      "draftRank": 487.0,
+      "adp": 169.74,
+      "positionRank": "QB46",
       "auctionValue": 0.0,
-      "percentOwned": 3.32,
+      "percentOwned": 0.09,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/sam-howell/",
+        "available": false,
+        "fetchedAt": "2026-11-20T22:15:35.8182734Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/qb?season=2025",
+          "overallRank": 389,
+          "positionRank": "QB67",
+          "average": 491.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 0.0,
+            "total": 0.0,
+            "games": 8,
+            "positionRank": "QB78"
+          },
+          "finish": {
+            "ppg": 0.0,
+            "total": 0.0,
+            "games": 9,
+            "positionRank": "QB88"
+          }
+        }
+      }
+    },
+    {
+      "id": 4426386,
+      "name": "Roschon Johnson",
+      "position": "RB",
+      "team": "CHI",
+      "boardRank": 340,
+      "espnRank": 340,
+      "draftRank": 1369.0,
+      "adp": 169.74,
+      "positionRank": "RB80",
+      "auctionValue": 0.0,
+      "percentOwned": 3.23,
+      "injuryStatus": "OUT",
+      "injuryReport": {
+        "id": "649743",
+        "status": "Out",
+        "date": "2026-11-25T20:15Z",
+        "headline": "Johnson (ankle) has been ruled out  for Thursday's game against the Lions.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4426386/roschon-johnson",
+        "type": "Ankle",
+        "location": "Leg",
+        "detail": "Not Specified",
+        "side": "Not Specified",
+        "returnDate": "2026-12-06"
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/roschon-johnson/",
+        "available": false,
+        "fetchedAt": "2026-10-21T18:42:51.2042777Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
+          "overallRank": 214,
+          "positionRank": "RB65",
+          "average": 214.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 0.2,
+            "total": 1.7,
+            "games": 8,
+            "positionRank": "RB110"
+          },
+          "finish": {
+            "ppg": 0.0,
+            "total": 0.0,
+            "games": 10,
+            "positionRank": "RB164"
+          }
+        }
+      }
+    },
+    {
+      "id": 4430968,
+      "name": "Kimani Vidal",
+      "position": "RB",
+      "team": "LAC",
+      "boardRank": 341,
+      "espnRank": 341,
+      "draftRank": 313.0,
+      "adp": 169.75,
+      "positionRank": "RB81",
+      "auctionValue": 0.0,
+      "percentOwned": 10.94,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
-        "id": "649254",
+        "id": "649256",
         "status": "Active",
-        "date": "2026-11-23T01:22Z",
-        "headline": "Hurst caught five of seven targets for 56 yards and two touchdowns during Sunday's 31-21 loss to the Lions.",
+        "date": "2026-11-23T01:29Z",
+        "headline": "Vidal carried the ball seven times for 36 yards and caught both his targets for 18 yards in Sunday's 27-24 loss to the Jets.",
         "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/5220680/ted-hurst-iii",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4430968/kimani-vidal",
         "type": null,
         "location": null,
         "detail": null,
@@ -29890,9 +29423,227 @@ window.DRAFT_DATA = {
       },
       "injuryHistory": {
         "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/ted-hurst/",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/kimani-vidal/",
+        "available": false,
+        "fetchedAt": "2026-10-08T19:58:52.648974Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": {
+            "ppg": 9.3,
+            "total": 55.9,
+            "games": 6,
+            "positionRank": "RB30"
+          },
+          "finish": {
+            "ppg": 7.2,
+            "total": 65.0,
+            "games": 9,
+            "positionRank": "RB42"
+          }
+        }
+      }
+    },
+    {
+      "id": 4431492,
+      "name": "Roman Wilson",
+      "position": "WR",
+      "team": "PIT",
+      "boardRank": 342,
+      "espnRank": 342,
+      "draftRank": 1075.0,
+      "adp": 169.75,
+      "positionRank": "WR108",
+      "auctionValue": 0.0,
+      "percentOwned": 6.75,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "650310",
+        "status": "Active",
+        "date": "2026-11-28T21:54Z",
+        "headline": "Wilson brought in his lone target for 37 yards during the Steelers' 27-5 win over the Broncos on Friday.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4431492/roman-wilson",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/roman-wilson/",
         "available": false,
         "fetchedAt": "2026-11-25T23:40:15.6577212Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/wr?season=2025",
+          "overallRank": 262,
+          "positionRank": "WR81",
+          "average": 262.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 3.0,
+            "total": 24.4,
+            "games": 8,
+            "positionRank": "WR110"
+          },
+          "finish": {
+            "ppg": 1.4,
+            "total": 13.6,
+            "games": 10,
+            "positionRank": "WR135"
+          }
+        }
+      }
+    },
+    {
+      "id": 4426948,
+      "name": "Luke McCaffrey",
+      "position": "WR",
+      "team": "WSH",
+      "boardRank": 343,
+      "espnRank": 343,
+      "draftRank": 1141.0,
+      "adp": 169.75,
+      "positionRank": "WR109",
+      "auctionValue": 0.0,
+      "percentOwned": 0.36,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "648459",
+        "status": "Active",
+        "date": "2026-11-18T16:20Z",
+        "headline": "McCaffrey returned two punts for 13 yards and three kickoffs for 58 yards in Thursday's 24-21 win over the Giants.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4426948/luke-mccaffrey",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/luke-mccaffrey/",
+        "available": false,
+        "fetchedAt": "2026-10-26T19:58:41.3716305Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/wr?season=2025",
+          "overallRank": 298,
+          "positionRank": "WR91",
+          "average": 299.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 5.7,
+            "total": 51.3,
+            "games": 9,
+            "positionRank": "WR74"
+          },
+          "finish": {
+            "ppg": 0.0,
+            "total": 0.0,
+            "games": 9,
+            "positionRank": "WR219"
+          }
+        }
+      }
+    },
+    {
+      "id": 3044720,
+      "name": "Joshua Dobbs",
+      "position": "QB",
+      "team": "DET",
+      "boardRank": 344,
+      "espnRank": 344,
+      "draftRank": 1248.0,
+      "adp": 169.75,
+      "positionRank": "QB47",
+      "auctionValue": 0.0,
+      "percentOwned": 0.07,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/joshua-dobbs/",
+        "available": false,
+        "fetchedAt": "2026-08-11T15:17:49.3568126Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/qb?season=2025",
+          "overallRank": 341,
+          "positionRank": "QB43",
+          "average": 379.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 0.0,
+            "total": 0.1,
+            "games": 9,
+            "positionRank": "QB56"
+          },
+          "finish": {
+            "ppg": 0.2,
+            "total": 2.0,
+            "games": 9,
+            "positionRank": "QB58"
+          }
+        }
+      }
+    },
+    {
+      "id": 4870612,
+      "name": "Zachariah Branch",
+      "position": "WR",
+      "team": "ATL",
+      "boardRank": 345,
+      "espnRank": 345,
+      "draftRank": 307.0,
+      "adp": 169.76,
+      "positionRank": "WR110",
+      "auctionValue": 0.0,
+      "percentOwned": 0.98,
+      "injuryStatus": "OUT",
+      "injuryReport": {
+        "id": "-2086120",
+        "status": "Out",
+        "date": "2026-11-29T16:34Z",
+        "headline": "inactive",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4870612/zachariah-branch",
+        "type": "Hamstring",
+        "location": "Leg",
+        "detail": "Not Specified",
+        "side": "Not Specified",
+        "returnDate": "2026-12-06"
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/zachariah-branch/",
+        "available": false,
+        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
         "error": "History not fetched",
         "items": []
       },
@@ -29906,55 +29657,14 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 3043116,
-      "name": "Demarcus Robinson",
-      "position": "WR",
-      "team": "SF",
-      "boardRank": 346,
-      "espnRank": 346,
-      "draftRank": 1137.0,
-      "adp": 169.77,
-      "positionRank": "WR110",
-      "auctionValue": 0.0,
-      "percentOwned": 1.8,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": null,
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/demarcus-robinson/",
-        "available": false,
-        "fetchedAt": "2026-10-17T17:16:28.2709879Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": {
-            "ppg": 2.3,
-            "total": 20.8,
-            "games": 9,
-            "positionRank": "WR123"
-          },
-          "finish": {
-            "ppg": 4.2,
-            "total": 37.4,
-            "games": 9,
-            "positionRank": "WR86"
-          }
-        }
-      }
-    },
-    {
       "id": 3915486,
       "name": "Tyler Conklin",
       "position": "TE",
       "team": "DET",
-      "boardRank": 347,
-      "espnRank": 347,
+      "boardRank": 346,
+      "espnRank": 346,
       "draftRank": 1230.0,
-      "adp": 169.77,
+      "adp": 169.76,
       "positionRank": "TE43",
       "auctionValue": 0.0,
       "percentOwned": 0.05,
@@ -30006,133 +29716,15 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4426948,
-      "name": "Luke McCaffrey",
-      "position": "WR",
-      "team": "WSH",
-      "boardRank": 348,
-      "espnRank": 348,
-      "draftRank": 1141.0,
-      "adp": 169.78,
-      "positionRank": "WR111",
-      "auctionValue": 0.0,
-      "percentOwned": 0.36,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "648459",
-        "status": "Active",
-        "date": "2026-11-18T16:20Z",
-        "headline": "McCaffrey returned two punts for 13 yards and three kickoffs for 58 yards in Thursday's 24-21 win over the Giants.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4426948/luke-mccaffrey",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/luke-mccaffrey/",
-        "available": false,
-        "fetchedAt": "2026-10-26T19:58:41.3716305Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/wr?season=2025",
-          "overallRank": 298,
-          "positionRank": "WR91",
-          "average": 299.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 5.7,
-            "total": 51.3,
-            "games": 9,
-            "positionRank": "WR74"
-          },
-          "finish": {
-            "ppg": 0.0,
-            "total": 0.0,
-            "games": 9,
-            "positionRank": "WR219"
-          }
-        }
-      }
-    },
-    {
-      "id": 4426386,
-      "name": "Roschon Johnson",
-      "position": "RB",
-      "team": "CHI",
-      "boardRank": 349,
-      "espnRank": 349,
-      "draftRank": 1369.0,
-      "adp": 169.78,
-      "positionRank": "RB82",
-      "auctionValue": 0.0,
-      "percentOwned": 3.23,
-      "injuryStatus": "OUT",
-      "injuryReport": {
-        "id": "649743",
-        "status": "Out",
-        "date": "2026-11-25T20:15Z",
-        "headline": "Johnson (ankle) has been ruled out  for Thursday's game against the Lions.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4426386/roschon-johnson",
-        "type": "Ankle",
-        "location": "Leg",
-        "detail": "Not Specified",
-        "side": "Not Specified",
-        "returnDate": "2026-12-06"
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/roschon-johnson/",
-        "available": false,
-        "fetchedAt": "2026-10-21T18:42:51.2042777Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
-          "overallRank": 214,
-          "positionRank": "RB65",
-          "average": 214.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 0.2,
-            "total": 1.7,
-            "games": 8,
-            "positionRank": "RB110"
-          },
-          "finish": {
-            "ppg": 0.0,
-            "total": 0.0,
-            "games": 10,
-            "positionRank": "RB164"
-          }
-        }
-      }
-    },
-    {
       "id": 4241476,
       "name": "Tyrell Shavers",
       "position": "WR",
       "team": "BUF",
-      "boardRank": 350,
-      "espnRank": 350,
+      "boardRank": 347,
+      "espnRank": 347,
       "draftRank": 1400.0,
-      "adp": 169.78,
-      "positionRank": "WR112",
+      "adp": 169.76,
+      "positionRank": "WR111",
       "auctionValue": 0.0,
       "percentOwned": 0.06,
       "injuryStatus": "ACTIVE",
@@ -30177,15 +29769,300 @@ window.DRAFT_DATA = {
       }
     },
     {
+      "id": 3049899,
+      "name": "Younghoe Koo",
+      "position": "K",
+      "team": "FA",
+      "boardRank": 348,
+      "espnRank": 348,
+      "draftRank": 1749.0,
+      "adp": 169.76,
+      "positionRank": "K34",
+      "auctionValue": 0.0,
+      "percentOwned": 0.13,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/younghoe-koo/",
+        "available": false,
+        "fetchedAt": "2026-08-02T01:57:39.0878476Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/k?season=2025",
+          "overallRank": 172,
+          "positionRank": "K7",
+          "average": 172.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 4.0,
+            "total": 8.0,
+            "games": 2,
+            "positionRank": "K35"
+          },
+          "finish": {
+            "ppg": 4.4,
+            "total": 22.0,
+            "games": 5,
+            "positionRank": "K31"
+          }
+        }
+      }
+    },
+    {
+      "id": 4695404,
+      "name": "Isaiah Davis",
+      "position": "RB",
+      "team": "NYJ",
+      "boardRank": 349,
+      "espnRank": 349,
+      "draftRank": 347.0,
+      "adp": 169.77,
+      "positionRank": "RB82",
+      "auctionValue": 0.0,
+      "percentOwned": 0.86,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "649313",
+        "status": "Active",
+        "date": "2026-11-23T04:40Z",
+        "headline": "Davis didn't play an offensive snap in Sunday's 27-24 win over the Chargers.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4695404/isaiah-davis",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/isaiah-davis/",
+        "available": false,
+        "fetchedAt": "2026-11-16T23:45:39.3561965Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": {
+            "ppg": 4.8,
+            "total": 38.6,
+            "games": 8,
+            "positionRank": "RB52"
+          },
+          "finish": {
+            "ppg": 3.6,
+            "total": 32.6,
+            "games": 9,
+            "positionRank": "RB64"
+          }
+        }
+      }
+    },
+    {
+      "id": 5220680,
+      "name": "Ted Hurst III",
+      "position": "WR",
+      "team": "TB",
+      "boardRank": 350,
+      "espnRank": 350,
+      "draftRank": 397.0,
+      "adp": 169.77,
+      "positionRank": "WR112",
+      "auctionValue": 0.0,
+      "percentOwned": 3.29,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "649254",
+        "status": "Active",
+        "date": "2026-11-23T01:22Z",
+        "headline": "Hurst caught five of seven targets for 56 yards and two touchdowns during Sunday's 31-21 loss to the Lions.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/5220680/ted-hurst-iii",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/ted-hurst/",
+        "available": false,
+        "fetchedAt": "2026-11-25T23:40:15.6577212Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": null,
+          "finish": null
+        }
+      }
+    },
+    {
+      "id": 4245144,
+      "name": "Tay Martin",
+      "position": "WR",
+      "team": "DET",
+      "boardRank": 351,
+      "espnRank": 351,
+      "draftRank": 1182.0,
+      "adp": 169.77,
+      "positionRank": "WR113",
+      "auctionValue": 0.0,
+      "percentOwned": 0.04,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/tay-martin/",
+        "available": false,
+        "fetchedAt": "2026-11-20T22:15:35.8182734Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": {
+            "ppg": 1.4,
+            "total": 4.3,
+            "games": 3,
+            "positionRank": "WR147"
+          },
+          "finish": null
+        }
+      }
+    },
+    {
+      "id": 4708049,
+      "name": "Gavin Bartholomew",
+      "position": "TE",
+      "team": "MIN",
+      "boardRank": 352,
+      "espnRank": 352,
+      "draftRank": 1407.0,
+      "adp": 169.77,
+      "positionRank": "TE44",
+      "auctionValue": 0.0,
+      "percentOwned": 0.76,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "649530",
+        "status": "Active",
+        "date": "2026-11-24T03:12Z",
+        "headline": "Bartholomew caught one of three targets for five yards in Sunday night's 35-10 loss to the 49ers.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4708049/gavin-bartholomew",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/gavin-bartholomew/",
+        "available": false,
+        "fetchedAt": "2026-10-09T19:34:01.7458954Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/te?season=2025",
+          "overallRank": 441,
+          "positionRank": "TE88",
+          "average": 642.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 0.0,
+            "total": 0.0,
+            "games": 8,
+            "positionRank": "TE108"
+          },
+          "finish": {
+            "ppg": 0.0,
+            "total": 0.0,
+            "games": 10,
+            "positionRank": "TE119"
+          }
+        }
+      }
+    },
+    {
+      "id": 2969939,
+      "name": "Jameis Winston",
+      "position": "QB",
+      "team": "NYG",
+      "boardRank": 353,
+      "espnRank": 353,
+      "draftRank": 478.0,
+      "adp": 169.78,
+      "positionRank": "QB48",
+      "auctionValue": 0.0,
+      "percentOwned": 2.32,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/jameis-winston/",
+        "available": false,
+        "fetchedAt": "2026-08-02T01:57:39.0878476Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/qb?season=2025",
+          "overallRank": 321,
+          "positionRank": "QB40",
+          "average": 323.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 0.0,
+            "total": 0.0,
+            "games": 9,
+            "positionRank": "QB71"
+          },
+          "finish": {
+            "ppg": 4.8,
+            "total": 43.3,
+            "games": 9,
+            "positionRank": "QB35"
+          }
+        }
+      }
+    },
+    {
       "id": 4242433,
       "name": "Joshua Palmer",
       "position": "WR",
       "team": "BUF",
-      "boardRank": 351,
-      "espnRank": 351,
+      "boardRank": 354,
+      "espnRank": 354,
       "draftRank": 982.0,
-      "adp": 169.79,
-      "positionRank": "WR113",
+      "adp": 169.78,
+      "positionRank": "WR114",
       "auctionValue": 0.0,
       "percentOwned": 0.27,
       "injuryStatus": "INJURY_RESERVE",
@@ -30224,17 +30101,405 @@ window.DRAFT_DATA = {
       }
     },
     {
+      "id": 4575665,
+      "name": "Jacob Cowing",
+      "position": "WR",
+      "team": "SF",
+      "boardRank": 355,
+      "espnRank": 355,
+      "draftRank": 1205.0,
+      "adp": 169.78,
+      "positionRank": "WR115",
+      "auctionValue": 0.0,
+      "percentOwned": 0.16,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "649533",
+        "status": "Active",
+        "date": "2026-11-24T03:19Z",
+        "headline": "Cowing returned one punt for no gain during San Francisco's win over the Vikings on Sunday.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4575665/jacob-cowing",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/jacob-cowing/",
+        "available": false,
+        "fetchedAt": "2026-10-07T20:00:32.4061527Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": {
+            "ppg": 0.0,
+            "total": 0.0,
+            "games": 9,
+            "positionRank": "WR202"
+          },
+          "finish": {
+            "ppg": 0.0,
+            "total": 0.0,
+            "games": 9,
+            "positionRank": "WR207"
+          }
+        }
+      }
+    },
+    {
+      "id": 2580216,
+      "name": "DeAndre Carter",
+      "position": "WR",
+      "team": "DET",
+      "boardRank": 356,
+      "espnRank": 356,
+      "draftRank": 1604.0,
+      "adp": 169.78,
+      "positionRank": "WR116",
+      "auctionValue": 0.0,
+      "percentOwned": 0.02,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/deandre-carter/",
+        "available": false,
+        "fetchedAt": "2026-11-02T23:08:17.4111613Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": {
+            "ppg": 0.0,
+            "total": 0.0,
+            "games": 8,
+            "positionRank": "WR193"
+          },
+          "finish": {
+            "ppg": 0.0,
+            "total": 0.0,
+            "games": 9,
+            "positionRank": "WR198"
+          }
+        }
+      }
+    },
+    {
+      "id": 4686612,
+      "name": "Tre' Harris",
+      "position": "WR",
+      "team": "LAC",
+      "boardRank": 357,
+      "espnRank": 357,
+      "draftRank": 302.0,
+      "adp": 169.79,
+      "positionRank": "WR117",
+      "auctionValue": 0.0,
+      "percentOwned": 3.43,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "649255",
+        "status": "Active",
+        "date": "2026-11-23T01:23Z",
+        "headline": "Harris caught both his targets for 28 yards in Sunday's 27-24 loss to the Jets.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4686612/tre-harris",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/tre-harris/",
+        "available": false,
+        "fetchedAt": "2026-11-12T21:51:19.0516833Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/wr?season=2025",
+          "overallRank": 201,
+          "positionRank": "WR70",
+          "average": 201.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 3.5,
+            "total": 31.1,
+            "games": 9,
+            "positionRank": "WR102"
+          },
+          "finish": {
+            "ppg": 4.7,
+            "total": 42.1,
+            "games": 9,
+            "positionRank": "WR80"
+          }
+        }
+      }
+    },
+    {
+      "id": 4360516,
+      "name": "Tyrone Tracy Jr.",
+      "position": "RB",
+      "team": "NYG",
+      "boardRank": 358,
+      "espnRank": 358,
+      "draftRank": 351.0,
+      "adp": 169.79,
+      "positionRank": "RB83",
+      "auctionValue": 0.0,
+      "percentOwned": 3.0,
+      "injuryStatus": "INJURY_RESERVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/tyrone-tracy/",
+        "available": false,
+        "fetchedAt": "2026-11-12T21:51:19.0516833Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
+          "overallRank": 71,
+          "positionRank": "RB27",
+          "average": 71.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 5.0,
+            "total": 45.4,
+            "games": 9,
+            "positionRank": "RB49"
+          },
+          "finish": {
+            "ppg": 13.6,
+            "total": 122.1,
+            "games": 9,
+            "positionRank": "RB15"
+          }
+        }
+      }
+    },
+    {
+      "id": 4690070,
+      "name": "Mitchell Tinsley",
+      "position": "WR",
+      "team": "CIN",
+      "boardRank": 359,
+      "espnRank": 359,
+      "draftRank": 2211.0,
+      "adp": 169.79,
+      "positionRank": "WR118",
+      "auctionValue": 0.0,
+      "percentOwned": 0.04,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/mitchell-tinsley/",
+        "available": false,
+        "fetchedAt": "2026-11-02T23:08:17.4111613Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": {
+            "ppg": 1.5,
+            "total": 13.9,
+            "games": 9,
+            "positionRank": "WR140"
+          },
+          "finish": {
+            "ppg": 2.4,
+            "total": 21.4,
+            "games": 9,
+            "positionRank": "WR115"
+          }
+        }
+      }
+    },
+    {
+      "id": 4362921,
+      "name": "Tyquan Thornton",
+      "position": "WR",
+      "team": "KC",
+      "boardRank": 360,
+      "espnRank": 360,
+      "draftRank": 338.0,
+      "adp": 169.8,
+      "positionRank": "WR119",
+      "auctionValue": 0.0,
+      "percentOwned": 0.38,
+      "injuryStatus": "INJURY_RESERVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/tyquan-thornton/",
+        "available": false,
+        "fetchedAt": "2026-11-07T19:28:42.6599303Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": {
+            "ppg": 7.0,
+            "total": 63.1,
+            "games": 9,
+            "positionRank": "WR58"
+          },
+          "finish": {
+            "ppg": 2.0,
+            "total": 17.7,
+            "games": 9,
+            "positionRank": "WR121"
+          }
+        }
+      }
+    },
+    {
+      "id": 4808766,
+      "name": "Mason Taylor",
+      "position": "TE",
+      "team": "NYJ",
+      "boardRank": 361,
+      "espnRank": 361,
+      "draftRank": 464.0,
+      "adp": 169.8,
+      "positionRank": "TE45",
+      "auctionValue": 0.0,
+      "percentOwned": 4.24,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "649317",
+        "status": "Active",
+        "date": "2026-11-23T04:48Z",
+        "headline": "Taylor caught two passes for 25 yards on two targets in Sunday's 27-24 win over the Chargers.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4808766/mason-taylor",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/mason-taylor/",
+        "available": false,
+        "fetchedAt": "2026-10-03T18:00:10.9570616Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/te?season=2025",
+          "overallRank": 216,
+          "positionRank": "TE25",
+          "average": 216.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 7.6,
+            "total": 61.2,
+            "games": 8,
+            "positionRank": "TE23"
+          },
+          "finish": {
+            "ppg": 3.1,
+            "total": 27.7,
+            "games": 9,
+            "positionRank": "TE48"
+          }
+        }
+      }
+    },
+    {
+      "id": 4241372,
+      "name": "Hollywood Brown",
+      "position": "WR",
+      "team": "FA",
+      "boardRank": 362,
+      "espnRank": 362,
+      "draftRank": 1047.0,
+      "adp": 169.8,
+      "positionRank": "WR120",
+      "auctionValue": 0.0,
+      "percentOwned": 0.17,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/hollywood-brown/",
+        "available": false,
+        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/wr?season=2025",
+          "overallRank": 164,
+          "positionRank": "WR59",
+          "average": 164.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 10.8,
+            "total": 96.9,
+            "games": 9,
+            "positionRank": "WR35"
+          },
+          "finish": {
+            "ppg": 5.6,
+            "total": 50.1,
+            "games": 9,
+            "positionRank": "WR69"
+          }
+        }
+      }
+    },
+    {
       "id": 4565185,
       "name": "Tai Felton",
       "position": "WR",
       "team": "MIN",
-      "boardRank": 352,
-      "espnRank": 352,
+      "boardRank": 363,
+      "espnRank": 363,
       "draftRank": 1234.0,
-      "adp": 169.79,
-      "positionRank": "WR114",
+      "adp": 169.8,
+      "positionRank": "WR121",
       "auctionValue": 0.0,
-      "percentOwned": 0.48,
+      "percentOwned": 0.53,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "650124",
@@ -30277,22 +30542,75 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 3049899,
-      "name": "Younghoe Koo",
-      "position": "K",
-      "team": "FA",
-      "boardRank": 353,
-      "espnRank": 353,
-      "draftRank": 1749.0,
-      "adp": 169.79,
-      "positionRank": "K34",
+      "id": 4911851,
+      "name": "LeQuint Allen Jr.",
+      "position": "RB",
+      "team": "JAX",
+      "boardRank": 364,
+      "espnRank": 364,
+      "draftRank": 349.0,
+      "adp": 169.81,
+      "positionRank": "RB84",
       "auctionValue": 0.0,
-      "percentOwned": 0.13,
+      "percentOwned": 0.3,
       "injuryStatus": "ACTIVE",
       "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/younghoe-koo/",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/lequint-allen/",
+        "available": false,
+        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": {
+            "ppg": 1.6,
+            "total": 12.7,
+            "games": 8,
+            "positionRank": "RB80"
+          },
+          "finish": {
+            "ppg": 1.4,
+            "total": 14.2,
+            "games": 10,
+            "positionRank": "RB83"
+          }
+        }
+      }
+    },
+    {
+      "id": 4683153,
+      "name": "Skyler Bell",
+      "position": "WR",
+      "team": "BUF",
+      "boardRank": 365,
+      "espnRank": 365,
+      "draftRank": 1048.0,
+      "adp": 169.81,
+      "positionRank": "WR122",
+      "auctionValue": 0.0,
+      "percentOwned": 0.21,
+      "injuryStatus": "OUT",
+      "injuryReport": {
+        "id": "-2085071",
+        "status": "Out",
+        "date": "2026-11-26T23:53Z",
+        "headline": "inactive",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4683153/skyler-bell",
+        "type": "Coach's Decision",
+        "location": "Other",
+        "detail": "Not Specified",
+        "side": "Not Specified",
+        "returnDate": "2026-12-06"
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/skyler-bell/",
         "available": false,
         "fetchedAt": "2026-08-02T01:57:39.0878476Z",
         "error": "History not fetched",
@@ -30300,26 +30618,10 @@ window.DRAFT_DATA = {
       },
       "previousSeason": {
         "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/k?season=2025",
-          "overallRank": 172,
-          "positionRank": "K7",
-          "average": 172.0
-        },
+        "adp": null,
         "splits": {
-          "start": {
-            "ppg": 4.0,
-            "total": 8.0,
-            "games": 2,
-            "positionRank": "K35"
-          },
-          "finish": {
-            "ppg": 4.4,
-            "total": 22.0,
-            "games": 5,
-            "positionRank": "K31"
-          }
+          "start": null,
+          "finish": null
         }
       }
     },
@@ -30328,11 +30630,11 @@ window.DRAFT_DATA = {
       "name": "Tutu Atwell",
       "position": "WR",
       "team": "LAR",
-      "boardRank": 354,
-      "espnRank": 354,
+      "boardRank": 366,
+      "espnRank": 366,
       "draftRank": 1059.0,
-      "adp": 169.8,
-      "positionRank": "WR115",
+      "adp": 169.81,
+      "positionRank": "WR123",
       "auctionValue": 0.0,
       "percentOwned": 6.99,
       "injuryStatus": "ACTIVE",
@@ -30383,25 +30685,25 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4431492,
-      "name": "Roman Wilson",
+      "id": 4686472,
+      "name": "Marvin Mims Jr.",
       "position": "WR",
-      "team": "PIT",
-      "boardRank": 355,
-      "espnRank": 355,
-      "draftRank": 1075.0,
-      "adp": 169.8,
-      "positionRank": "WR116",
+      "team": "DEN",
+      "boardRank": 367,
+      "espnRank": 367,
+      "draftRank": 382.0,
+      "adp": 169.82,
+      "positionRank": "WR124",
       "auctionValue": 0.0,
-      "percentOwned": 6.75,
+      "percentOwned": 0.63,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
-        "id": "650310",
+        "id": "650362",
         "status": "Active",
-        "date": "2026-11-28T21:54Z",
-        "headline": "Wilson brought in his lone target for 37 yards during the Steelers' 27-5 win over the Broncos on Friday.",
+        "date": "2026-11-29T02:03Z",
+        "headline": "Mims wasn't targeted in Friday's loss to the Steelers. He rushed one time for minus-2 yards.",
         "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4431492/roman-wilson",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4686472/marvin-mims-jr",
         "type": null,
         "location": null,
         "detail": null,
@@ -30410,9 +30712,9 @@ window.DRAFT_DATA = {
       },
       "injuryHistory": {
         "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/roman-wilson/",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/marvin-mims/",
         "available": false,
-        "fetchedAt": "2026-11-25T23:40:15.6577212Z",
+        "fetchedAt": "2026-11-17T22:57:28.0336505Z",
         "error": "History not fetched",
         "items": []
       },
@@ -30421,98 +30723,45 @@ window.DRAFT_DATA = {
         "adp": {
           "source": "FantasyData historical 2025 PPR ADP",
           "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/wr?season=2025",
-          "overallRank": 262,
-          "positionRank": "WR81",
-          "average": 262.0
+          "overallRank": 144,
+          "positionRank": "WR54",
+          "average": 144.0
         },
         "splits": {
           "start": {
-            "ppg": 3.0,
-            "total": 24.4,
-            "games": 8,
-            "positionRank": "WR110"
+            "ppg": 6.8,
+            "total": 60.8,
+            "games": 9,
+            "positionRank": "WR62"
           },
           "finish": {
-            "ppg": 1.4,
-            "total": 13.6,
-            "games": 10,
-            "positionRank": "WR135"
+            "ppg": 3.6,
+            "total": 32.2,
+            "games": 9,
+            "positionRank": "WR95"
           }
         }
       }
     },
     {
-      "id": 4695193,
-      "name": "Efton Chism III",
-      "position": "WR",
-      "team": "NE",
-      "boardRank": 356,
-      "espnRank": 356,
-      "draftRank": 1209.0,
-      "adp": 169.8,
-      "positionRank": "WR117",
+      "id": 4427834,
+      "name": "Erick All Jr.",
+      "position": "TE",
+      "team": "CIN",
+      "boardRank": 368,
+      "espnRank": 368,
+      "draftRank": 449.0,
+      "adp": 169.82,
+      "positionRank": "TE46",
       "auctionValue": 0.0,
-      "percentOwned": 1.27,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "648393",
-        "status": "Active",
-        "date": "2026-11-18T02:02Z",
-        "headline": "Chism did not catch his only target during the Patriots' 35-10 loss against the Lions in Munich in Week 10.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4695193/efton-chism-iii",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/efton-chism/",
-        "available": false,
-        "fetchedAt": "2026-11-22T21:05:31.7780831Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": {
-            "ppg": 0.0,
-            "total": 0.0,
-            "games": 9,
-            "positionRank": "WR198"
-          },
-          "finish": {
-            "ppg": 1.8,
-            "total": 16.5,
-            "games": 9,
-            "positionRank": "WR126"
-          }
-        }
-      }
-    },
-    {
-      "id": 2580216,
-      "name": "DeAndre Carter",
-      "position": "WR",
-      "team": "DET",
-      "boardRank": 357,
-      "espnRank": 357,
-      "draftRank": 1604.0,
-      "adp": 169.8,
-      "positionRank": "WR118",
-      "auctionValue": 0.0,
-      "percentOwned": 0.02,
-      "injuryStatus": "ACTIVE",
+      "percentOwned": 0.09,
+      "injuryStatus": "INJURY_RESERVE",
       "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/deandre-carter/",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/erick-all/",
         "available": false,
-        "fetchedAt": "2026-11-02T23:08:17.4111613Z",
+        "fetchedAt": "2026-11-25T23:40:15.6577212Z",
         "error": "History not fetched",
         "items": []
       },
@@ -30523,14 +30772,14 @@ window.DRAFT_DATA = {
           "start": {
             "ppg": 0.0,
             "total": 0.0,
-            "games": 8,
-            "positionRank": "WR193"
+            "games": 9,
+            "positionRank": "TE107"
           },
           "finish": {
             "ppg": 0.0,
             "total": 0.0,
             "games": 9,
-            "positionRank": "WR198"
+            "positionRank": "TE118"
           }
         }
       }
@@ -30540,13 +30789,13 @@ window.DRAFT_DATA = {
       "name": "Chad Ryland",
       "position": "K",
       "team": "ARI",
-      "boardRank": 358,
-      "espnRank": 358,
+      "boardRank": 369,
+      "espnRank": 369,
       "draftRank": 507.0,
-      "adp": 169.81,
+      "adp": 169.82,
       "positionRank": "K35",
       "auctionValue": 0.0,
-      "percentOwned": 15.93,
+      "percentOwned": 15.66,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "649441",
@@ -30595,29 +30844,123 @@ window.DRAFT_DATA = {
       }
     },
     {
+      "id": 4259619,
+      "name": "Blake Grupe",
+      "position": "K",
+      "team": "LAR",
+      "boardRank": 370,
+      "espnRank": 370,
+      "draftRank": 509.0,
+      "adp": 169.82,
+      "positionRank": "K36",
+      "auctionValue": 0.0,
+      "percentOwned": 0.55,
+      "injuryStatus": "INJURY_RESERVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/blake-grupe/",
+        "available": false,
+        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/k?season=2025",
+          "overallRank": 446,
+          "positionRank": "K36",
+          "average": 660.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 6.9,
+            "total": 62.0,
+            "games": 9,
+            "positionRank": "K22"
+          },
+          "finish": {
+            "ppg": 7.1,
+            "total": 64.0,
+            "games": 9,
+            "positionRank": "K19"
+          }
+        }
+      }
+    },
+    {
+      "id": 4573699,
+      "name": "Jackson Hawes",
+      "position": "TE",
+      "team": "BUF",
+      "boardRank": 371,
+      "espnRank": 371,
+      "draftRank": 1084.0,
+      "adp": 169.82,
+      "positionRank": "TE47",
+      "auctionValue": 0.0,
+      "percentOwned": 0.07,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/jackson-hawes/",
+        "available": false,
+        "fetchedAt": "2026-11-02T23:08:17.4111613Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/te?season=2025",
+          "overallRank": 433,
+          "positionRank": "TE82",
+          "average": 628.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 2.7,
+            "total": 21.7,
+            "games": 8,
+            "positionRank": "TE54"
+          },
+          "finish": {
+            "ppg": 3.4,
+            "total": 33.8,
+            "games": 10,
+            "positionRank": "TE43"
+          }
+        }
+      }
+    },
+    {
       "id": 5082630,
       "name": "Jalen Royals",
       "position": "WR",
       "team": "KC",
-      "boardRank": 359,
-      "espnRank": 359,
+      "boardRank": 372,
+      "espnRank": 372,
       "draftRank": 1142.0,
-      "adp": 169.81,
-      "positionRank": "WR119",
+      "adp": 169.82,
+      "positionRank": "WR125",
       "auctionValue": 0.0,
       "percentOwned": 0.24,
       "injuryStatus": "QUESTIONABLE",
       "injuryReport": {
-        "id": "650070",
+        "id": "650415",
         "status": "Questionable",
-        "date": "2026-11-27T05:17Z",
-        "headline": "Head coach Andy Reid said Royals suffered a sprained ankle during Thursday's 13-10 loss in Buffalo, Charles Goldman of AtoZSports.com reports.",
+        "date": "2026-11-29T17:52Z",
+        "headline": "Chiefs head coach Andy Reid said that Royals (ankle) won't participate in Sunday's practice, Sam McDowell of The Kansas City Star reports.",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/5082630/jalen-royals",
         "type": "Ankle",
         "location": "Leg",
         "detail": "Sprain",
-        "side": "Not Specified",
+        "side": "Left",
         "returnDate": "2026-12-03"
       },
       "injuryHistory": {
@@ -30658,10 +31001,10 @@ window.DRAFT_DATA = {
       "name": "Kyle McCord",
       "position": "QB",
       "team": "MIA",
-      "boardRank": 360,
-      "espnRank": 360,
+      "boardRank": 373,
+      "espnRank": 373,
       "draftRank": 1266.0,
-      "adp": 169.81,
+      "adp": 169.82,
       "positionRank": "QB49",
       "auctionValue": 0.0,
       "percentOwned": 1.16,
@@ -30691,14 +31034,45 @@ window.DRAFT_DATA = {
       }
     },
     {
+      "id": 4431431,
+      "name": "Corey Kiner",
+      "position": "RB",
+      "team": "NE",
+      "boardRank": 374,
+      "espnRank": 374,
+      "draftRank": 1294.0,
+      "adp": 169.82,
+      "positionRank": "RB85",
+      "auctionValue": 0.0,
+      "percentOwned": 15.1,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/corey-kiner/",
+        "available": false,
+        "fetchedAt": "2026-11-08T19:44:20.4726496Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": null,
+          "finish": null
+        }
+      }
+    },
+    {
       "id": 15168,
       "name": "Case Keenum",
       "position": "QB",
       "team": "CHI",
-      "boardRank": 361,
-      "espnRank": 361,
+      "boardRank": 375,
+      "espnRank": 375,
       "draftRank": 1339.0,
-      "adp": 169.81,
+      "adp": 169.82,
       "positionRank": "QB50",
       "auctionValue": 0.0,
       "percentOwned": 0.23,
@@ -30750,329 +31124,15 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4686612,
-      "name": "Tre' Harris",
-      "position": "WR",
-      "team": "LAC",
-      "boardRank": 362,
-      "espnRank": 362,
-      "draftRank": 302.0,
-      "adp": 169.82,
-      "positionRank": "WR120",
-      "auctionValue": 0.0,
-      "percentOwned": 3.54,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649255",
-        "status": "Active",
-        "date": "2026-11-23T01:23Z",
-        "headline": "Harris caught both his targets for 28 yards in Sunday's 27-24 loss to the Jets.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4686612/tre-harris",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/tre-harris/",
-        "available": false,
-        "fetchedAt": "2026-11-12T21:51:19.0516833Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/wr?season=2025",
-          "overallRank": 201,
-          "positionRank": "WR70",
-          "average": 201.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 3.5,
-            "total": 31.1,
-            "games": 9,
-            "positionRank": "WR102"
-          },
-          "finish": {
-            "ppg": 4.7,
-            "total": 42.1,
-            "games": 9,
-            "positionRank": "WR80"
-          }
-        }
-      }
-    },
-    {
-      "id": 4808766,
-      "name": "Mason Taylor",
-      "position": "TE",
-      "team": "NYJ",
-      "boardRank": 363,
-      "espnRank": 363,
-      "draftRank": 464.0,
-      "adp": 169.82,
-      "positionRank": "TE44",
-      "auctionValue": 0.0,
-      "percentOwned": 4.35,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649317",
-        "status": "Active",
-        "date": "2026-11-23T04:48Z",
-        "headline": "Taylor caught two passes for 25 yards on two targets in Sunday's 27-24 win over the Chargers.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4808766/mason-taylor",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/mason-taylor/",
-        "available": false,
-        "fetchedAt": "2026-10-03T18:00:10.9570616Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/te?season=2025",
-          "overallRank": 216,
-          "positionRank": "TE25",
-          "average": 216.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 7.6,
-            "total": 61.2,
-            "games": 8,
-            "positionRank": "TE23"
-          },
-          "finish": {
-            "ppg": 3.1,
-            "total": 27.7,
-            "games": 9,
-            "positionRank": "TE48"
-          }
-        }
-      }
-    },
-    {
-      "id": 4575665,
-      "name": "Jacob Cowing",
-      "position": "WR",
-      "team": "SF",
-      "boardRank": 364,
-      "espnRank": 364,
-      "draftRank": 1205.0,
-      "adp": 169.82,
-      "positionRank": "WR121",
-      "auctionValue": 0.0,
-      "percentOwned": 0.17,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649533",
-        "status": "Active",
-        "date": "2026-11-24T03:19Z",
-        "headline": "Cowing returned one punt for no gain during San Francisco's win over the Vikings on Sunday.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4575665/jacob-cowing",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/jacob-cowing/",
-        "available": false,
-        "fetchedAt": "2026-10-07T20:00:32.4061527Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": {
-            "ppg": 0.0,
-            "total": 0.0,
-            "games": 9,
-            "positionRank": "WR202"
-          },
-          "finish": {
-            "ppg": 0.0,
-            "total": 0.0,
-            "games": 9,
-            "positionRank": "WR207"
-          }
-        }
-      }
-    },
-    {
-      "id": 4431431,
-      "name": "Corey Kiner",
-      "position": "RB",
-      "team": "NE",
-      "boardRank": 365,
-      "espnRank": 365,
-      "draftRank": 1294.0,
-      "adp": 169.82,
-      "positionRank": "RB83",
-      "auctionValue": 0.0,
-      "percentOwned": 15.56,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": null,
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/corey-kiner/",
-        "available": false,
-        "fetchedAt": "2026-11-08T19:44:20.4726496Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": null,
-          "finish": null
-        }
-      }
-    },
-    {
-      "id": 4039057,
-      "name": "Lil'Jordan Humphrey",
-      "position": "WR",
-      "team": "DEN",
-      "boardRank": 366,
-      "espnRank": 366,
-      "draftRank": 1340.0,
-      "adp": 169.82,
-      "positionRank": "WR122",
-      "auctionValue": 0.0,
-      "percentOwned": 0.08,
-      "injuryStatus": "OUT",
-      "injuryReport": {
-        "id": "-2085339",
-        "status": "Out",
-        "date": "2026-11-27T18:39Z",
-        "headline": "inactive",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4039057/liljordan-humphrey",
-        "type": "Coach's Decision",
-        "location": "Other",
-        "detail": "Not Specified",
-        "side": "Not Specified",
-        "returnDate": "2026-12-06"
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/liljordan-humphrey/",
-        "available": false,
-        "fetchedAt": "2026-08-02T01:57:39.0878476Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": {
-            "ppg": 2.4,
-            "total": 9.5,
-            "games": 4,
-            "positionRank": "WR122"
-          },
-          "finish": {
-            "ppg": 2.8,
-            "total": 25.1,
-            "games": 9,
-            "positionRank": "WR108"
-          }
-        }
-      }
-    },
-    {
-      "id": 4708049,
-      "name": "Gavin Bartholomew",
-      "position": "TE",
-      "team": "MIN",
-      "boardRank": 367,
-      "espnRank": 367,
-      "draftRank": 1407.0,
-      "adp": 169.82,
-      "positionRank": "TE45",
-      "auctionValue": 0.0,
-      "percentOwned": 0.78,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649530",
-        "status": "Active",
-        "date": "2026-11-24T03:12Z",
-        "headline": "Bartholomew caught one of three targets for five yards in Sunday night's 35-10 loss to the 49ers.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4708049/gavin-bartholomew",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/gavin-bartholomew/",
-        "available": false,
-        "fetchedAt": "2026-10-09T19:34:01.7458954Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/te?season=2025",
-          "overallRank": 441,
-          "positionRank": "TE88",
-          "average": 642.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 0.0,
-            "total": 0.0,
-            "games": 8,
-            "positionRank": "TE108"
-          },
-          "finish": {
-            "ppg": 0.0,
-            "total": 0.0,
-            "games": 10,
-            "positionRank": "TE119"
-          }
-        }
-      }
-    },
-    {
       "id": 4429202,
       "name": "Israel Abanikanda",
       "position": "RB",
       "team": "DAL",
-      "boardRank": 368,
-      "espnRank": 368,
+      "boardRank": 376,
+      "espnRank": 376,
       "draftRank": 2131.0,
       "adp": 169.82,
-      "positionRank": "RB84",
+      "positionRank": "RB86",
       "auctionValue": 0.0,
       "percentOwned": 0.21,
       "injuryStatus": "ACTIVE",
@@ -31095,77 +31155,83 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 2991662,
-      "name": "Mack Hollins",
-      "position": "WR",
-      "team": "NE",
-      "boardRank": 369,
-      "espnRank": 369,
-      "draftRank": 422.0,
+      "id": 4429148,
+      "name": "Theo Johnson",
+      "position": "TE",
+      "team": "NYG",
+      "boardRank": 377,
+      "espnRank": 377,
+      "draftRank": 465.0,
       "adp": 169.83,
-      "positionRank": "WR123",
+      "positionRank": "TE48",
       "auctionValue": 0.0,
-      "percentOwned": 15.77,
-      "injuryStatus": "ACTIVE",
+      "percentOwned": 0.16,
+      "injuryStatus": "OUT",
       "injuryReport": {
-        "id": "650120",
-        "status": "Active",
-        "date": "2026-11-27T20:16Z",
-        "headline": "Hollins is set to work in a starting role Sunday against the Chargers, as A.J. Brown (hamstring) and Romeo Doubs (shoulder, IR) won't play.",
+        "id": "650395",
+        "status": "Out",
+        "date": "2026-11-29T16:47Z",
+        "headline": "Johnson (coach's decision) is a healthy inactive for Sunday's game against the Colts, Dan Salomone of the Giants' official site reports.",
         "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/2991662/mack-hollins",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4429148/theo-johnson",
+        "type": "Coach's Decision",
+        "location": "Other",
+        "detail": "Not Specified",
+        "side": "Not Specified",
+        "returnDate": "2026-12-06"
       },
       "injuryHistory": {
         "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/mack-hollins/",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/theo-johnson/",
         "available": false,
-        "fetchedAt": "2026-11-14T19:57:37.4639686Z",
+        "fetchedAt": "2026-10-03T18:00:10.9570616Z",
         "error": "History not fetched",
         "items": []
       },
       "previousSeason": {
         "season": 2025,
-        "adp": null,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/te?season=2025",
+          "overallRank": 295,
+          "positionRank": "TE37",
+          "average": 296.0
+        },
         "splits": {
           "start": {
-            "ppg": 6.0,
-            "total": 54.1,
+            "ppg": 8.9,
+            "total": 79.9,
             "games": 9,
-            "positionRank": "WR70"
+            "positionRank": "TE19"
           },
           "finish": {
-            "ppg": 6.9,
-            "total": 62.2,
+            "ppg": 6.6,
+            "total": 59.6,
             "games": 9,
-            "positionRank": "WR52"
+            "positionRank": "TE23"
           }
         }
       }
     },
     {
-      "id": 14163,
-      "name": "Tyrod Taylor",
+      "id": 4434153,
+      "name": "Tyson Bagent",
       "position": "QB",
-      "team": "GB",
-      "boardRank": 370,
-      "espnRank": 370,
-      "draftRank": 1224.0,
+      "team": "CHI",
+      "boardRank": 378,
+      "espnRank": 378,
+      "draftRank": 486.0,
       "adp": 169.83,
       "positionRank": "QB51",
       "auctionValue": 0.0,
-      "percentOwned": 0.07,
+      "percentOwned": 0.28,
       "injuryStatus": "ACTIVE",
       "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/tyrod-taylor/",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/tyson-bagent/",
         "available": false,
-        "fetchedAt": "2026-10-17T17:16:28.2709879Z",
+        "fetchedAt": "2026-11-18T22:37:14.2319626Z",
         "error": "History not fetched",
         "items": []
       },
@@ -31174,87 +31240,46 @@ window.DRAFT_DATA = {
         "adp": {
           "source": "FantasyData historical 2025 PPR ADP",
           "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/qb?season=2025",
-          "overallRank": 460,
-          "positionRank": "QB92",
-          "average": 705.0
+          "overallRank": 387,
+          "positionRank": "QB65",
+          "average": 487.0
         },
         "splits": {
           "start": {
-            "ppg": 3.4,
-            "total": 27.2,
+            "ppg": 0.3,
+            "total": 2.6,
             "games": 8,
-            "positionRank": "QB40"
+            "positionRank": "QB48"
           },
           "finish": {
-            "ppg": 3.6,
-            "total": 32.3,
-            "games": 9,
-            "positionRank": "QB39"
+            "ppg": 0.1,
+            "total": 0.8,
+            "games": 10,
+            "positionRank": "QB60"
           }
         }
       }
     },
     {
-      "id": 4690070,
-      "name": "Mitchell Tinsley",
+      "id": 4695193,
+      "name": "Efton Chism III",
       "position": "WR",
-      "team": "CIN",
-      "boardRank": 371,
-      "espnRank": 371,
-      "draftRank": 2211.0,
+      "team": "NE",
+      "boardRank": 379,
+      "espnRank": 379,
+      "draftRank": 1209.0,
       "adp": 169.83,
-      "positionRank": "WR124",
+      "positionRank": "WR126",
       "auctionValue": 0.0,
-      "percentOwned": 0.04,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": null,
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/mitchell-tinsley/",
-        "available": false,
-        "fetchedAt": "2026-11-02T23:08:17.4111613Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": {
-            "ppg": 1.5,
-            "total": 13.9,
-            "games": 9,
-            "positionRank": "WR140"
-          },
-          "finish": {
-            "ppg": 2.4,
-            "total": 21.4,
-            "games": 9,
-            "positionRank": "WR115"
-          }
-        }
-      }
-    },
-    {
-      "id": 4367209,
-      "name": "Greg Dulcich",
-      "position": "TE",
-      "team": "MIA",
-      "boardRank": 372,
-      "espnRank": 372,
-      "draftRank": 372.0,
-      "adp": 169.84,
-      "positionRank": "TE46",
-      "auctionValue": 0.0,
-      "percentOwned": 2.14,
+      "percentOwned": 1.25,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
-        "id": "649305",
+        "id": "648393",
         "status": "Active",
-        "date": "2026-11-23T04:15Z",
-        "headline": "Dulcich caught two of seven targets for 12 yards during Sunday's 26-9 loss to the Bills.",
+        "date": "2026-11-18T02:02Z",
+        "headline": "Chism did not catch his only target during the Patriots' 35-10 loss against the Lions in Munich in Week 10.",
         "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4367209/greg-dulcich",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4695193/efton-chism-iii",
         "type": null,
         "location": null,
         "detail": null,
@@ -31263,9 +31288,9 @@ window.DRAFT_DATA = {
       },
       "injuryHistory": {
         "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/greg-dulcich/",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/efton-chism/",
         "available": false,
-        "fetchedAt": "2026-11-20T22:15:35.8182734Z",
+        "fetchedAt": "2026-11-22T21:05:31.7780831Z",
         "error": "History not fetched",
         "items": []
       },
@@ -31274,64 +31299,60 @@ window.DRAFT_DATA = {
         "adp": null,
         "splits": {
           "start": {
-            "ppg": 5.0,
-            "total": 9.9,
-            "games": 2,
-            "positionRank": "TE35"
+            "ppg": 0.0,
+            "total": 0.0,
+            "games": 9,
+            "positionRank": "WR198"
           },
           "finish": {
-            "ppg": 7.0,
-            "total": 62.8,
+            "ppg": 1.8,
+            "total": 16.5,
             "games": 9,
-            "positionRank": "TE21"
+            "positionRank": "WR126"
           }
         }
       }
     },
     {
-      "id": 4241372,
-      "name": "Hollywood Brown",
+      "id": 4879194,
+      "name": "Josh Cameron",
       "position": "WR",
-      "team": "FA",
-      "boardRank": 373,
-      "espnRank": 373,
-      "draftRank": 1047.0,
-      "adp": 169.84,
-      "positionRank": "WR125",
+      "team": "JAX",
+      "boardRank": 380,
+      "espnRank": 380,
+      "draftRank": 1235.0,
+      "adp": 169.83,
+      "positionRank": "WR127",
       "auctionValue": 0.0,
-      "percentOwned": 0.17,
+      "percentOwned": 17.96,
       "injuryStatus": "ACTIVE",
-      "injuryReport": null,
+      "injuryReport": {
+        "id": "650138",
+        "status": "Active",
+        "date": "2026-11-27T21:21Z",
+        "headline": "Cameron is in line to handle a larger role Sunday against the Titans, as Demetrius Harvey of the Florida Times-Union reports that Parker Washington...",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4879194/josh-cameron",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
       "injuryHistory": {
         "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/hollywood-brown/",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/josh-cameron/",
         "available": false,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
         "error": "History not fetched",
         "items": []
       },
       "previousSeason": {
         "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/wr?season=2025",
-          "overallRank": 164,
-          "positionRank": "WR59",
-          "average": 164.0
-        },
+        "adp": null,
         "splits": {
-          "start": {
-            "ppg": 10.8,
-            "total": 96.9,
-            "games": 9,
-            "positionRank": "WR35"
-          },
-          "finish": {
-            "ppg": 5.6,
-            "total": 50.1,
-            "games": 9,
-            "positionRank": "WR69"
-          }
+          "start": null,
+          "finish": null
         }
       }
     },
@@ -31340,11 +31361,11 @@ window.DRAFT_DATA = {
       "name": "Austin Seibert",
       "position": "K",
       "team": "FA",
-      "boardRank": 374,
-      "espnRank": 374,
+      "boardRank": 381,
+      "espnRank": 381,
       "draftRank": 1715.0,
-      "adp": 169.84,
-      "positionRank": "K36",
+      "adp": 169.83,
+      "positionRank": "K37",
       "auctionValue": 0.0,
       "percentOwned": 0.02,
       "injuryStatus": "ACTIVE",
@@ -31367,99 +31388,15 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 15965,
-      "name": "Dustin Hopkins",
-      "position": "K",
-      "team": "FA",
-      "boardRank": 375,
-      "espnRank": 375,
-      "draftRank": 1770.0,
-      "adp": 169.84,
-      "positionRank": "K37",
-      "auctionValue": 0.0,
-      "percentOwned": 0.02,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": null,
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/dustin-hopkins/",
-        "available": false,
-        "fetchedAt": "2026-11-19T22:41:12.0053451Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/k?season=2025",
-          "overallRank": 431,
-          "positionRank": "K34",
-          "average": 625.0
-        },
-        "splits": {
-          "start": null,
-          "finish": null
-        }
-      }
-    },
-    {
-      "id": 14881,
-      "name": "Russell Wilson",
-      "position": "QB",
-      "team": "FA",
-      "boardRank": 376,
-      "espnRank": 376,
-      "draftRank": 1772.0,
-      "adp": 169.84,
-      "positionRank": "QB52",
-      "auctionValue": 0.0,
-      "percentOwned": 0.04,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": null,
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/russell-wilson/",
-        "available": false,
-        "fetchedAt": "2026-11-27T23:31:03.0478115Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/qb?season=2025",
-          "overallRank": 259,
-          "positionRank": "QB32",
-          "average": 259.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 5.2,
-            "total": 46.8,
-            "games": 9,
-            "positionRank": "QB38"
-          },
-          "finish": {
-            "ppg": 0.3,
-            "total": 3.0,
-            "games": 9,
-            "positionRank": "QB56"
-          }
-        }
-      }
-    },
-    {
       "id": 4243315,
       "name": "Salvon Ahmed",
       "position": "RB",
       "team": "CHI",
-      "boardRank": 377,
-      "espnRank": 377,
+      "boardRank": 382,
+      "espnRank": 382,
       "draftRank": 1864.0,
-      "adp": 169.84,
-      "positionRank": "RB85",
+      "adp": 169.83,
+      "positionRank": "RB87",
       "auctionValue": 0.0,
       "percentOwned": 0.03,
       "injuryStatus": "ACTIVE",
@@ -31510,22 +31447,93 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4360516,
-      "name": "Tyrone Tracy Jr.",
-      "position": "RB",
-      "team": "NYG",
-      "boardRank": 378,
-      "espnRank": 378,
-      "draftRank": 351.0,
-      "adp": 169.85,
-      "positionRank": "RB86",
+      "id": 4430034,
+      "name": "Xavier Legette",
+      "position": "WR",
+      "team": "CAR",
+      "boardRank": 383,
+      "espnRank": 383,
+      "draftRank": 330.0,
+      "adp": 169.84,
+      "positionRank": "WR128",
       "auctionValue": 0.0,
-      "percentOwned": 3.01,
-      "injuryStatus": "INJURY_RESERVE",
-      "injuryReport": null,
+      "percentOwned": 0.54,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "649536",
+        "status": "Active",
+        "date": "2026-11-24T03:24Z",
+        "headline": "Legette did not play an offensive snap in Sunday's 35-33 win over the Ravens.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4430034/xavier-legette",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
       "injuryHistory": {
         "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/tyrone-tracy/",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/xavier-legette/",
+        "available": false,
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/wr?season=2025",
+          "overallRank": 169,
+          "positionRank": "WR61",
+          "average": 169.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 5.6,
+            "total": 50.1,
+            "games": 9,
+            "positionRank": "WR76"
+          },
+          "finish": {
+            "ppg": 4.7,
+            "total": 42.4,
+            "games": 9,
+            "positionRank": "WR79"
+          }
+        }
+      }
+    },
+    {
+      "id": 3123076,
+      "name": "David Njoku",
+      "position": "TE",
+      "team": "LAC",
+      "boardRank": 384,
+      "espnRank": 384,
+      "draftRank": 417.0,
+      "adp": 169.84,
+      "positionRank": "TE49",
+      "auctionValue": 0.0,
+      "percentOwned": 0.98,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "650448",
+        "status": "Active",
+        "date": "2026-11-29T19:39Z",
+        "headline": "Njoku (shoulder) is listed as active for Sunday's game against the Patriots.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/3123076/david-njoku",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/david-njoku/",
         "available": false,
         "fetchedAt": "2026-11-12T21:51:19.0516833Z",
         "error": "History not fetched",
@@ -31535,131 +31543,47 @@ window.DRAFT_DATA = {
         "season": 2025,
         "adp": {
           "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
-          "overallRank": 71,
-          "positionRank": "RB27",
-          "average": 71.0
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/te?season=2025",
+          "overallRank": 88,
+          "positionRank": "TE9",
+          "average": 88.0
         },
         "splits": {
           "start": {
-            "ppg": 5.0,
-            "total": 45.4,
-            "games": 9,
-            "positionRank": "RB49"
+            "ppg": 8.1,
+            "total": 65.0,
+            "games": 8,
+            "positionRank": "TE21"
           },
           "finish": {
-            "ppg": 13.6,
-            "total": 122.1,
+            "ppg": 2.4,
+            "total": 21.3,
             "games": 9,
-            "positionRank": "RB15"
+            "positionRank": "TE57"
           }
         }
       }
     },
     {
-      "id": 4686468,
-      "name": "Seth McGowan",
-      "position": "RB",
-      "team": "IND",
-      "boardRank": 379,
-      "espnRank": 379,
-      "draftRank": 355.0,
-      "adp": 169.85,
-      "positionRank": "RB87",
+      "id": 2991662,
+      "name": "Mack Hollins",
+      "position": "WR",
+      "team": "NE",
+      "boardRank": 385,
+      "espnRank": 385,
+      "draftRank": 422.0,
+      "adp": 169.84,
+      "positionRank": "WR129",
       "auctionValue": 0.0,
-      "percentOwned": 10.07,
-      "injuryStatus": "OUT",
-      "injuryReport": {
-        "id": "650100",
-        "status": "Out",
-        "date": "2026-11-27T18:33Z",
-        "headline": "McGowan (hamstring) has been ruled out for Sunday's game against the Giants.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4686468/seth-mcgowan",
-        "type": "Hamstring",
-        "location": "Leg",
-        "detail": "Not Specified",
-        "side": "Not Specified",
-        "returnDate": "2026-12-13"
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/seth-mcgowan/",
-        "available": false,
-        "fetchedAt": "2026-10-26T19:58:41.3716305Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": null,
-          "finish": null
-        }
-      }
-    },
-    {
-      "id": 4427834,
-      "name": "Erick All Jr.",
-      "position": "TE",
-      "team": "CIN",
-      "boardRank": 380,
-      "espnRank": 380,
-      "draftRank": 449.0,
-      "adp": 169.85,
-      "positionRank": "TE47",
-      "auctionValue": 0.0,
-      "percentOwned": 0.09,
-      "injuryStatus": "INJURY_RESERVE",
-      "injuryReport": null,
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/erick-all/",
-        "available": false,
-        "fetchedAt": "2026-11-25T23:40:15.6577212Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": {
-            "ppg": 0.0,
-            "total": 0.0,
-            "games": 9,
-            "positionRank": "TE107"
-          },
-          "finish": {
-            "ppg": 0.0,
-            "total": 0.0,
-            "games": 9,
-            "positionRank": "TE118"
-          }
-        }
-      }
-    },
-    {
-      "id": 4429148,
-      "name": "Theo Johnson",
-      "position": "TE",
-      "team": "NYG",
-      "boardRank": 381,
-      "espnRank": 381,
-      "draftRank": 465.0,
-      "adp": 169.85,
-      "positionRank": "TE48",
-      "auctionValue": 0.0,
-      "percentOwned": 0.16,
+      "percentOwned": 15.77,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
-        "id": "649496",
+        "id": "650120",
         "status": "Active",
-        "date": "2026-11-24T02:09Z",
-        "headline": "Johnson caught his only target for 15 yards during Sunday's 23-18 win versus the Jaguars.",
+        "date": "2026-11-27T20:16Z",
+        "headline": "Hollins is set to work in a starting role Sunday against the Chargers, as A.J. Brown (hamstring) and Romeo Doubs (shoulder, IR) won't play.",
         "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4429148/theo-johnson",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/2991662/mack-hollins",
         "type": null,
         "location": null,
         "detail": null,
@@ -31668,33 +31592,27 @@ window.DRAFT_DATA = {
       },
       "injuryHistory": {
         "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/theo-johnson/",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/mack-hollins/",
         "available": false,
-        "fetchedAt": "2026-10-03T18:00:10.9570616Z",
+        "fetchedAt": "2026-11-14T19:57:37.4639686Z",
         "error": "History not fetched",
         "items": []
       },
       "previousSeason": {
         "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/te?season=2025",
-          "overallRank": 295,
-          "positionRank": "TE37",
-          "average": 296.0
-        },
+        "adp": null,
         "splits": {
           "start": {
-            "ppg": 8.9,
-            "total": 79.9,
+            "ppg": 6.0,
+            "total": 54.1,
             "games": 9,
-            "positionRank": "TE19"
+            "positionRank": "WR70"
           },
           "finish": {
-            "ppg": 6.6,
-            "total": 59.6,
+            "ppg": 6.9,
+            "total": 62.2,
             "games": 9,
-            "positionRank": "TE23"
+            "positionRank": "WR52"
           }
         }
       }
@@ -31704,13 +31622,13 @@ window.DRAFT_DATA = {
       "name": "Daniel Carlson",
       "position": "K",
       "team": "MIA",
-      "boardRank": 382,
-      "espnRank": 382,
+      "boardRank": 386,
+      "espnRank": 386,
       "draftRank": 490.0,
-      "adp": 169.85,
+      "adp": 169.84,
       "positionRank": "K38",
       "auctionValue": 0.0,
-      "percentOwned": 0.56,
+      "percentOwned": 0.57,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "650305",
@@ -31759,125 +31677,19 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4259619,
-      "name": "Blake Grupe",
-      "position": "K",
-      "team": "LAR",
-      "boardRank": 383,
-      "espnRank": 383,
-      "draftRank": 509.0,
-      "adp": 169.85,
-      "positionRank": "K39",
-      "auctionValue": 0.0,
-      "percentOwned": 0.55,
-      "injuryStatus": "INJURY_RESERVE",
-      "injuryReport": null,
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/blake-grupe/",
-        "available": false,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/k?season=2025",
-          "overallRank": 446,
-          "positionRank": "K36",
-          "average": 660.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 6.9,
-            "total": 62.0,
-            "games": 9,
-            "positionRank": "K22"
-          },
-          "finish": {
-            "ppg": 7.1,
-            "total": 64.0,
-            "games": 9,
-            "positionRank": "K19"
-          }
-        }
-      }
-    },
-    {
-      "id": 4573699,
-      "name": "Jackson Hawes",
-      "position": "TE",
-      "team": "BUF",
-      "boardRank": 384,
-      "espnRank": 384,
-      "draftRank": 1084.0,
-      "adp": 169.85,
-      "positionRank": "TE49",
-      "auctionValue": 0.0,
-      "percentOwned": 0.07,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": null,
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/jackson-hawes/",
-        "available": false,
-        "fetchedAt": "2026-11-02T23:08:17.4111613Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/te?season=2025",
-          "overallRank": 433,
-          "positionRank": "TE82",
-          "average": 628.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 2.7,
-            "total": 21.7,
-            "games": 8,
-            "positionRank": "TE54"
-          },
-          "finish": {
-            "ppg": 3.4,
-            "total": 33.8,
-            "games": 10,
-            "positionRank": "TE43"
-          }
-        }
-      }
-    },
-    {
       "id": 4883647,
       "name": "Elic Ayomanor",
       "position": "WR",
       "team": "TEN",
-      "boardRank": 385,
-      "espnRank": 385,
+      "boardRank": 387,
+      "espnRank": 387,
       "draftRank": 1102.0,
-      "adp": 169.85,
-      "positionRank": "WR126",
+      "adp": 169.84,
+      "positionRank": "WR130",
       "auctionValue": 0.0,
-      "percentOwned": 11.82,
+      "percentOwned": 11.23,
       "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649440",
-        "status": "Active",
-        "date": "2026-11-24T00:39Z",
-        "headline": "Ayomanor caught all three of his targets for 27 yards in Sunday's loss to Dallas.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4883647/elic-ayomanor",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
+      "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/elic-ayomanor/",
@@ -31912,65 +31724,24 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 2975417,
-      "name": "Patrick Ricard",
-      "position": "RB",
-      "team": "NYG",
-      "boardRank": 386,
-      "espnRank": 386,
-      "draftRank": 1273.0,
-      "adp": 169.85,
-      "positionRank": "RB88",
+      "id": 14163,
+      "name": "Tyrod Taylor",
+      "position": "QB",
+      "team": "GB",
+      "boardRank": 388,
+      "espnRank": 388,
+      "draftRank": 1224.0,
+      "adp": 169.84,
+      "positionRank": "QB52",
       "auctionValue": 0.0,
       "percentOwned": 0.07,
       "injuryStatus": "ACTIVE",
       "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/patrick-ricard/",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/tyrod-taylor/",
         "available": false,
-        "fetchedAt": "2026-11-25T23:40:15.6577212Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": {
-            "ppg": 0.0,
-            "total": 0.0,
-            "games": 8,
-            "positionRank": "RB147"
-          },
-          "finish": {
-            "ppg": 0.2,
-            "total": 2.1,
-            "games": 10,
-            "positionRank": "RB112"
-          }
-        }
-      }
-    },
-    {
-      "id": 2972515,
-      "name": "Cooper Rush",
-      "position": "QB",
-      "team": "FA",
-      "boardRank": 387,
-      "espnRank": 387,
-      "draftRank": 1328.0,
-      "adp": 169.85,
-      "positionRank": "QB53",
-      "auctionValue": 0.0,
-      "percentOwned": 0.03,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": null,
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/cooper-rush/",
-        "available": false,
-        "fetchedAt": "2026-11-25T23:40:15.6577212Z",
+        "fetchedAt": "2026-10-17T17:16:28.2709879Z",
         "error": "History not fetched",
         "items": []
       },
@@ -31979,282 +31750,57 @@ window.DRAFT_DATA = {
         "adp": {
           "source": "FantasyData historical 2025 PPR ADP",
           "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/qb?season=2025",
-          "overallRank": 357,
-          "positionRank": "QB51",
-          "average": 412.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 0.2,
-            "total": 1.7,
-            "games": 8,
-            "positionRank": "QB52"
-          },
-          "finish": {
-            "ppg": 0.0,
-            "total": 0.0,
-            "games": 10,
-            "positionRank": "QB71"
-          }
-        }
-      }
-    },
-    {
-      "id": 3895856,
-      "name": "Christian Kirk",
-      "position": "WR",
-      "team": "SF",
-      "boardRank": 388,
-      "espnRank": 388,
-      "draftRank": 1335.0,
-      "adp": 169.85,
-      "positionRank": "WR127",
-      "auctionValue": 0.0,
-      "percentOwned": 1.2,
-      "injuryStatus": "INJURY_RESERVE",
-      "injuryReport": null,
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/christian-kirk/",
-        "available": false,
-        "fetchedAt": "2026-11-27T23:31:03.0478115Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/wr?season=2025",
-          "overallRank": 152,
-          "positionRank": "WR57",
-          "average": 152.0
+          "overallRank": 460,
+          "positionRank": "QB92",
+          "average": 705.0
         },
         "splits": {
           "start": {
             "ppg": 3.4,
-            "total": 27.5,
+            "total": 27.2,
             "games": 8,
-            "positionRank": "WR104"
+            "positionRank": "QB40"
           },
           "finish": {
-            "ppg": 3.7,
-            "total": 37.0,
-            "games": 10,
-            "positionRank": "WR94"
+            "ppg": 3.6,
+            "total": 32.3,
+            "games": 9,
+            "positionRank": "QB39"
           }
         }
       }
     },
     {
-      "id": 4360405,
-      "name": "Jake Bobo",
+      "id": 4039057,
+      "name": "Lil'Jordan Humphrey",
       "position": "WR",
-      "team": "SEA",
+      "team": "DEN",
       "boardRank": 389,
       "espnRank": 389,
-      "draftRank": 1382.0,
-      "adp": 169.85,
-      "positionRank": "WR128",
+      "draftRank": 1340.0,
+      "adp": 169.84,
+      "positionRank": "WR131",
       "auctionValue": 0.0,
-      "percentOwned": 0.05,
-      "injuryStatus": "INJURY_RESERVE",
-      "injuryReport": null,
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/jake-bobo/",
-        "available": false,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": {
-            "ppg": 0.5,
-            "total": 4.0,
-            "games": 8,
-            "positionRank": "WR172"
-          },
-          "finish": {
-            "ppg": 0.0,
-            "total": 0.0,
-            "games": 10,
-            "positionRank": "WR208"
-          }
-        }
-      }
-    },
-    {
-      "id": 4428209,
-      "name": "Ricky Pearsall",
-      "position": "WR",
-      "team": "SF",
-      "boardRank": 390,
-      "espnRank": 390,
-      "draftRank": 1387.0,
-      "adp": 169.85,
-      "positionRank": "WR129",
-      "auctionValue": 0.0,
-      "percentOwned": 1.8,
-      "injuryStatus": "INJURY_RESERVE",
-      "injuryReport": null,
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/ricky-pearsall/",
-        "available": false,
-        "fetchedAt": "2026-11-27T23:31:03.0478115Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/wr?season=2025",
-          "overallRank": 79,
-          "positionRank": "WR36",
-          "average": 79.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 5.8,
-            "total": 52.3,
-            "games": 9,
-            "positionRank": "WR73"
-          },
-          "finish": {
-            "ppg": 4.0,
-            "total": 36.3,
-            "games": 9,
-            "positionRank": "WR88"
-          }
-        }
-      }
-    },
-    {
-      "id": 5085189,
-      "name": "Jack Endries",
-      "position": "TE",
-      "team": "CIN",
-      "boardRank": 391,
-      "espnRank": 391,
-      "draftRank": 1441.0,
-      "adp": 169.85,
-      "positionRank": "TE50",
-      "auctionValue": 0.0,
-      "percentOwned": 0.04,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649655",
-        "status": "Active",
-        "date": "2026-11-25T01:28Z",
-        "headline": "Endries caught four of five targets for 33 yards during Monday night's 22-20 loss to the Commanders.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/5085189/jack-endries",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/jack-endries/",
-        "available": false,
-        "fetchedAt": "2026-11-17T22:57:28.0336505Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": null,
-          "finish": null
-        }
-      }
-    },
-    {
-      "id": 4566192,
-      "name": "Joshua Karty",
-      "position": "K",
-      "team": "LAR",
-      "boardRank": 392,
-      "espnRank": 392,
-      "draftRank": 2302.0,
-      "adp": 169.85,
-      "positionRank": "K40",
-      "auctionValue": 0.0,
-      "percentOwned": 0.02,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": null,
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/joshua-karty/",
-        "available": false,
-        "fetchedAt": "2026-11-26T23:53:35.5478565Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/k?season=2025",
-          "overallRank": 471,
-          "positionRank": "K44",
-          "average": 758.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 6.6,
-            "total": 53.0,
-            "games": 8,
-            "positionRank": "K25"
-          },
-          "finish": {
-            "ppg": 0.5,
-            "total": 3.0,
-            "games": 6,
-            "positionRank": "K34"
-          }
-        }
-      }
-    },
-    {
-      "id": 4870612,
-      "name": "Zachariah Branch",
-      "position": "WR",
-      "team": "ATL",
-      "boardRank": 393,
-      "espnRank": 393,
-      "draftRank": 307.0,
-      "adp": 169.86,
-      "positionRank": "WR130",
-      "auctionValue": 0.0,
-      "percentOwned": 0.99,
+      "percentOwned": 0.08,
       "injuryStatus": "OUT",
       "injuryReport": {
-        "id": "650112",
+        "id": "-2085339",
         "status": "Out",
-        "date": "2026-11-27T19:39Z",
-        "headline": "Branch (hamstring) has been ruled out for Sunday's game at Minnesota, Will McFadden of the Falcons' official site reports.",
+        "date": "2026-11-27T18:39Z",
+        "headline": "inactive",
         "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4870612/zachariah-branch",
-        "type": "Hamstring",
-        "location": "Leg",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4039057/liljordan-humphrey",
+        "type": "Coach's Decision",
+        "location": "Other",
         "detail": "Not Specified",
         "side": "Not Specified",
         "returnDate": "2026-12-06"
       },
       "injuryHistory": {
         "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/zachariah-branch/",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/liljordan-humphrey/",
         "available": false,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "fetchedAt": "2026-08-02T01:57:39.0878476Z",
         "error": "History not fetched",
         "items": []
       },
@@ -32262,180 +31808,41 @@ window.DRAFT_DATA = {
         "season": 2025,
         "adp": null,
         "splits": {
-          "start": null,
-          "finish": null
-        }
-      }
-    },
-    {
-      "id": 4686472,
-      "name": "Marvin Mims Jr.",
-      "position": "WR",
-      "team": "DEN",
-      "boardRank": 394,
-      "espnRank": 394,
-      "draftRank": 382.0,
-      "adp": 169.86,
-      "positionRank": "WR131",
-      "auctionValue": 0.0,
-      "percentOwned": 0.63,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649502",
-        "status": "Active",
-        "date": "2026-11-24T02:21Z",
-        "headline": "Mims caught one of two targets for 36 yards and also added an 11-yard rush and 22 yards as a punt returner during Sunday's...",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4686472/marvin-mims-jr",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/marvin-mims/",
-        "available": false,
-        "fetchedAt": "2026-11-17T22:57:28.0336505Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/wr?season=2025",
-          "overallRank": 144,
-          "positionRank": "WR54",
-          "average": 144.0
-        },
-        "splits": {
           "start": {
-            "ppg": 6.8,
-            "total": 60.8,
-            "games": 9,
-            "positionRank": "WR62"
-          },
-          "finish": {
-            "ppg": 3.6,
-            "total": 32.2,
-            "games": 9,
-            "positionRank": "WR95"
-          }
-        }
-      }
-    },
-    {
-      "id": 3123076,
-      "name": "David Njoku",
-      "position": "TE",
-      "team": "LAC",
-      "boardRank": 395,
-      "espnRank": 395,
-      "draftRank": 417.0,
-      "adp": 169.86,
-      "positionRank": "TE51",
-      "auctionValue": 0.0,
-      "percentOwned": 0.99,
-      "injuryStatus": "QUESTIONABLE",
-      "injuryReport": {
-        "id": "650153",
-        "status": "Questionable",
-        "date": "2026-11-27T22:23Z",
-        "headline": "Njoku (shoulder) is listed as questionable for Sunday's game against New England.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/3123076/david-njoku",
-        "type": "Shoulder",
-        "location": "Arm",
-        "detail": "Not Specified",
-        "side": "Not Specified",
-        "returnDate": "2026-11-29"
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/david-njoku/",
-        "available": false,
-        "fetchedAt": "2026-11-12T21:51:19.0516833Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/te?season=2025",
-          "overallRank": 88,
-          "positionRank": "TE9",
-          "average": 88.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 8.1,
-            "total": 65.0,
-            "games": 8,
-            "positionRank": "TE21"
-          },
-          "finish": {
             "ppg": 2.4,
-            "total": 21.3,
+            "total": 9.5,
+            "games": 4,
+            "positionRank": "WR122"
+          },
+          "finish": {
+            "ppg": 2.8,
+            "total": 25.1,
             "games": 9,
-            "positionRank": "TE57"
+            "positionRank": "WR108"
           }
         }
       }
     },
     {
-      "id": 4685477,
-      "name": "Jam Miller",
-      "position": "RB",
-      "team": "ATL",
-      "boardRank": 396,
-      "espnRank": 396,
-      "draftRank": 459.0,
-      "adp": 169.86,
-      "positionRank": "RB89",
+      "id": 4808759,
+      "name": "Camden Brown",
+      "position": "WR",
+      "team": "DAL",
+      "boardRank": 390,
+      "espnRank": 390,
+      "draftRank": 1448.0,
+      "adp": 169.84,
+      "positionRank": "WR132",
       "auctionValue": 0.0,
-      "percentOwned": 0.02,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": null,
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/jam-miller/",
-        "available": false,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": null,
-          "finish": null
-        }
-      }
-    },
-    {
-      "id": 4831959,
-      "name": "Eli Raridon",
-      "position": "TE",
-      "team": "NE",
-      "boardRank": 397,
-      "espnRank": 397,
-      "draftRank": 476.0,
-      "adp": 169.86,
-      "positionRank": "TE52",
-      "auctionValue": 0.0,
-      "percentOwned": 3.05,
+      "percentOwned": 0.06,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
-        "id": "648299",
+        "id": "650284",
         "status": "Active",
-        "date": "2026-11-17T04:43Z",
-        "headline": "Raridon caught his only target for six yards in Sunday's loss to the Lions in Munich.",
+        "date": "2026-11-28T05:13Z",
+        "headline": "Brown caught his lone target for 19 yards in Thursday's loss to the Eagles.",
         "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4831959/eli-raridon",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4808759/camden-brown",
         "type": null,
         "location": null,
         "detail": null,
@@ -32444,38 +31851,7 @@ window.DRAFT_DATA = {
       },
       "injuryHistory": {
         "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/eli-raridon/",
-        "available": false,
-        "fetchedAt": "2026-11-25T23:40:15.6577212Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": null,
-          "finish": null
-        }
-      }
-    },
-    {
-      "id": 4434153,
-      "name": "Tyson Bagent",
-      "position": "QB",
-      "team": "CHI",
-      "boardRank": 398,
-      "espnRank": 398,
-      "draftRank": 486.0,
-      "adp": 169.86,
-      "positionRank": "QB54",
-      "auctionValue": 0.0,
-      "percentOwned": 0.28,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": null,
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/tyson-bagent/",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/camden-brown/",
         "available": false,
         "fetchedAt": "2026-11-18T22:37:14.2319626Z",
         "error": "History not fetched",
@@ -32483,190 +31859,32 @@ window.DRAFT_DATA = {
       },
       "previousSeason": {
         "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/qb?season=2025",
-          "overallRank": 387,
-          "positionRank": "QB65",
-          "average": 487.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 0.3,
-            "total": 2.6,
-            "games": 8,
-            "positionRank": "QB48"
-          },
-          "finish": {
-            "ppg": 0.1,
-            "total": 0.8,
-            "games": 10,
-            "positionRank": "QB60"
-          }
-        }
-      }
-    },
-    {
-      "id": 4426485,
-      "name": "Jonathan Mingo",
-      "position": "WR",
-      "team": "DAL",
-      "boardRank": 399,
-      "espnRank": 399,
-      "draftRank": 1253.0,
-      "adp": 169.86,
-      "positionRank": "WR132",
-      "auctionValue": 0.0,
-      "percentOwned": 0.09,
-      "injuryStatus": "OUT",
-      "injuryReport": {
-        "id": "649807",
-        "status": "Out",
-        "date": "2026-11-26T00:36Z",
-        "headline": "Mingo (ankle) has been ruled out for Thursday's game against the Eagles.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4426485/jonathan-mingo",
-        "type": "Ankle",
-        "location": "Leg",
-        "detail": "Not Specified",
-        "side": "Not Specified",
-        "returnDate": "2026-12-07"
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/jonathan-mingo/",
-        "available": false,
-        "fetchedAt": "2026-11-24T02:16:41.9015816Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
         "adp": null,
         "splits": {
-          "start": {
-            "ppg": 0.0,
-            "total": 0.0,
-            "games": 9,
-            "positionRank": "WR211"
-          },
-          "finish": {
-            "ppg": 0.4,
-            "total": 3.5,
-            "games": 9,
-            "positionRank": "WR169"
-          }
-        }
-      }
-    },
-    {
-      "id": 4567096,
-      "name": "John Metchie III",
-      "position": "WR",
-      "team": "CAR",
-      "boardRank": 400,
-      "espnRank": 400,
-      "draftRank": 1357.0,
-      "adp": 169.86,
-      "positionRank": "WR133",
-      "auctionValue": 0.0,
-      "percentOwned": 0.11,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649512",
-        "status": "Active",
-        "date": "2026-11-24T02:40Z",
-        "headline": "Metchie caught one of three targets for 19 yards during the Panthers' 35-33 win over the Ravens on Sunday.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4567096/john-metchie-iii",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/john-metchie/",
-        "available": false,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": {
-            "ppg": 0.7,
-            "total": 5.8,
-            "games": 8,
-            "positionRank": "WR163"
-          },
-          "finish": {
-            "ppg": 7.3,
-            "total": 66.1,
-            "games": 9,
-            "positionRank": "WR49"
-          }
-        }
-      }
-    },
-    {
-      "id": 4361426,
-      "name": "Justin Shorter",
-      "position": "WR",
-      "team": "FA",
-      "boardRank": 401,
-      "espnRank": 401,
-      "draftRank": 1373.0,
-      "adp": 169.86,
-      "positionRank": "WR134",
-      "auctionValue": 0.0,
-      "percentOwned": 0.01,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": null,
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/justin-shorter/",
-        "available": false,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": {
-            "ppg": 0.0,
-            "total": 0.0,
-            "games": 7,
-            "positionRank": "WR213"
-          },
+          "start": null,
           "finish": null
         }
       }
     },
     {
-      "id": 4578436,
-      "name": "Coleman Owen",
-      "position": "WR",
+      "id": 3116593,
+      "name": "Dalvin Cook",
+      "position": "RB",
       "team": "FA",
-      "boardRank": 402,
-      "espnRank": 402,
-      "draftRank": 1428.0,
-      "adp": 169.86,
-      "positionRank": "WR135",
+      "boardRank": 391,
+      "espnRank": 391,
+      "draftRank": 1730.0,
+      "adp": 169.84,
+      "positionRank": "RB88",
       "auctionValue": 0.0,
-      "percentOwned": 0.01,
+      "percentOwned": 0.04,
       "injuryStatus": "ACTIVE",
       "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/coleman-owen/",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/dalvin-cook/",
         "available": false,
-        "fetchedAt": "2026-11-26T23:53:35.5478565Z",
+        "fetchedAt": "2026-11-27T23:31:03.0478115Z",
         "error": "History not fetched",
         "items": []
       },
@@ -32676,6 +31894,171 @@ window.DRAFT_DATA = {
         "splits": {
           "start": null,
           "finish": null
+        }
+      }
+    },
+    {
+      "id": 4240631,
+      "name": "DeeJay Dallas",
+      "position": "RB",
+      "team": "MIN",
+      "boardRank": 392,
+      "espnRank": 392,
+      "draftRank": 1815.0,
+      "adp": 169.84,
+      "positionRank": "RB89",
+      "auctionValue": 0.0,
+      "percentOwned": 0.07,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/deejay-dallas/",
+        "available": false,
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": {
+            "ppg": 0.0,
+            "total": 0.0,
+            "games": 4,
+            "positionRank": "RB124"
+          },
+          "finish": {
+            "ppg": 0.4,
+            "total": 2.1,
+            "games": 6,
+            "positionRank": "RB107"
+          }
+        }
+      }
+    },
+    {
+      "id": 4367209,
+      "name": "Greg Dulcich",
+      "position": "TE",
+      "team": "MIA",
+      "boardRank": 393,
+      "espnRank": 393,
+      "draftRank": 372.0,
+      "adp": 169.85,
+      "positionRank": "TE50",
+      "auctionValue": 0.0,
+      "percentOwned": 2.2,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/greg-dulcich/",
+        "available": false,
+        "fetchedAt": "2026-11-20T22:15:35.8182734Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": {
+            "ppg": 5.0,
+            "total": 9.9,
+            "games": 2,
+            "positionRank": "TE35"
+          },
+          "finish": {
+            "ppg": 7.0,
+            "total": 62.8,
+            "games": 9,
+            "positionRank": "TE21"
+          }
+        }
+      }
+    },
+    {
+      "id": 4808839,
+      "name": "Isaiah Bond",
+      "position": "WR",
+      "team": "CLE",
+      "boardRank": 394,
+      "espnRank": 394,
+      "draftRank": 1039.0,
+      "adp": 169.85,
+      "positionRank": "WR133",
+      "auctionValue": 0.0,
+      "percentOwned": 0.09,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/isaiah-bond/",
+        "available": false,
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": {
+            "ppg": 3.0,
+            "total": 24.2,
+            "games": 8,
+            "positionRank": "WR111"
+          },
+          "finish": {
+            "ppg": 3.4,
+            "total": 30.5,
+            "games": 9,
+            "positionRank": "WR99"
+          }
+        }
+      }
+    },
+    {
+      "id": 4374033,
+      "name": "Jermar Jefferson",
+      "position": "RB",
+      "team": "FA",
+      "boardRank": 395,
+      "espnRank": 395,
+      "draftRank": 1348.0,
+      "adp": 169.85,
+      "positionRank": "RB90",
+      "auctionValue": 0.0,
+      "percentOwned": 0.03,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/jermar-jefferson/",
+        "available": false,
+        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
+          "overallRank": 329,
+          "positionRank": "RB91",
+          "average": 345.0
+        },
+        "splits": {
+          "start": null,
+          "finish": {
+            "ppg": 0.0,
+            "total": 0.0,
+            "games": 2,
+            "positionRank": "RB143"
+          }
         }
       }
     },
@@ -32684,11 +32067,11 @@ window.DRAFT_DATA = {
       "name": "Greg Dortch",
       "position": "WR",
       "team": "BUF",
-      "boardRank": 403,
-      "espnRank": 403,
+      "boardRank": 396,
+      "espnRank": 396,
       "draftRank": 1704.0,
-      "adp": 169.86,
-      "positionRank": "WR136",
+      "adp": 169.85,
+      "positionRank": "WR134",
       "auctionValue": 0.0,
       "percentOwned": 0.11,
       "injuryStatus": "ACTIVE",
@@ -32721,430 +32104,15 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 3068267,
-      "name": "Austin Ekeler",
-      "position": "RB",
-      "team": "WSH",
-      "boardRank": 404,
-      "espnRank": 404,
-      "draftRank": 1742.0,
-      "adp": 169.86,
-      "positionRank": "RB90",
-      "auctionValue": 0.0,
-      "percentOwned": 10.56,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649630",
-        "status": "Active",
-        "date": "2026-11-25T00:18Z",
-        "headline": "Ekeler turned seven carries into 41 yards and caught two of three targets for three yards during the Commanders' 22-20 win over the Bengals...",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/3068267/austin-ekeler",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/austin-ekeler/",
-        "available": false,
-        "fetchedAt": "2026-11-06T20:56:16.5901687Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
-          "overallRank": 103,
-          "positionRank": "RB37",
-          "average": 103.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 1.5,
-            "total": 13.1,
-            "games": 9,
-            "positionRank": "RB82"
-          },
-          "finish": {
-            "ppg": 0.0,
-            "total": 0.0,
-            "games": 9,
-            "positionRank": "RB123"
-          }
-        }
-      }
-    },
-    {
-      "id": 16728,
-      "name": "Teddy Bridgewater",
-      "position": "QB",
-      "team": "DET",
-      "boardRank": 405,
-      "espnRank": 405,
-      "draftRank": 1769.0,
-      "adp": 169.86,
-      "positionRank": "QB55",
-      "auctionValue": 0.0,
-      "percentOwned": 0.03,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": null,
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/teddy-bridgewater/",
-        "available": false,
-        "fetchedAt": "2026-11-25T23:40:15.6577212Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/qb?season=2025",
-          "overallRank": 405,
-          "positionRank": "QB75",
-          "average": 549.0
-        },
-        "splits": {
-          "start": {
-            "ppg": -0.0,
-            "total": -0.1,
-            "games": 8,
-            "positionRank": "QB87"
-          },
-          "finish": {
-            "ppg": 0.3,
-            "total": 3.0,
-            "games": 9,
-            "positionRank": "QB57"
-          }
-        }
-      }
-    },
-    {
-      "id": 4683153,
-      "name": "Skyler Bell",
-      "position": "WR",
-      "team": "BUF",
-      "boardRank": 406,
-      "espnRank": 406,
-      "draftRank": 1048.0,
-      "adp": 169.87,
-      "positionRank": "WR137",
-      "auctionValue": 0.0,
-      "percentOwned": 0.21,
-      "injuryStatus": "OUT",
-      "injuryReport": {
-        "id": "-2085071",
-        "status": "Out",
-        "date": "2026-11-26T23:53Z",
-        "headline": "inactive",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4683153/skyler-bell",
-        "type": "Coach's Decision",
-        "location": "Other",
-        "detail": "Not Specified",
-        "side": "Not Specified",
-        "returnDate": "2026-12-06"
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/skyler-bell/",
-        "available": false,
-        "fetchedAt": "2026-08-02T01:57:39.0878476Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": null,
-          "finish": null
-        }
-      }
-    },
-    {
-      "id": 3051889,
-      "name": "Laquon Treadwell",
-      "position": "WR",
-      "team": "IND",
-      "boardRank": 407,
-      "espnRank": 407,
-      "draftRank": 1153.0,
-      "adp": 169.87,
-      "positionRank": "WR138",
-      "auctionValue": 0.0,
-      "percentOwned": 1.03,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": null,
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/laquon-treadwell/",
-        "available": false,
-        "fetchedAt": "2026-11-26T23:53:35.5478565Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": {
-            "ppg": 0.0,
-            "total": 0.0,
-            "games": 3,
-            "positionRank": "WR215"
-          },
-          "finish": {
-            "ppg": 0.0,
-            "total": 0.0,
-            "games": 9,
-            "positionRank": "WR218"
-          }
-        }
-      }
-    },
-    {
-      "id": 4683423,
-      "name": "Riley Leonard",
-      "position": "QB",
-      "team": "IND",
-      "boardRank": 408,
-      "espnRank": 408,
-      "draftRank": 1227.0,
-      "adp": 169.87,
-      "positionRank": "QB56",
-      "auctionValue": 0.0,
-      "percentOwned": 0.03,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "-2083040",
-        "status": "Active",
-        "date": "2026-11-23T15:33Z",
-        "headline": null,
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4683423/riley-leonard",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/riley-leonard/",
-        "available": false,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/qb?season=2025",
-          "overallRank": 412,
-          "positionRank": "QB77",
-          "average": 577.0
-        },
-        "splits": {
-          "start": {
-            "ppg": 0.0,
-            "total": 0.1,
-            "games": 9,
-            "positionRank": "QB57"
-          },
-          "finish": {
-            "ppg": 3.2,
-            "total": 28.9,
-            "games": 9,
-            "positionRank": "QB41"
-          }
-        }
-      }
-    },
-    {
-      "id": 4430191,
-      "name": "Skyy Moore",
-      "position": "WR",
-      "team": "GB",
-      "boardRank": 409,
-      "espnRank": 409,
-      "draftRank": 1329.0,
-      "adp": 169.87,
-      "positionRank": "WR139",
-      "auctionValue": 0.0,
-      "percentOwned": 0.17,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649915",
-        "status": "Active",
-        "date": "2026-11-26T16:17Z",
-        "headline": "Moore returned three kickoffs for 48 yards and one punt for 11 yards Wednesday in a loss to the Rams.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4430191/skyy-moore",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/skyy-moore/",
-        "available": false,
-        "fetchedAt": "2026-11-16T23:45:39.3561965Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": {
-            "ppg": 0.9,
-            "total": 7.7,
-            "games": 9,
-            "positionRank": "WR156"
-          },
-          "finish": {
-            "ppg": 1.1,
-            "total": 10.2,
-            "games": 9,
-            "positionRank": "WR143"
-          }
-        }
-      }
-    },
-    {
-      "id": 4036032,
-      "name": "Brittain Brown",
-      "position": "RB",
-      "team": "CHI",
-      "boardRank": 410,
-      "espnRank": 410,
-      "draftRank": 1364.0,
-      "adp": 169.87,
-      "positionRank": "RB91",
-      "auctionValue": 0.0,
-      "percentOwned": 0.03,
-      "injuryStatus": "INJURY_RESERVE",
-      "injuryReport": null,
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/brittain-brown/",
-        "available": false,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": {
-            "ppg": 9.7,
-            "total": 9.7,
-            "games": 1,
-            "positionRank": "RB28"
-          },
-          "finish": {
-            "ppg": 1.2,
-            "total": 9.7,
-            "games": 8,
-            "positionRank": "RB92"
-          }
-        }
-      }
-    },
-    {
-      "id": 4428678,
-      "name": "Jamari Thrash",
-      "position": "WR",
-      "team": "FA",
-      "boardRank": 411,
-      "espnRank": 411,
-      "draftRank": 1392.0,
-      "adp": 169.87,
-      "positionRank": "WR140",
-      "auctionValue": 0.0,
-      "percentOwned": 0.01,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": null,
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/jamari-thrash/",
-        "available": false,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": {
-            "ppg": 2.6,
-            "total": 20.7,
-            "games": 8,
-            "positionRank": "WR117"
-          },
-          "finish": {
-            "ppg": 0.0,
-            "total": 0.0,
-            "games": 8,
-            "positionRank": "WR209"
-          }
-        }
-      }
-    },
-    {
-      "id": 3116593,
-      "name": "Dalvin Cook",
-      "position": "RB",
-      "team": "FA",
-      "boardRank": 412,
-      "espnRank": 412,
-      "draftRank": 1730.0,
-      "adp": 169.87,
-      "positionRank": "RB92",
-      "auctionValue": 0.0,
-      "percentOwned": 0.04,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": null,
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/dalvin-cook/",
-        "available": false,
-        "fetchedAt": "2026-11-27T23:31:03.0478115Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": null,
-          "finish": null
-        }
-      }
-    },
-    {
       "id": 15835,
       "name": "Zach Ertz",
       "position": "TE",
       "team": "PHI",
-      "boardRank": 413,
-      "espnRank": 413,
+      "boardRank": 397,
+      "espnRank": 397,
       "draftRank": 1762.0,
-      "adp": 169.87,
-      "positionRank": "TE53",
+      "adp": 169.85,
+      "positionRank": "TE51",
       "auctionValue": 0.0,
       "percentOwned": 0.24,
       "injuryStatus": "ACTIVE",
@@ -33195,77 +32163,61 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4911851,
-      "name": "LeQuint Allen Jr.",
-      "position": "RB",
-      "team": "JAX",
-      "boardRank": 414,
-      "espnRank": 414,
-      "draftRank": 349.0,
-      "adp": 169.88,
-      "positionRank": "RB93",
+      "id": 15965,
+      "name": "Dustin Hopkins",
+      "position": "K",
+      "team": "FA",
+      "boardRank": 398,
+      "espnRank": 398,
+      "draftRank": 1770.0,
+      "adp": 169.85,
+      "positionRank": "K39",
       "auctionValue": 0.0,
-      "percentOwned": 0.29,
+      "percentOwned": 0.02,
       "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "649537",
-        "status": "Active",
-        "date": "2026-11-24T03:24Z",
-        "headline": "Allen caught one pass for minus-1 yard in the Jaguars' 23-18 loss to the Giants on Sunday.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4911851/lequint-allen-jr",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
+      "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/lequint-allen/",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/dustin-hopkins/",
         "available": false,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "fetchedAt": "2026-11-19T22:41:12.0053451Z",
         "error": "History not fetched",
         "items": []
       },
       "previousSeason": {
         "season": 2025,
-        "adp": null,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/k?season=2025",
+          "overallRank": 431,
+          "positionRank": "K34",
+          "average": 625.0
+        },
         "splits": {
-          "start": {
-            "ppg": 1.6,
-            "total": 12.7,
-            "games": 8,
-            "positionRank": "RB80"
-          },
-          "finish": {
-            "ppg": 1.4,
-            "total": 14.2,
-            "games": 10,
-            "positionRank": "RB83"
-          }
+          "start": null,
+          "finish": null
         }
       }
     },
     {
-      "id": 4240703,
-      "name": "Kenny Pickett",
+      "id": 14881,
+      "name": "Russell Wilson",
       "position": "QB",
-      "team": "CAR",
-      "boardRank": 415,
-      "espnRank": 415,
-      "draftRank": 1233.0,
-      "adp": 169.88,
-      "positionRank": "QB57",
+      "team": "FA",
+      "boardRank": 399,
+      "espnRank": 399,
+      "draftRank": 1772.0,
+      "adp": 169.85,
+      "positionRank": "QB53",
       "auctionValue": 0.0,
-      "percentOwned": 0.06,
+      "percentOwned": 0.04,
       "injuryStatus": "ACTIVE",
       "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/kenny-pickett/",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/russell-wilson/",
         "available": false,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "fetchedAt": "2026-11-27T23:31:03.0478115Z",
         "error": "History not fetched",
         "items": []
       },
@@ -33274,45 +32226,45 @@ window.DRAFT_DATA = {
         "adp": {
           "source": "FantasyData historical 2025 PPR ADP",
           "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/qb?season=2025",
-          "overallRank": 395,
-          "positionRank": "QB70",
-          "average": 507.0
+          "overallRank": 259,
+          "positionRank": "QB32",
+          "average": 259.0
         },
         "splits": {
           "start": {
-            "ppg": -0.2,
-            "total": -1.7,
-            "games": 8,
-            "positionRank": "QB93"
+            "ppg": 5.2,
+            "total": 46.8,
+            "games": 9,
+            "positionRank": "QB38"
           },
           "finish": {
-            "ppg": 0.9,
-            "total": 9.4,
-            "games": 10,
-            "positionRank": "QB53"
+            "ppg": 0.3,
+            "total": 3.0,
+            "games": 9,
+            "positionRank": "QB56"
           }
         }
       }
     },
     {
-      "id": 4374033,
-      "name": "Jermar Jefferson",
-      "position": "RB",
+      "id": 11122,
+      "name": "Matt Prater",
+      "position": "K",
       "team": "FA",
-      "boardRank": 416,
-      "espnRank": 416,
-      "draftRank": 1348.0,
-      "adp": 169.88,
-      "positionRank": "RB94",
+      "boardRank": 400,
+      "espnRank": 400,
+      "draftRank": 1773.0,
+      "adp": 169.85,
+      "positionRank": "K40",
       "auctionValue": 0.0,
       "percentOwned": 0.03,
       "injuryStatus": "ACTIVE",
       "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/jermar-jefferson/",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/matt-prater/",
         "available": false,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
         "error": "History not fetched",
         "items": []
       },
@@ -33320,89 +32272,141 @@ window.DRAFT_DATA = {
         "season": 2025,
         "adp": {
           "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
-          "overallRank": 329,
-          "positionRank": "RB91",
-          "average": 345.0
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/k?season=2025",
+          "overallRank": 375,
+          "positionRank": "K23",
+          "average": 455.0
         },
         "splits": {
-          "start": null,
+          "start": {
+            "ppg": 8.2,
+            "total": 66.0,
+            "games": 8,
+            "positionRank": "K12"
+          },
           "finish": {
-            "ppg": 0.0,
-            "total": 0.0,
-            "games": 2,
-            "positionRank": "RB143"
+            "ppg": 4.3,
+            "total": 43.0,
+            "games": 10,
+            "positionRank": "K32"
           }
         }
       }
     },
     {
-      "id": 4242431,
-      "name": "Ty Chandler",
-      "position": "RB",
-      "team": "NO",
-      "boardRank": 417,
-      "espnRank": 417,
-      "draftRank": 1362.0,
-      "adp": 169.88,
-      "positionRank": "RB95",
+      "id": 4426485,
+      "name": "Jonathan Mingo",
+      "position": "WR",
+      "team": "DAL",
+      "boardRank": 401,
+      "espnRank": 401,
+      "draftRank": 1253.0,
+      "adp": 169.86,
+      "positionRank": "WR135",
       "auctionValue": 0.0,
-      "percentOwned": 0.01,
-      "injuryStatus": "INJURY_RESERVE",
-      "injuryReport": null,
+      "percentOwned": 0.09,
+      "injuryStatus": "OUT",
+      "injuryReport": {
+        "id": "649807",
+        "status": "Out",
+        "date": "2026-11-26T00:36Z",
+        "headline": "Mingo (ankle) has been ruled out for Thursday's game against the Eagles.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4426485/jonathan-mingo",
+        "type": "Ankle",
+        "location": "Leg",
+        "detail": "Not Specified",
+        "side": "Not Specified",
+        "returnDate": "2026-12-07"
+      },
       "injuryHistory": {
         "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/ty-chandler/",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/jonathan-mingo/",
         "available": false,
-        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "fetchedAt": "2026-11-24T02:16:41.9015816Z",
         "error": "History not fetched",
         "items": []
       },
       "previousSeason": {
         "season": 2025,
-        "adp": {
-          "source": "FantasyData historical 2025 PPR ADP",
-          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
-          "overallRank": 346,
-          "positionRank": "RB97",
-          "average": 384.0
-        },
+        "adp": null,
+        "splits": {
+          "start": {
+            "ppg": 0.0,
+            "total": 0.0,
+            "games": 9,
+            "positionRank": "WR211"
+          },
+          "finish": {
+            "ppg": 0.4,
+            "total": 3.5,
+            "games": 9,
+            "positionRank": "WR169"
+          }
+        }
+      }
+    },
+    {
+      "id": 2975417,
+      "name": "Patrick Ricard",
+      "position": "RB",
+      "team": "NYG",
+      "boardRank": 402,
+      "espnRank": 402,
+      "draftRank": 1273.0,
+      "adp": 169.86,
+      "positionRank": "RB91",
+      "auctionValue": 0.0,
+      "percentOwned": 0.07,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/patrick-ricard/",
+        "available": false,
+        "fetchedAt": "2026-11-25T23:40:15.6577212Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
         "splits": {
           "start": {
             "ppg": 0.0,
             "total": 0.0,
             "games": 8,
-            "positionRank": "RB158"
+            "positionRank": "RB147"
           },
           "finish": {
-            "ppg": 0.9,
-            "total": 8.8,
+            "ppg": 0.2,
+            "total": 2.1,
             "games": 10,
-            "positionRank": "RB95"
+            "positionRank": "RB112"
           }
         }
       }
     },
     {
-      "id": 4605951,
-      "name": "CJ Daniels",
+      "id": 4567096,
+      "name": "John Metchie III",
       "position": "WR",
-      "team": "LAR",
-      "boardRank": 418,
-      "espnRank": 418,
-      "draftRank": 1432.0,
-      "adp": 169.88,
-      "positionRank": "WR141",
+      "team": "CAR",
+      "boardRank": 403,
+      "espnRank": 403,
+      "draftRank": 1357.0,
+      "adp": 169.86,
+      "positionRank": "WR136",
       "auctionValue": 0.0,
-      "percentOwned": 0.54,
+      "percentOwned": 0.1,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
-        "id": "649926",
+        "id": "649512",
         "status": "Active",
-        "date": "2026-11-26T17:25Z",
-        "headline": "Daniels did not draw a target or log a touch Wednesday in a 26-13 win against the Packers.",
+        "date": "2026-11-24T02:40Z",
+        "headline": "Metchie caught one of three targets for 19 yards during the Panthers' 35-33 win over the Ravens on Sunday.",
         "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4605951/cj-daniels",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4567096/john-metchie-iii",
         "type": null,
         "location": null,
         "detail": null,
@@ -33411,9 +32415,62 @@ window.DRAFT_DATA = {
       },
       "injuryHistory": {
         "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/cj-daniels/",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/john-metchie/",
         "available": false,
-        "fetchedAt": "2026-11-22T21:05:31.7780831Z",
+        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": {
+            "ppg": 0.7,
+            "total": 5.8,
+            "games": 8,
+            "positionRank": "WR163"
+          },
+          "finish": {
+            "ppg": 7.3,
+            "total": 66.1,
+            "games": 9,
+            "positionRank": "WR49"
+          }
+        }
+      }
+    },
+    {
+      "id": 5085189,
+      "name": "Jack Endries",
+      "position": "TE",
+      "team": "CIN",
+      "boardRank": 404,
+      "espnRank": 404,
+      "draftRank": 1441.0,
+      "adp": 169.86,
+      "positionRank": "TE52",
+      "auctionValue": 0.0,
+      "percentOwned": 0.04,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "649655",
+        "status": "Active",
+        "date": "2026-11-25T01:28Z",
+        "headline": "Endries caught four of five targets for 33 yards during Monday night's 22-20 loss to the Commanders.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/5085189/jack-endries",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/jack-endries/",
+        "available": false,
+        "fetchedAt": "2026-11-17T22:57:28.0336505Z",
         "error": "History not fetched",
         "items": []
       },
@@ -33427,67 +32484,183 @@ window.DRAFT_DATA = {
       }
     },
     {
-      "id": 4808759,
-      "name": "Camden Brown",
-      "position": "WR",
-      "team": "DAL",
-      "boardRank": 419,
-      "espnRank": 419,
-      "draftRank": 1448.0,
-      "adp": 169.88,
-      "positionRank": "WR142",
+      "id": 3123052,
+      "name": "Michael Badgley",
+      "position": "K",
+      "team": "FA",
+      "boardRank": 405,
+      "espnRank": 405,
+      "draftRank": 1741.0,
+      "adp": 169.86,
+      "positionRank": "K41",
       "auctionValue": 0.0,
-      "percentOwned": 0.06,
-      "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "650284",
-        "status": "Active",
-        "date": "2026-11-28T05:13Z",
-        "headline": "Brown caught his lone target for 19 yards in Thursday's loss to the Eagles.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4808759/camden-brown",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
-      "injuryHistory": {
-        "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/camden-brown/",
-        "available": false,
-        "fetchedAt": "2026-11-18T22:37:14.2319626Z",
-        "error": "History not fetched",
-        "items": []
-      },
-      "previousSeason": {
-        "season": 2025,
-        "adp": null,
-        "splits": {
-          "start": null,
-          "finish": null
-        }
-      }
-    },
-    {
-      "id": 4635009,
-      "name": "J. Michael Sturdivant",
-      "position": "WR",
-      "team": "GB",
-      "boardRank": 420,
-      "espnRank": 420,
-      "draftRank": 1453.0,
-      "adp": 169.88,
-      "positionRank": "WR143",
-      "auctionValue": 0.0,
-      "percentOwned": 0.05,
+      "percentOwned": 0.02,
       "injuryStatus": "ACTIVE",
       "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
-        "sourceUrl": "https://www.playerprofiler.com/nfl/j-michael-sturdivant/",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/michael-badgley/",
         "available": false,
-        "fetchedAt": "2026-10-14T18:41:16.8593885Z",
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": {
+            "ppg": 8.8,
+            "total": 35.0,
+            "games": 4,
+            "positionRank": "K11"
+          },
+          "finish": {
+            "ppg": 6.3,
+            "total": 38.0,
+            "games": 6,
+            "positionRank": "K24"
+          }
+        }
+      }
+    },
+    {
+      "id": 3068267,
+      "name": "Austin Ekeler",
+      "position": "RB",
+      "team": "WSH",
+      "boardRank": 406,
+      "espnRank": 406,
+      "draftRank": 1742.0,
+      "adp": 169.86,
+      "positionRank": "RB92",
+      "auctionValue": 0.0,
+      "percentOwned": 10.59,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "649630",
+        "status": "Active",
+        "date": "2026-11-25T00:18Z",
+        "headline": "Ekeler turned seven carries into 41 yards and caught two of three targets for three yards during the Commanders' 22-20 win over the Bengals...",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/3068267/austin-ekeler",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/austin-ekeler/",
+        "available": false,
+        "fetchedAt": "2026-11-06T20:56:16.5901687Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
+          "overallRank": 103,
+          "positionRank": "RB37",
+          "average": 103.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 1.5,
+            "total": 13.1,
+            "games": 9,
+            "positionRank": "RB82"
+          },
+          "finish": {
+            "ppg": 0.0,
+            "total": 0.0,
+            "games": 9,
+            "positionRank": "RB123"
+          }
+        }
+      }
+    },
+    {
+      "id": 4596602,
+      "name": "Brashard Smith",
+      "position": "RB",
+      "team": "KC",
+      "boardRank": 407,
+      "espnRank": 407,
+      "draftRank": 328.0,
+      "adp": 169.87,
+      "positionRank": "RB93",
+      "auctionValue": 0.0,
+      "percentOwned": 0.29,
+      "injuryStatus": "INJURY_RESERVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/brashard-smith/",
+        "available": false,
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/rb?season=2025",
+          "overallRank": 253,
+          "positionRank": "RB75",
+          "average": 253.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 3.8,
+            "total": 34.4,
+            "games": 9,
+            "positionRank": "RB60"
+          },
+          "finish": {
+            "ppg": 3.3,
+            "total": 29.6,
+            "games": 9,
+            "positionRank": "RB66"
+          }
+        }
+      }
+    },
+    {
+      "id": 4831959,
+      "name": "Eli Raridon",
+      "position": "TE",
+      "team": "NE",
+      "boardRank": 408,
+      "espnRank": 408,
+      "draftRank": 476.0,
+      "adp": 169.87,
+      "positionRank": "TE53",
+      "auctionValue": 0.0,
+      "percentOwned": 3.03,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "648299",
+        "status": "Active",
+        "date": "2026-11-17T04:43Z",
+        "headline": "Raridon caught his only target for six yards in Sunday's loss to the Lions in Munich.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4831959/eli-raridon",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/eli-raridon/",
+        "available": false,
+        "fetchedAt": "2026-11-25T23:40:15.6577212Z",
         "error": "History not fetched",
         "items": []
       },
@@ -33497,6 +32670,516 @@ window.DRAFT_DATA = {
         "splits": {
           "start": null,
           "finish": null
+        }
+      }
+    },
+    {
+      "id": 4567156,
+      "name": "Treylon Burks",
+      "position": "WR",
+      "team": "WSH",
+      "boardRank": 409,
+      "espnRank": 409,
+      "draftRank": 1000.0,
+      "adp": 169.87,
+      "positionRank": "WR137",
+      "auctionValue": 0.0,
+      "percentOwned": 7.07,
+      "injuryStatus": "QUESTIONABLE",
+      "injuryReport": {
+        "id": "-2086699",
+        "status": "Questionable",
+        "date": "2026-11-29T21:53Z",
+        "headline": "questionable",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4567156/treylon-burks",
+        "type": "Hip",
+        "location": "Leg",
+        "detail": null,
+        "side": null,
+        "returnDate": "2026-11-29"
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/treylon-burks/",
+        "available": false,
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": {
+            "ppg": 0.4,
+            "total": 2.4,
+            "games": 6,
+            "positionRank": "WR175"
+          },
+          "finish": {
+            "ppg": 3.2,
+            "total": 29.0,
+            "games": 9,
+            "positionRank": "WR101"
+          }
+        }
+      }
+    },
+    {
+      "id": 3054212,
+      "name": "Jonnu Smith",
+      "position": "TE",
+      "team": "GB",
+      "boardRank": 410,
+      "espnRank": 410,
+      "draftRank": 1017.0,
+      "adp": 169.87,
+      "positionRank": "TE54",
+      "auctionValue": 0.0,
+      "percentOwned": 0.1,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/jonnu-smith/",
+        "available": false,
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/te?season=2025",
+          "overallRank": 150,
+          "positionRank": "TE16",
+          "average": 150.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 6.7,
+            "total": 53.9,
+            "games": 8,
+            "positionRank": "TE26"
+          },
+          "finish": {
+            "ppg": 3.7,
+            "total": 36.8,
+            "games": 10,
+            "positionRank": "TE42"
+          }
+        }
+      }
+    },
+    {
+      "id": 4430191,
+      "name": "Skyy Moore",
+      "position": "WR",
+      "team": "GB",
+      "boardRank": 411,
+      "espnRank": 411,
+      "draftRank": 1329.0,
+      "adp": 169.87,
+      "positionRank": "WR138",
+      "auctionValue": 0.0,
+      "percentOwned": 0.17,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "649915",
+        "status": "Active",
+        "date": "2026-11-26T16:17Z",
+        "headline": "Moore returned three kickoffs for 48 yards and one punt for 11 yards Wednesday in a loss to the Rams.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4430191/skyy-moore",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/skyy-moore/",
+        "available": false,
+        "fetchedAt": "2026-11-16T23:45:39.3561965Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": {
+            "ppg": 0.9,
+            "total": 7.7,
+            "games": 9,
+            "positionRank": "WR156"
+          },
+          "finish": {
+            "ppg": 1.1,
+            "total": 10.2,
+            "games": 9,
+            "positionRank": "WR143"
+          }
+        }
+      }
+    },
+    {
+      "id": 3895856,
+      "name": "Christian Kirk",
+      "position": "WR",
+      "team": "SF",
+      "boardRank": 412,
+      "espnRank": 412,
+      "draftRank": 1335.0,
+      "adp": 169.87,
+      "positionRank": "WR139",
+      "auctionValue": 0.0,
+      "percentOwned": 1.18,
+      "injuryStatus": "INJURY_RESERVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/christian-kirk/",
+        "available": false,
+        "fetchedAt": "2026-11-27T23:31:03.0478115Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": {
+          "source": "FantasyData historical 2025 PPR ADP",
+          "sourceUrl": "https://fantasydata.com/nfl/ppr-adp/wr?season=2025",
+          "overallRank": 152,
+          "positionRank": "WR57",
+          "average": 152.0
+        },
+        "splits": {
+          "start": {
+            "ppg": 3.4,
+            "total": 27.5,
+            "games": 8,
+            "positionRank": "WR104"
+          },
+          "finish": {
+            "ppg": 3.7,
+            "total": 37.0,
+            "games": 10,
+            "positionRank": "WR94"
+          }
+        }
+      }
+    },
+    {
+      "id": 4036032,
+      "name": "Brittain Brown",
+      "position": "RB",
+      "team": "CHI",
+      "boardRank": 413,
+      "espnRank": 413,
+      "draftRank": 1364.0,
+      "adp": 169.87,
+      "positionRank": "RB94",
+      "auctionValue": 0.0,
+      "percentOwned": 0.03,
+      "injuryStatus": "INJURY_RESERVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/brittain-brown/",
+        "available": false,
+        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": {
+            "ppg": 9.7,
+            "total": 9.7,
+            "games": 1,
+            "positionRank": "RB28"
+          },
+          "finish": {
+            "ppg": 1.2,
+            "total": 9.7,
+            "games": 8,
+            "positionRank": "RB92"
+          }
+        }
+      }
+    },
+    {
+      "id": 4367567,
+      "name": "Julius Chestnut",
+      "position": "RB",
+      "team": "TEN",
+      "boardRank": 414,
+      "espnRank": 414,
+      "draftRank": 1365.0,
+      "adp": 169.87,
+      "positionRank": "RB95",
+      "auctionValue": 0.0,
+      "percentOwned": 0.04,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/julius-chestnut/",
+        "available": false,
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": {
+            "ppg": 0.4,
+            "total": 3.6,
+            "games": 9,
+            "positionRank": "RB105"
+          },
+          "finish": {
+            "ppg": 0.0,
+            "total": 0.4,
+            "games": 9,
+            "positionRank": "RB119"
+          }
+        }
+      }
+    },
+    {
+      "id": 4360405,
+      "name": "Jake Bobo",
+      "position": "WR",
+      "team": "SEA",
+      "boardRank": 415,
+      "espnRank": 415,
+      "draftRank": 1382.0,
+      "adp": 169.87,
+      "positionRank": "WR140",
+      "auctionValue": 0.0,
+      "percentOwned": 0.05,
+      "injuryStatus": "INJURY_RESERVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/jake-bobo/",
+        "available": false,
+        "fetchedAt": "2026-11-28T22:09:34.1559881Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": {
+            "ppg": 0.5,
+            "total": 4.0,
+            "games": 8,
+            "positionRank": "WR172"
+          },
+          "finish": {
+            "ppg": 0.0,
+            "total": 0.0,
+            "games": 10,
+            "positionRank": "WR208"
+          }
+        }
+      }
+    },
+    {
+      "id": 4578436,
+      "name": "Coleman Owen",
+      "position": "WR",
+      "team": "FA",
+      "boardRank": 416,
+      "espnRank": 416,
+      "draftRank": 1428.0,
+      "adp": 169.87,
+      "positionRank": "WR141",
+      "auctionValue": 0.0,
+      "percentOwned": 0.01,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/coleman-owen/",
+        "available": false,
+        "fetchedAt": "2026-11-26T23:53:35.5478565Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": null,
+          "finish": null
+        }
+      }
+    },
+    {
+      "id": 3948283,
+      "name": "Stephen Carlson",
+      "position": "TE",
+      "team": "CHI",
+      "boardRank": 417,
+      "espnRank": 417,
+      "draftRank": 1788.0,
+      "adp": 169.87,
+      "positionRank": "TE55",
+      "auctionValue": 0.0,
+      "percentOwned": 0.01,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": {
+        "id": "650038",
+        "status": "Active",
+        "date": "2026-11-27T01:39Z",
+        "headline": "Carlson caught two of his four targets for 30 yards during Chicago's win over the Lions on Thursday.",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/3948283/stephen-carlson",
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
+      },
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/stephen-carlson/",
+        "available": false,
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": {
+            "ppg": 0.0,
+            "total": 0.0,
+            "games": 5,
+            "positionRank": "TE126"
+          },
+          "finish": {
+            "ppg": 0.0,
+            "total": 0.0,
+            "games": 10,
+            "positionRank": "TE133"
+          }
+        }
+      }
+    },
+    {
+      "id": 4240600,
+      "name": "Kadarius Toney",
+      "position": "WR",
+      "team": "FA",
+      "boardRank": 418,
+      "espnRank": 418,
+      "draftRank": 1898.0,
+      "adp": 169.87,
+      "positionRank": "WR142",
+      "auctionValue": 0.0,
+      "percentOwned": 0.04,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/kadarius-toney/",
+        "available": false,
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": null,
+          "finish": null
+        }
+      }
+    },
+    {
+      "id": 4240750,
+      "name": "Mohamed Ibrahim",
+      "position": "RB",
+      "team": "FA",
+      "boardRank": 419,
+      "espnRank": 419,
+      "draftRank": 2203.0,
+      "adp": 169.87,
+      "positionRank": "RB96",
+      "auctionValue": 0.0,
+      "percentOwned": 0.01,
+      "injuryStatus": "ACTIVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/mohamed-ibrahim/",
+        "available": false,
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": null,
+          "finish": null
+        }
+      }
+    },
+    {
+      "id": 4259147,
+      "name": "Jake Tonges",
+      "position": "TE",
+      "team": "SF",
+      "boardRank": 420,
+      "espnRank": 420,
+      "draftRank": 447.0,
+      "adp": 169.88,
+      "positionRank": "TE56",
+      "auctionValue": 0.0,
+      "percentOwned": 0.17,
+      "injuryStatus": "INJURY_RESERVE",
+      "injuryReport": null,
+      "injuryHistory": {
+        "source": "PlayerProfiler",
+        "sourceUrl": "https://www.playerprofiler.com/nfl/jake-tonges/",
+        "available": false,
+        "fetchedAt": "2026-11-29T22:10:52.3926464Z",
+        "error": "History not fetched",
+        "items": []
+      },
+      "previousSeason": {
+        "season": 2025,
+        "adp": null,
+        "splits": {
+          "start": {
+            "ppg": 8.1,
+            "total": 72.6,
+            "games": 9,
+            "positionRank": "TE20"
+          },
+          "finish": {
+            "ppg": 2.3,
+            "total": 20.7,
+            "games": 9,
+            "positionRank": "TE58"
+          }
         }
       }
     }
