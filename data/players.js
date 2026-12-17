@@ -10,9 +10,9 @@ window.DRAFT_DATA = {
     "previousSeasonAdpSource": "https://fantasydata.com/nfl/ppr-adp?season=2025",
     "injurySource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
     "injuryHistorySource": "https://www.playerprofiler.com/nfl/",
-    "injuryHistoryUpdatedAt": "2026-12-16T22:39:51.9170279Z",
-    "injuryUpdatedAt": "2026-12-16T22:39:40Z",
-    "updatedAt": "2026-12-16T22:40:05.4781263Z",
+    "injuryHistoryUpdatedAt": "2026-12-17T19:47:18.9881045Z",
+    "injuryUpdatedAt": "2026-12-17T19:47:06Z",
+    "updatedAt": "2026-12-17T19:49:21.1867096Z",
     "playerCount": 420
   },
   "players": [
@@ -27,13 +27,13 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB1",
       "auctionValue": 57.0,
-      "percentOwned": 99.92,
+      "percentOwned": 99.93,
       "injuryStatus": "QUESTIONABLE",
       "injuryReport": {
-        "id": "653551",
+        "id": "653715",
         "status": "Questionable",
-        "date": "2026-12-16T21:11Z",
-        "headline": "Gibbs (ankle) was listed as a limited participant on Wednesday's injury report, according to the Lions' official X account.",
+        "date": "2026-12-17T19:05Z",
+        "headline": "Gibbs (ankle) took part in Thursday's practice, Eric Woodyard of ESPN.com reports.",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4429795/jahmyr-gibbs",
         "type": "Ankle",
@@ -46,7 +46,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/jahmyr-gibbs/",
         "available": true,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "Ankle Injury",
@@ -106,7 +106,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB2",
       "auctionValue": 56.0,
-      "percentOwned": 99.88,
+      "percentOwned": 99.89,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653016",
@@ -175,7 +175,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR1",
       "auctionValue": 56.0,
-      "percentOwned": 99.91,
+      "percentOwned": 99.92,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653029",
@@ -294,7 +294,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR2",
       "auctionValue": 55.0,
-      "percentOwned": 63.08,
+      "percentOwned": 62.7,
       "injuryStatus": "INJURY_RESERVE",
       "injuryReport": {
         "id": "653269",
@@ -313,7 +313,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/puka-nacua/",
         "available": true,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "MCL/PCL Sprain",
@@ -453,7 +453,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB3",
       "auctionValue": 54.0,
-      "percentOwned": 99.56,
+      "percentOwned": 99.61,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653009",
@@ -681,21 +681,9 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB4",
       "auctionValue": 52.0,
-      "percentOwned": 99.91,
+      "percentOwned": 99.92,
       "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "653146",
-        "status": "Active",
-        "date": "2026-12-14T03:00Z",
-        "headline": "McCaffrey rushed 16 times for 69 yards and brought in three of four targets for 37 yards in the 49ers' 27-12 win over the...",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/3117251/christian-mccaffrey",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
+      "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/christian-mccaffrey/",
@@ -910,7 +898,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR4",
       "auctionValue": 52.0,
-      "percentOwned": 99.91,
+      "percentOwned": 99.92,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653023",
@@ -1029,7 +1017,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB5",
       "auctionValue": 51.0,
-      "percentOwned": 99.88,
+      "percentOwned": 99.89,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653182",
@@ -1108,20 +1096,20 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR5",
       "auctionValue": 50.0,
-      "percentOwned": 99.88,
-      "injuryStatus": "QUESTIONABLE",
+      "percentOwned": 99.9,
+      "injuryStatus": "ACTIVE",
       "injuryReport": {
-        "id": "652175",
-        "status": "Questionable",
-        "date": "2026-12-09T00:43Z",
-        "headline": "Head coach Brian Schottenheimer told reporters Tuesday that Lamb is working through an ankle injury but should be available following the Cowboys' Week 14...",
+        "id": "653585",
+        "status": "Active",
+        "date": "2026-12-16T22:48Z",
+        "headline": "Lamb (ankle) wasn't listed on the Cowboys' injury report Wednesday, Tommy Yarrish of the Cowboys' official site reports.",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4241389/ceedee-lamb",
-        "type": "Ankle",
-        "location": "Leg",
-        "detail": "Not Specified",
-        "side": "Not Specified",
-        "returnDate": "2026-12-20"
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
       },
       "injuryHistory": {
         "source": "PlayerProfiler",
@@ -1267,7 +1255,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR6",
       "auctionValue": 48.0,
-      "percentOwned": 99.82,
+      "percentOwned": 99.84,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "652573",
@@ -1366,14 +1354,14 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB6",
       "auctionValue": 46.0,
-      "percentOwned": 25.0,
+      "percentOwned": 24.97,
       "injuryStatus": "INJURY_RESERVE",
       "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/devon-achane/",
         "available": true,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "Knee Injury",
@@ -1483,7 +1471,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB7",
       "auctionValue": 45.0,
-      "percentOwned": 92.61,
+      "percentOwned": 92.46,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653102",
@@ -1552,7 +1540,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB8",
       "auctionValue": 43.0,
-      "percentOwned": 96.95,
+      "percentOwned": 97.08,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653055",
@@ -1641,7 +1629,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB9",
       "auctionValue": 42.0,
-      "percentOwned": 95.06,
+      "percentOwned": 94.81,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653015",
@@ -1830,7 +1818,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB10",
       "auctionValue": 40.0,
-      "percentOwned": 98.41,
+      "percentOwned": 98.36,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653043",
@@ -1939,7 +1927,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB11",
       "auctionValue": 38.0,
-      "percentOwned": 98.3,
+      "percentOwned": 98.31,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653121",
@@ -2008,7 +1996,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR7",
       "auctionValue": 37.0,
-      "percentOwned": 99.09,
+      "percentOwned": 99.14,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653017",
@@ -2147,13 +2135,13 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB12",
       "auctionValue": 36.0,
-      "percentOwned": 80.44,
+      "percentOwned": 80.94,
       "injuryStatus": "INJURY_RESERVE",
       "injuryReport": {
-        "id": "653536",
+        "id": "653598",
         "status": "Injured Reserve",
-        "date": "2026-12-16T19:25Z",
-        "headline": "Head coach Mike LaFleur said Wednesday that the Cardinals will be \"smart about it\" with regard to Love's (ankle) practice reps during Week 15...",
+        "date": "2026-12-17T00:04Z",
+        "headline": "Love (ankle) practiced in a limited fashion Wednesday, Darren Urban of the Cardinals' official site reports.",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4870808/jeremiyah-love",
         "type": "Ankle",
@@ -2166,7 +2154,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/jeremiyah-love/",
         "available": true,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "Ankle Injury",
@@ -2210,7 +2198,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR8",
       "auctionValue": 35.0,
-      "percentOwned": 63.23,
+      "percentOwned": 62.36,
       "injuryStatus": "INJURY_RESERVE",
       "injuryReport": {
         "id": "653403",
@@ -2229,7 +2217,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/aj-brown/",
         "available": true,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "Hamstring Injury",
@@ -2419,7 +2407,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "TE1",
       "auctionValue": 34.0,
-      "percentOwned": 99.81,
+      "percentOwned": 99.84,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "651897",
@@ -2508,26 +2496,26 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "TE2",
       "auctionValue": 33.0,
-      "percentOwned": 99.73,
-      "injuryStatus": "ACTIVE",
+      "percentOwned": 99.75,
+      "injuryStatus": "QUESTIONABLE",
       "injuryReport": {
-        "id": "653097",
-        "status": "Active",
-        "date": "2026-12-14T00:54Z",
-        "headline": "Bowers posted three catches (on seven targets) for 55 yards during Sunday's 41-18 loss to the Chargers.",
+        "id": "653586",
+        "status": "Questionable",
+        "date": "2026-12-16T22:57Z",
+        "headline": "Bowers (ankle) was a limited participant in Wednesday's practice, Ryan McFadden of ESPN.com reports.",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4432665/brock-bowers",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
+        "type": "Ankle",
+        "location": "Leg",
+        "detail": "Not Specified",
+        "side": "Not Specified",
+        "returnDate": "2026-12-20"
       },
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/brock-bowers/",
         "available": true,
-        "fetchedAt": "2026-12-13T05:59:18.8988269Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "Ankle Injury",
@@ -2537,7 +2525,7 @@ window.DRAFT_DATA = {
             "severity": "low",
             "severityColor": "#72CF6B",
             "gamesMissed": 2,
-            "injuryReports": 2
+            "injuryReports": 3
           },
           {
             "injury": "Meniscus Trim",
@@ -2617,7 +2605,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR9",
       "auctionValue": 32.0,
-      "percentOwned": 98.54,
+      "percentOwned": 98.52,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653076",
@@ -2796,7 +2784,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR10",
       "auctionValue": 32.0,
-      "percentOwned": 98.87,
+      "percentOwned": 98.91,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653030",
@@ -2975,7 +2963,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR11",
       "auctionValue": 31.0,
-      "percentOwned": 92.28,
+      "percentOwned": 92.02,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653066",
@@ -3084,7 +3072,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "QB1",
       "auctionValue": 30.0,
-      "percentOwned": 99.9,
+      "percentOwned": 99.91,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653181",
@@ -3203,7 +3191,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR12",
       "auctionValue": 30.0,
-      "percentOwned": 98.2,
+      "percentOwned": 98.22,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "652118",
@@ -3292,7 +3280,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB13",
       "auctionValue": 29.0,
-      "percentOwned": 99.87,
+      "percentOwned": 99.88,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653032",
@@ -3491,7 +3479,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR13",
       "auctionValue": 28.0,
-      "percentOwned": 95.93,
+      "percentOwned": 95.91,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653038",
@@ -3600,7 +3588,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB14",
       "auctionValue": 27.0,
-      "percentOwned": 93.49,
+      "percentOwned": 93.48,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653037",
@@ -3729,7 +3717,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB15",
       "auctionValue": 26.0,
-      "percentOwned": 98.65,
+      "percentOwned": 98.75,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653559",
@@ -3818,7 +3806,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB16",
       "auctionValue": 25.0,
-      "percentOwned": 95.97,
+      "percentOwned": 95.84,
       "injuryStatus": "QUESTIONABLE",
       "injuryReport": {
         "id": "653561",
@@ -3837,7 +3825,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/kyren-williams/",
         "available": true,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "Ankle Sprain",
@@ -3907,7 +3895,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR14",
       "auctionValue": 24.0,
-      "percentOwned": 98.52,
+      "percentOwned": 98.5,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653115",
@@ -4026,7 +4014,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR15",
       "auctionValue": 23.0,
-      "percentOwned": 97.11,
+      "percentOwned": 97.01,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653018",
@@ -4175,7 +4163,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB17",
       "auctionValue": 22.0,
-      "percentOwned": 87.74,
+      "percentOwned": 87.71,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653054",
@@ -4294,7 +4282,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR16",
       "auctionValue": 22.0,
-      "percentOwned": 97.9,
+      "percentOwned": 97.93,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653069",
@@ -4363,13 +4351,13 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR17",
       "auctionValue": 22.0,
-      "percentOwned": 98.1,
+      "percentOwned": 98.08,
       "injuryStatus": "QUESTIONABLE",
       "injuryReport": {
-        "id": "653578",
+        "id": "653701",
         "status": "Questionable",
-        "date": "2026-12-16T22:22Z",
-        "headline": "Flowers (foot) was a limited participant in Wednesday's practice.",
+        "date": "2026-12-17T18:16Z",
+        "headline": "Flowers (foot) is practicing Thursday after he was limited in Wednesday's practice, Jamison Hensley of ESPN.com reports.",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4429615/zay-flowers",
         "type": "Foot",
@@ -4382,7 +4370,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/zay-flowers/",
         "available": true,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "Hamstring Strain",
@@ -4492,7 +4480,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR18",
       "auctionValue": 21.0,
-      "percentOwned": 90.71,
+      "percentOwned": 90.66,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653133",
@@ -4591,13 +4579,13 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB18",
       "auctionValue": 21.0,
-      "percentOwned": 90.9,
+      "percentOwned": 90.91,
       "injuryStatus": "QUESTIONABLE",
       "injuryReport": {
-        "id": "653555",
+        "id": "653698",
         "status": "Questionable",
-        "date": "2026-12-16T21:22Z",
-        "headline": "Judkins (concussion) was listed as a non-participant on Wednesday's injury report, Chris Easterling of the Akron Beacon Journal reports.",
+        "date": "2026-12-17T18:07Z",
+        "headline": "Judkins (concussion) isn't participating in Thursday's practice, Scott Petrak of the Elyria Chronicle-Telegram reports.",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4685702/quinshon-judkins",
         "type": "Concussion",
@@ -4610,7 +4598,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/quinshon-judkins/",
         "available": true,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "Concussion",
@@ -4680,7 +4668,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR19",
       "auctionValue": 20.0,
-      "percentOwned": 87.69,
+      "percentOwned": 87.86,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653100",
@@ -4819,7 +4807,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR20",
       "auctionValue": 19.0,
-      "percentOwned": 98.4,
+      "percentOwned": 98.47,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653059",
@@ -5048,7 +5036,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "TE3",
       "auctionValue": 19.0,
-      "percentOwned": 83.9,
+      "percentOwned": 83.52,
       "injuryStatus": "OUT",
       "injuryReport": {
         "id": "653390",
@@ -5067,7 +5055,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/colston-loveland/",
         "available": true,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "MCL Sprain",
@@ -5127,7 +5115,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "QB2",
       "auctionValue": 18.0,
-      "percentOwned": 68.09,
+      "percentOwned": 67.84,
       "injuryStatus": "INJURY_RESERVE",
       "injuryReport": {
         "id": "653456",
@@ -5146,7 +5134,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/lamar-jackson/",
         "available": true,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "Hand Injury",
@@ -5286,7 +5274,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR21",
       "auctionValue": 17.0,
-      "percentOwned": 88.82,
+      "percentOwned": 88.72,
       "injuryStatus": "INJURY_RESERVE",
       "injuryReport": {
         "id": "653558",
@@ -5305,7 +5293,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/davante-adams/",
         "available": true,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "Knee Injury",
@@ -5555,7 +5543,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB19",
       "auctionValue": 17.0,
-      "percentOwned": 90.64,
+      "percentOwned": 90.51,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653118",
@@ -5644,13 +5632,13 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB20",
       "auctionValue": 15.0,
-      "percentOwned": 96.81,
+      "percentOwned": 96.83,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
-        "id": "653441",
+        "id": "653716",
         "status": "Active",
-        "date": "2026-12-16T01:00Z",
-        "headline": "Swift (knee) was labeled a full participant in Tuesday's practice walkthrough.",
+        "date": "2026-12-17T19:36Z",
+        "headline": "Swift (knee) doesn't have a designation for Saturday's game at Buffalo.",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4259545/dandre-swift",
         "type": null,
@@ -5833,26 +5821,26 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB21",
       "auctionValue": 15.0,
-      "percentOwned": 93.84,
-      "injuryStatus": "ACTIVE",
+      "percentOwned": 93.94,
+      "injuryStatus": "QUESTIONABLE",
       "injuryReport": {
-        "id": "653351",
-        "status": "Active",
-        "date": "2026-12-15T04:21Z",
-        "headline": "Tuten rushed 20 times for 79 yards and a touchdown and failed to bring in his only target in the Jaguars' 27-9 win over...",
+        "id": "653694",
+        "status": "Questionable",
+        "date": "2026-12-17T17:33Z",
+        "headline": "Tuten (ankle/foot) was spotted working in the Jaguars' indoor facility Thursday, Ryan O&#39;Halloran of The Florida Times-Union reports.",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4882093/bhayshul-tuten",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
+        "type": "Ankle",
+        "location": "Leg",
+        "detail": "Not Specified",
+        "side": "Not Specified",
+        "returnDate": "2026-12-20"
       },
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/bhayshul-tuten/",
         "available": true,
-        "fetchedAt": "2026-12-14T05:42:48.8511844Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "Ankle/Foot Injury",
@@ -5922,7 +5910,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR22",
       "auctionValue": 14.0,
-      "percentOwned": 80.1,
+      "percentOwned": 79.9,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653052",
@@ -6131,13 +6119,13 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB22",
       "auctionValue": 13.0,
-      "percentOwned": 98.0,
+      "percentOwned": 97.2,
       "injuryStatus": "QUESTIONABLE",
       "injuryReport": {
-        "id": "653569",
+        "id": "653689",
         "status": "Questionable",
-        "date": "2026-12-16T21:49Z",
-        "headline": "Irving (ankle/personal) was listed as a non-participant on Wednesday's injury report, Scott Smith of the Buccaneers' official site reports.",
+        "date": "2026-12-17T16:53Z",
+        "headline": "Irving (ankle) wasn't spotted during the portion of Thursday's practice open to the media, Greg Auman of Fox Sports reports.",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4596448/bucky-irving",
         "type": "Ankle",
@@ -6150,7 +6138,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/bucky-irving/",
         "available": true,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "Foot Sprain",
@@ -6250,14 +6238,14 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR23",
       "auctionValue": 13.0,
-      "percentOwned": 26.56,
+      "percentOwned": 26.48,
       "injuryStatus": "INJURY_RESERVE",
       "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/terry-mclaurin/",
         "available": true,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "Knee Injury",
@@ -6397,7 +6385,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR24",
       "auctionValue": 12.0,
-      "percentOwned": 93.01,
+      "percentOwned": 93.04,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653189",
@@ -6526,7 +6514,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "TE4",
       "auctionValue": 11.0,
-      "percentOwned": 91.41,
+      "percentOwned": 91.64,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653012",
@@ -6605,7 +6593,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR25",
       "auctionValue": 11.0,
-      "percentOwned": 93.37,
+      "percentOwned": 93.38,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653049",
@@ -6694,7 +6682,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR26",
       "auctionValue": 10.0,
-      "percentOwned": 91.28,
+      "percentOwned": 91.3,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653107",
@@ -6783,7 +6771,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "QB3",
       "auctionValue": 10.0,
-      "percentOwned": 92.36,
+      "percentOwned": 92.29,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653093",
@@ -6902,7 +6890,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "QB4",
       "auctionValue": 10.0,
-      "percentOwned": 60.67,
+      "percentOwned": 60.17,
       "injuryStatus": "OUT",
       "injuryReport": {
         "id": "653198",
@@ -6921,7 +6909,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/drake-maye/",
         "available": true,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "Ankle Injury",
@@ -6991,14 +6979,14 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB23",
       "auctionValue": 10.0,
-      "percentOwned": 54.33,
+      "percentOwned": 53.32,
       "injuryStatus": "INJURY_RESERVE",
       "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/david-montgomery/",
         "available": true,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "Foot Injury",
@@ -7168,7 +7156,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB24",
       "auctionValue": 9.0,
-      "percentOwned": 38.72,
+      "percentOwned": 38.19,
       "injuryStatus": "INJURY_RESERVE",
       "injuryReport": {
         "id": "652247",
@@ -7187,7 +7175,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/jadarian-price/",
         "available": true,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "Torn ACL",
@@ -7231,7 +7219,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR27",
       "auctionValue": 9.0,
-      "percentOwned": 92.78,
+      "percentOwned": 92.77,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653060",
@@ -7336,7 +7324,7 @@ window.DRAFT_DATA = {
         "id": "653531",
         "status": "Injured Reserve",
         "date": "2026-12-16T19:00Z",
-        "headline": "Coach Mike Vrabel noted Wednesday that Henderson (illness) has a chance to play Monday night against the Chiefs, Taylor Kyles of CLNSMedia.com reports.",
+        "headline": "Patriots head coach Mike Vrabel said Wednesday that Henderson (illness) has a chance to return from injured reserve for Monday's game against the Chiefs,...",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4432710/treveyon-henderson",
         "type": "Illness",
@@ -7349,7 +7337,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/treveyon-henderson/",
         "available": true,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "Illness",
@@ -7439,7 +7427,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR28",
       "auctionValue": 8.0,
-      "percentOwned": 93.13,
+      "percentOwned": 93.51,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653026",
@@ -7502,7 +7490,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR29",
       "auctionValue": 8.0,
-      "percentOwned": 92.81,
+      "percentOwned": 92.78,
       "injuryStatus": "QUESTIONABLE",
       "injuryReport": {
         "id": "653562",
@@ -7521,7 +7509,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/mike-evans/",
         "available": true,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "Achillies Injury",
@@ -7741,7 +7729,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR30",
       "auctionValue": 8.0,
-      "percentOwned": 53.28,
+      "percentOwned": 53.2,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653137",
@@ -7850,7 +7838,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "QB5",
       "auctionValue": 7.0,
-      "percentOwned": 99.51,
+      "percentOwned": 99.56,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653034",
@@ -8009,7 +7997,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB26",
       "auctionValue": 7.0,
-      "percentOwned": 91.44,
+      "percentOwned": 91.37,
       "injuryStatus": "ACTIVE",
       "injuryReport": null,
       "injuryHistory": {
@@ -8146,14 +8134,14 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "QB6",
       "auctionValue": 7.0,
-      "percentOwned": 23.55,
+      "percentOwned": 23.48,
       "injuryStatus": "INJURY_RESERVE",
       "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/jalen-hurts/",
         "available": true,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "Blood Clot",
@@ -8263,7 +8251,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR31",
       "auctionValue": 7.0,
-      "percentOwned": 29.66,
+      "percentOwned": 29.47,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653375",
@@ -8392,7 +8380,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB27",
       "auctionValue": 6.0,
-      "percentOwned": 95.15,
+      "percentOwned": 95.32,
       "injuryStatus": "QUESTIONABLE",
       "injuryReport": {
         "id": "653553",
@@ -8403,15 +8391,15 @@ window.DRAFT_DATA = {
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/3916148/tony-pollard",
         "type": "Ankle",
         "location": "Leg",
-        "detail": null,
-        "side": null,
+        "detail": "Not Specified",
+        "side": "Not Specified",
         "returnDate": "2026-12-20"
       },
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/tony-pollard/",
         "available": true,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "Ankle Injury",
@@ -8531,13 +8519,13 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "TE5",
       "auctionValue": 6.0,
-      "percentOwned": 93.29,
+      "percentOwned": 93.33,
       "injuryStatus": "QUESTIONABLE",
       "injuryReport": {
         "id": "653557",
         "status": "Questionable",
         "date": "2026-12-16T21:23Z",
-        "headline": "Fannin (groin) was a limited participant in Wednesday's practice, Chris Easterling of the Akron Beacon Journalreports.",
+        "headline": "Fannin (groin) was a limited participant in Wednesday's practice, Chris Easterling of the Akron Beacon Journal reports.",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/5083076/harold-fannin-jr",
         "type": "Groin",
@@ -8550,7 +8538,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/harold-fannin/",
         "available": true,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "Groin Strain",
@@ -8610,7 +8598,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "TE6",
       "auctionValue": 6.0,
-      "percentOwned": 72.74,
+      "percentOwned": 72.37,
       "injuryStatus": "QUESTIONABLE",
       "injuryReport": {
         "id": "653546",
@@ -8629,7 +8617,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/kyle-pitts/",
         "available": true,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "Foot Injury",
@@ -8729,7 +8717,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR32",
       "auctionValue": 6.0,
-      "percentOwned": 83.96,
+      "percentOwned": 84.04,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653360",
@@ -8878,7 +8866,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "TE7",
       "auctionValue": 6.0,
-      "percentOwned": 99.26,
+      "percentOwned": 99.31,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653177",
@@ -9147,7 +9135,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR33",
       "auctionValue": 6.0,
-      "percentOwned": 52.6,
+      "percentOwned": 52.44,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653144",
@@ -9256,26 +9244,26 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR34",
       "auctionValue": 5.0,
-      "percentOwned": 97.57,
-      "injuryStatus": "ACTIVE",
+      "percentOwned": 97.67,
+      "injuryStatus": "QUESTIONABLE",
       "injuryReport": {
-        "id": "653186",
-        "status": "Active",
-        "date": "2026-12-14T05:04Z",
-        "headline": "Watson caught six of 11 targets for 48 yards and a touchdown in Sunday's 40-37 loss to the Bills.",
+        "id": "653699",
+        "status": "Questionable",
+        "date": "2026-12-17T18:12Z",
+        "headline": "Watson (undisclosed) was present for the open portion of Thursday's practice with a helmet but spent most of it in the rehab area, Rob...",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4248528/christian-watson",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
+        "type": "Undisclosed",
+        "location": "Other",
+        "detail": "Not Specified",
+        "side": "Not Specified",
+        "returnDate": "2026-12-20"
       },
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/christian-watson/",
         "available": true,
-        "fetchedAt": "2026-12-11T07:38:47.496468Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "Concussion",
@@ -9459,7 +9447,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "QB7",
       "auctionValue": 5.0,
-      "percentOwned": 94.02,
+      "percentOwned": 94.01,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "652117",
@@ -9568,13 +9556,13 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR35",
       "auctionValue": 5.0,
-      "percentOwned": 95.48,
+      "percentOwned": 95.6,
       "injuryStatus": "QUESTIONABLE",
       "injuryReport": {
-        "id": "653534",
+        "id": "653686",
         "status": "Questionable",
-        "date": "2026-12-16T19:15Z",
-        "headline": "Washington (shoulder) is expected to practice fully this week, per Jaguars coach Liam Coen, Mia O'Brien of ESPN Radio reports.",
+        "date": "2026-12-17T13:31Z",
+        "headline": "Washington (shoulder) is on track to play Sunday against the Texans, Michael DiRocco of ESPN.com reports.",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4432620/parker-washington",
         "type": "Shoulder - AC Joint",
@@ -9587,7 +9575,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/parker-washington/",
         "available": true,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "Shoulder Injury",
@@ -9651,7 +9639,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB28",
       "auctionValue": 5.0,
-      "percentOwned": 93.96,
+      "percentOwned": 94.02,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653355",
@@ -9750,7 +9738,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "TE8",
       "auctionValue": 4.0,
-      "percentOwned": 95.68,
+      "percentOwned": 95.57,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653105",
@@ -9859,14 +9847,14 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB29",
       "auctionValue": 4.0,
-      "percentOwned": 40.19,
+      "percentOwned": 39.96,
       "injuryStatus": "INJURY_RESERVE",
       "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/kenny-gainwell/",
         "available": true,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "Shoulder Injury",
@@ -9916,7 +9904,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "QB8",
       "auctionValue": 4.0,
-      "percentOwned": 18.82,
+      "percentOwned": 18.8,
       "injuryStatus": "INJURY_RESERVE",
       "injuryReport": {
         "id": "652671",
@@ -9935,7 +9923,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/jaxson-dart/",
         "available": true,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "Knee Injury",
@@ -9995,13 +9983,13 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB30",
       "auctionValue": 4.0,
-      "percentOwned": 92.72,
+      "percentOwned": 92.95,
       "injuryStatus": "QUESTIONABLE",
       "injuryReport": {
-        "id": "653571",
+        "id": "653695",
         "status": "Questionable",
-        "date": "2026-12-16T21:59Z",
-        "headline": "Jacobs (finger/quadricep) practiced on a limited basis Wednesday, Rob Demovsky of ESPN.com reports.",
+        "date": "2026-12-17T18:03Z",
+        "headline": "Jacobs (finger/quadricep) isn't practicing Thursday due to an illness, Weston Hodkiewicz of the Packers' official site reports.",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4047365/josh-jacobs",
         "type": "Finger",
@@ -10014,7 +10002,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/josh-jacobs/",
         "available": true,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "Finger Injury",
@@ -10234,14 +10222,14 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR36",
       "auctionValue": 4.0,
-      "percentOwned": 29.63,
+      "percentOwned": 29.5,
       "injuryStatus": "INJURY_RESERVE",
       "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/wandale-robinson/",
         "available": true,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "Ankle Injury",
@@ -10381,7 +10369,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB31",
       "auctionValue": 4.0,
-      "percentOwned": 24.95,
+      "percentOwned": 24.99,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653108",
@@ -10464,7 +10452,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "QB9",
       "auctionValue": 4.0,
-      "percentOwned": 32.75,
+      "percentOwned": 33.04,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653103",
@@ -10593,14 +10581,14 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR37",
       "auctionValue": 4.0,
-      "percentOwned": 30.33,
+      "percentOwned": 30.21,
       "injuryStatus": "INJURY_RESERVE",
       "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/michael-wilson/",
         "available": true,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "Neck Injury",
@@ -10680,21 +10668,9 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB32",
       "auctionValue": 4.0,
-      "percentOwned": 20.23,
+      "percentOwned": 20.09,
       "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "653077",
-        "status": "Active",
-        "date": "2026-12-14T00:00Z",
-        "headline": "Lloyd (coach's decision) is listed as inactive Sunday versus the Bills.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4429023/marshawn-lloyd",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
+      "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/marshawn-lloyd/",
@@ -10779,7 +10755,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "QB10",
       "auctionValue": 3.0,
-      "percentOwned": 92.23,
+      "percentOwned": 92.19,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653110",
@@ -10848,7 +10824,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB33",
       "auctionValue": 3.0,
-      "percentOwned": 56.05,
+      "percentOwned": 55.79,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653365",
@@ -10977,7 +10953,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR38",
       "auctionValue": 3.0,
-      "percentOwned": 87.66,
+      "percentOwned": 87.53,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653095",
@@ -11166,7 +11142,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR39",
       "auctionValue": 3.0,
-      "percentOwned": 32.77,
+      "percentOwned": 32.66,
       "injuryStatus": "INJURY_RESERVE",
       "injuryReport": {
         "id": "653518",
@@ -11185,7 +11161,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/alec-pierce/",
         "available": true,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "Heel Injury",
@@ -11305,13 +11281,13 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "TE9",
       "auctionValue": 3.0,
-      "percentOwned": 67.92,
+      "percentOwned": 63.66,
       "injuryStatus": "INJURY_RESERVE",
       "injuryReport": {
-        "id": "653550",
+        "id": "653690",
         "status": "Injured Reserve",
-        "date": "2026-12-16T21:09Z",
-        "headline": "The Packers placed Kraft (knee) on injured reserve Wednesday.",
+        "date": "2026-12-17T16:58Z",
+        "headline": "Head coach Matt LaFleur said Thursday that Kraft (knee) is expected to return to the field at some point during the Packers' offseason program...",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4572680/tucker-kraft",
         "type": "Knee - MCL",
@@ -11324,7 +11300,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/tucker-kraft/",
         "available": true,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "Knee Injury",
@@ -11424,7 +11400,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB34",
       "auctionValue": 3.0,
-      "percentOwned": 99.02,
+      "percentOwned": 99.07,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653067",
@@ -11533,7 +11509,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR40",
       "auctionValue": 3.0,
-      "percentOwned": 81.61,
+      "percentOwned": 81.59,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653353",
@@ -11682,13 +11658,13 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "QB11",
       "auctionValue": 3.0,
-      "percentOwned": 92.03,
+      "percentOwned": 91.73,
       "injuryStatus": "QUESTIONABLE",
       "injuryReport": {
-        "id": "653544",
+        "id": "653691",
         "status": "Questionable",
-        "date": "2026-12-16T20:48Z",
-        "headline": "Lawrence (concussion) wasn't seen during the media-access portion of Wednesday's practice, Demetrius Harvey of The Florida Times-Union reports.",
+        "date": "2026-12-17T17:20Z",
+        "headline": "Lawrence (concussion) wasn't seen during the media-access portion of Thursday's practice, Ryan O&#39;Halloran of The Florida Times-Union reports.",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4360310/trevor-lawrence",
         "type": "Concussion",
@@ -11701,7 +11677,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/trevor-lawrence/",
         "available": true,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "Concussion",
@@ -11821,7 +11797,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB35",
       "auctionValue": 3.0,
-      "percentOwned": 84.07,
+      "percentOwned": 83.99,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "652575",
@@ -12050,7 +12026,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR41",
       "auctionValue": 2.0,
-      "percentOwned": 30.96,
+      "percentOwned": 30.8,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653384",
@@ -12129,21 +12105,9 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "QB12",
       "auctionValue": 2.0,
-      "percentOwned": 98.97,
+      "percentOwned": 99.06,
       "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "653174",
-        "status": "Active",
-        "date": "2026-12-14T04:27Z",
-        "headline": "Purdy completed 20 of 28 passes for 217 yards with two touchdowns and no interceptions while rushing eight times for 28 yards in the...",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4361741/brock-purdy",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
+      "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/brock-purdy/",
@@ -12278,7 +12242,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB36",
       "auctionValue": 2.0,
-      "percentOwned": 39.83,
+      "percentOwned": 39.49,
       "injuryStatus": "QUESTIONABLE",
       "injuryReport": {
         "id": "653556",
@@ -12297,7 +12261,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/rachaad-white/",
         "available": true,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "Shoulder Injury",
@@ -12367,7 +12331,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB37",
       "auctionValue": 2.0,
-      "percentOwned": 43.83,
+      "percentOwned": 44.28,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653362",
@@ -12496,7 +12460,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB38",
       "auctionValue": 2.0,
-      "percentOwned": 81.29,
+      "percentOwned": 81.02,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653036",
@@ -12585,7 +12549,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "TE10",
       "auctionValue": 2.0,
-      "percentOwned": 95.52,
+      "percentOwned": 95.6,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653056",
@@ -12754,7 +12718,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR42",
       "auctionValue": 2.0,
-      "percentOwned": 97.74,
+      "percentOwned": 97.85,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653183",
@@ -12843,7 +12807,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR43",
       "auctionValue": 2.0,
-      "percentOwned": 32.89,
+      "percentOwned": 32.92,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653528",
@@ -13062,7 +13026,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR44",
       "auctionValue": 2.0,
-      "percentOwned": 64.89,
+      "percentOwned": 64.79,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "652579",
@@ -13171,7 +13135,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR45",
       "auctionValue": 2.0,
-      "percentOwned": 77.73,
+      "percentOwned": 77.46,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653068",
@@ -13280,13 +13244,13 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "TE11",
       "auctionValue": 2.0,
-      "percentOwned": 56.85,
+      "percentOwned": 56.39,
       "injuryStatus": "QUESTIONABLE",
       "injuryReport": {
-        "id": "653444",
+        "id": "653581",
         "status": "Questionable",
-        "date": "2026-12-16T01:10Z",
-        "headline": "Goedert (shoulder) was deemed a limited participant in Tuesday's practice walkthrough.",
+        "date": "2026-12-16T22:29Z",
+        "headline": "Goedert (shoulder) practiced in a limited capacity Wednesday.",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/3121023/dallas-goedert",
         "type": "Shoulder",
@@ -13299,7 +13263,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/dallas-goedert/",
         "available": true,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "Shoulder Injury",
@@ -13459,7 +13423,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB39",
       "auctionValue": 2.0,
-      "percentOwned": 70.71,
+      "percentOwned": 71.41,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653051",
@@ -13538,13 +13502,13 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "QB13",
       "auctionValue": 2.0,
-      "percentOwned": 93.75,
+      "percentOwned": 93.64,
       "injuryStatus": "QUESTIONABLE",
       "injuryReport": {
-        "id": "653196",
+        "id": "653697",
         "status": "Questionable",
-        "date": "2026-12-14T13:47Z",
-        "headline": "Mahomes, who tweaked his left hamstring during Sunday's 30-20 loss to the Bengals, vowed afterward that he'll ready to play in next Monday's game...",
+        "date": "2026-12-17T18:04Z",
+        "headline": "When discussing the status of Mahomes (hamstring) for Monday night's game against the Patriots, Chiefs coach Andy Reid said Thursday of the QB, \"he's...",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/3139477/patrick-mahomes",
         "type": "Hamstring",
@@ -13557,7 +13521,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/patrick-mahomes/",
         "available": true,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "Hamstring Injury",
@@ -13707,7 +13671,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR46",
       "auctionValue": 2.0,
-      "percentOwned": 72.36,
+      "percentOwned": 72.83,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653191",
@@ -13776,7 +13740,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB40",
       "auctionValue": 2.0,
-      "percentOwned": 92.23,
+      "percentOwned": 92.73,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653151",
@@ -13834,7 +13798,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "QB14",
       "auctionValue": 2.0,
-      "percentOwned": 68.11,
+      "percentOwned": 68.88,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653044",
@@ -13913,7 +13877,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "QB15",
       "auctionValue": 2.0,
-      "percentOwned": 71.49,
+      "percentOwned": 71.22,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653200",
@@ -14132,7 +14096,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "TE12",
       "auctionValue": 2.0,
-      "percentOwned": 26.05,
+      "percentOwned": 25.99,
       "injuryStatus": "QUESTIONABLE",
       "injuryReport": {
         "id": "653575",
@@ -14151,7 +14115,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/jake-ferguson/",
         "available": true,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "Knee Injury",
@@ -14251,7 +14215,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR47",
       "auctionValue": 2.0,
-      "percentOwned": 42.06,
+      "percentOwned": 41.69,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653027",
@@ -14304,7 +14268,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "TE13",
       "auctionValue": 2.0,
-      "percentOwned": 97.56,
+      "percentOwned": 97.65,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653124",
@@ -14403,21 +14367,9 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR48",
       "auctionValue": 2.0,
-      "percentOwned": 22.58,
+      "percentOwned": 23.37,
       "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "653099",
-        "status": "Active",
-        "date": "2026-12-14T01:01Z",
-        "headline": "Johnston caught five of eight targets for 136 yards and a touchdown in Sunday's 41-18 win over the Raiders.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4429025/quentin-johnston",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
+      "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/quentin-johnston/",
@@ -14522,7 +14474,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB41",
       "auctionValue": 2.0,
-      "percentOwned": 76.35,
+      "percentOwned": 77.03,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653091",
@@ -14591,14 +14543,14 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR49",
       "auctionValue": 2.0,
-      "percentOwned": 15.55,
+      "percentOwned": 15.52,
       "injuryStatus": "INJURY_RESERVE",
       "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/jayden-reed/",
         "available": true,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "Neck/Back injury",
@@ -14718,7 +14670,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "TE14",
       "auctionValue": 2.0,
-      "percentOwned": 45.24,
+      "percentOwned": 44.87,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653154",
@@ -14867,7 +14819,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR50",
       "auctionValue": 1.0,
-      "percentOwned": 16.63,
+      "percentOwned": 16.62,
       "injuryStatus": "INJURY_RESERVE",
       "injuryReport": {
         "id": "653411",
@@ -14886,7 +14838,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/dezhaun-stribling/",
         "available": true,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "Deltoid Injury",
@@ -14930,7 +14882,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "QB16",
       "auctionValue": 1.0,
-      "percentOwned": 19.4,
+      "percentOwned": 19.25,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653451",
@@ -15109,7 +15061,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR51",
       "auctionValue": 1.0,
-      "percentOwned": 48.87,
+      "percentOwned": 48.55,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653148",
@@ -15208,7 +15160,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR52",
       "auctionValue": 1.0,
-      "percentOwned": 36.74,
+      "percentOwned": 36.83,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "652580",
@@ -15307,7 +15259,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR53",
       "auctionValue": 1.0,
-      "percentOwned": 82.26,
+      "percentOwned": 82.51,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653117",
@@ -15406,7 +15358,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "TE15",
       "auctionValue": 1.0,
-      "percentOwned": 77.1,
+      "percentOwned": 76.99,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653192",
@@ -15545,14 +15497,14 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB42",
       "auctionValue": 1.0,
-      "percentOwned": 13.9,
+      "percentOwned": 13.86,
       "injuryStatus": "INJURY_RESERVE",
       "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/tyjae-spears/",
         "available": true,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "Knee Injury",
@@ -15662,7 +15614,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "QB17",
       "auctionValue": 1.0,
-      "percentOwned": 31.94,
+      "percentOwned": 31.55,
       "injuryStatus": "OUT",
       "injuryReport": {
         "id": "653525",
@@ -15681,7 +15633,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/tyler-shough/",
         "available": true,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "AC Joint Injury",
@@ -15741,7 +15693,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB43",
       "auctionValue": 1.0,
-      "percentOwned": 64.16,
+      "percentOwned": 63.79,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653087",
@@ -15799,7 +15751,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR54",
       "auctionValue": 1.0,
-      "percentOwned": 83.74,
+      "percentOwned": 84.04,
       "injuryStatus": "QUESTIONABLE",
       "injuryReport": {
         "id": "653565",
@@ -15818,7 +15770,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/deebo-samuel/",
         "available": true,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "Shoulder Injury",
@@ -16098,7 +16050,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "QB18",
       "auctionValue": 1.0,
-      "percentOwned": 92.87,
+      "percentOwned": 92.49,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653050",
@@ -16207,7 +16159,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB44",
       "auctionValue": 1.0,
-      "percentOwned": 63.82,
+      "percentOwned": 63.57,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "652574",
@@ -16326,7 +16278,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR55",
       "auctionValue": 1.0,
-      "percentOwned": 78.23,
+      "percentOwned": 78.59,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653064",
@@ -16379,7 +16331,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR56",
       "auctionValue": 1.0,
-      "percentOwned": 6.5,
+      "percentOwned": 6.48,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653106",
@@ -16488,26 +16440,26 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR57",
       "auctionValue": 1.0,
-      "percentOwned": 41.05,
-      "injuryStatus": "ACTIVE",
+      "percentOwned": 40.34,
+      "injuryStatus": "QUESTIONABLE",
       "injuryReport": {
-        "id": "653345",
-        "status": "Active",
-        "date": "2026-12-15T03:31Z",
-        "headline": "Dell caught all three of his targets for 30 yards during Sunday's 22-19 overtime loss to the Commanders.",
+        "id": "653594",
+        "status": "Questionable",
+        "date": "2026-12-16T23:37Z",
+        "headline": "Dell (shoulder) was a limited participant in Wednesday's practice.",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4366031/tank-dell",
-        "type": null,
-        "location": null,
+        "type": "Shoulder",
+        "location": "Arm",
         "detail": null,
         "side": null,
-        "returnDate": null
+        "returnDate": "2026-12-20"
       },
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/tank-dell/",
         "available": false,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "error": "History unavailable",
         "items": []
       },
@@ -16541,7 +16493,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB45",
       "auctionValue": 1.0,
-      "percentOwned": 92.19,
+      "percentOwned": 92.66,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653098",
@@ -16680,7 +16632,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB46",
       "auctionValue": 0.0,
-      "percentOwned": 24.43,
+      "percentOwned": 24.03,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653079",
@@ -16799,7 +16751,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "QB19",
       "auctionValue": 0.0,
-      "percentOwned": 34.43,
+      "percentOwned": 36.11,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653042",
@@ -16958,7 +16910,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB47",
       "auctionValue": 0.0,
-      "percentOwned": 94.0,
+      "percentOwned": 94.17,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653045",
@@ -17000,13 +16952,13 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB48",
       "auctionValue": 0.0,
-      "percentOwned": 34.75,
+      "percentOwned": 32.98,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
-        "id": "653275",
+        "id": "653600",
         "status": "Active",
-        "date": "2026-12-14T23:53Z",
-        "headline": "Rodriguez (coach's decision) is inactive for Monday's game against the Steelers.",
+        "date": "2026-12-17T00:07Z",
+        "headline": "Rodriguez (neck) was a full participant at practice Wednesday.",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4362619/chris-rodriguez-jr",
         "type": null,
@@ -17099,7 +17051,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "QB20",
       "auctionValue": 0.0,
-      "percentOwned": 6.68,
+      "percentOwned": 6.64,
       "injuryStatus": "ACTIVE",
       "injuryReport": null,
       "injuryHistory": {
@@ -17226,7 +17178,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "TE16",
       "auctionValue": 0.0,
-      "percentOwned": 23.8,
+      "percentOwned": 23.91,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653058",
@@ -17365,7 +17317,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB49",
       "auctionValue": 0.0,
-      "percentOwned": 38.21,
+      "percentOwned": 37.6,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653164",
@@ -17524,7 +17476,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB50",
       "auctionValue": 0.0,
-      "percentOwned": 65.94,
+      "percentOwned": 66.11,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "651906",
@@ -17603,7 +17555,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR58",
       "auctionValue": 3.0,
-      "percentOwned": 22.19,
+      "percentOwned": 22.16,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653425",
@@ -17672,7 +17624,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB51",
       "auctionValue": 0.0,
-      "percentOwned": 49.91,
+      "percentOwned": 49.22,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653061",
@@ -17751,7 +17703,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB52",
       "auctionValue": 0.0,
-      "percentOwned": 11.81,
+      "percentOwned": 11.44,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653163",
@@ -17850,7 +17802,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "TE17",
       "auctionValue": 0.0,
-      "percentOwned": 47.44,
+      "percentOwned": 47.26,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "652581",
@@ -18029,7 +17981,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "TE18",
       "auctionValue": 0.0,
-      "percentOwned": 92.17,
+      "percentOwned": 92.08,
       "injuryStatus": "QUESTIONABLE",
       "injuryReport": {
         "id": "653532",
@@ -18048,7 +18000,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/tj-hockenson/",
         "available": true,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "Concussion",
@@ -18238,7 +18190,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB53",
       "auctionValue": 0.0,
-      "percentOwned": 12.82,
+      "percentOwned": 12.68,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653162",
@@ -18280,7 +18232,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR59",
       "auctionValue": 0.0,
-      "percentOwned": 49.03,
+      "percentOwned": 48.72,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653221",
@@ -18579,7 +18531,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB54",
       "auctionValue": 0.0,
-      "percentOwned": 27.33,
+      "percentOwned": 27.27,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653168",
@@ -18682,7 +18634,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "QB21",
       "auctionValue": 0.0,
-      "percentOwned": 90.77,
+      "percentOwned": 91.65,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653185",
@@ -18781,13 +18733,13 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB55",
       "auctionValue": 0.0,
-      "percentOwned": 12.22,
+      "percentOwned": 12.18,
       "injuryStatus": "INJURY_RESERVE",
       "injuryReport": {
         "id": "653547",
         "status": "Injured Reserve",
         "date": "2026-12-16T20:56Z",
-        "headline": "Robinson (hamstring) returned to limited practice Wednesday and opened his 21-day window to return from injured reserve, Will McFadden of the Falcons' team site...",
+        "headline": "Robinson (hamstring) was a limited participant in practice Wednesday after Atlanta designated him for return from injured reserve, Will McFadden of the Falcons' team...",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4241474/brian-robinson-jr",
         "type": "Hamstring",
@@ -18800,7 +18752,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/brian-robinson/",
         "available": true,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "Hamstring Injury",
@@ -18900,14 +18852,14 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "TE19",
       "auctionValue": 0.0,
-      "percentOwned": 6.21,
+      "percentOwned": 6.17,
       "injuryStatus": "INJURY_RESERVE",
       "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/terrance-ferguson/",
         "available": true,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "Ankle Injury",
@@ -18957,20 +18909,20 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR60",
       "auctionValue": 0.0,
-      "percentOwned": 15.5,
-      "injuryStatus": "QUESTIONABLE",
+      "percentOwned": 15.45,
+      "injuryStatus": "ACTIVE",
       "injuryReport": {
-        "id": "653462",
-        "status": "Questionable",
-        "date": "2026-12-16T02:02Z",
-        "headline": "Shaheed (ankle) was estimated as a non-participant on Monday's practice report, John Boyle of the Seahawks' official site reports.",
+        "id": "-2098087",
+        "status": "Active",
+        "date": "2026-12-16T23:48Z",
+        "headline": null,
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4032473/rashid-shaheed",
-        "type": "Ankle",
-        "location": "Leg",
+        "type": null,
+        "location": null,
         "detail": null,
         "side": null,
-        "returnDate": "2026-12-19"
+        "returnDate": null
       },
       "injuryHistory": {
         "source": "PlayerProfiler",
@@ -19056,13 +19008,13 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR61",
       "auctionValue": 0.0,
-      "percentOwned": 66.68,
+      "percentOwned": 66.27,
       "injuryStatus": "QUESTIONABLE",
       "injuryReport": {
-        "id": "653560",
+        "id": "653700",
         "status": "Questionable",
-        "date": "2026-12-16T21:28Z",
-        "headline": "Boston (concussion/quadriceps) didn't practice Wednesday, Chris Easterling of the Akron Beacon Journal reports.",
+        "date": "2026-12-17T18:12Z",
+        "headline": "Boston (concussion/quad) remained a non-participant in practice Thursday, Scott Petrak of the Elyria Chronicle-Telegram reports.",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4832800/denzel-boston",
         "type": "Concussion",
@@ -19075,7 +19027,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/denzel-boston/",
         "available": true,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "Concussion",
@@ -19119,7 +19071,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR62",
       "auctionValue": 0.0,
-      "percentOwned": 11.52,
+      "percentOwned": 11.37,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653165",
@@ -19308,7 +19260,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR63",
       "auctionValue": 0.0,
-      "percentOwned": 4.12,
+      "percentOwned": 4.11,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653471",
@@ -19477,26 +19429,26 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR64",
       "auctionValue": 0.0,
-      "percentOwned": 38.16,
-      "injuryStatus": "ACTIVE",
+      "percentOwned": 37.93,
+      "injuryStatus": "QUESTIONABLE",
       "injuryReport": {
-        "id": "653152",
-        "status": "Active",
-        "date": "2026-12-14T03:09Z",
-        "headline": "Mitchell caught one of six passes for a one-yard touchdown during the Jets' 24-22 loss to the Broncos on Sunday.",
+        "id": "653595",
+        "status": "Questionable",
+        "date": "2026-12-16T23:44Z",
+        "headline": "Mitchell (hip) was limited at practice Wednesday.",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4597500/adonai-mitchell",
-        "type": null,
-        "location": null,
+        "type": "Hip",
+        "location": "Leg",
         "detail": null,
         "side": null,
-        "returnDate": null
+        "returnDate": "2026-12-20"
       },
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/adonai-mitchell/",
         "available": true,
-        "fetchedAt": "2026-11-13T21:26:51.4003081Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "Finger Injury",
@@ -19546,13 +19498,13 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR65",
       "auctionValue": 0.0,
-      "percentOwned": 40.06,
+      "percentOwned": 39.95,
       "injuryStatus": "QUESTIONABLE",
       "injuryReport": {
         "id": "653572",
         "status": "Questionable",
         "date": "2026-12-16T22:03Z",
-        "headline": "Douglas (quadriceps) was listed as  a limited participant in Wednesday's practice, Rob Demovsky of ESPN.comreports.",
+        "headline": "Douglas (quadriceps) was listed as  a limited participant in Wednesday's practice, Rob Demovsky of ESPN.com reports.",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4869645/caleb-douglas",
         "type": "Quadriceps",
@@ -19565,7 +19517,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/caleb-douglas/",
         "available": true,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "Quadriceps Injury",
@@ -19609,13 +19561,13 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "QB22",
       "auctionValue": 0.0,
-      "percentOwned": 5.17,
+      "percentOwned": 5.2,
       "injuryStatus": "INJURY_RESERVE",
       "injuryReport": {
-        "id": "653517",
+        "id": "653711",
         "status": "Injured Reserve",
-        "date": "2026-12-16T16:49Z",
-        "headline": "Willis (groin) will once again split QB reps with Kyle McCord at practice this week, C. Isaiah Smalls II of the Miami Herald reports.",
+        "date": "2026-12-17T18:37Z",
+        "headline": "Willis (groin) is \"looking more and more mobile\" at practice as Sunday's game against the Packers approaches, per C. Isaiah Smalls II of the...",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4242512/malik-willis",
         "type": "Groin",
@@ -19628,7 +19580,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/malik-willis/",
         "available": true,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "Groin Strain",
@@ -19678,7 +19630,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR66",
       "auctionValue": 0.0,
-      "percentOwned": 46.54,
+      "percentOwned": 45.95,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653057",
@@ -19731,7 +19683,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR67",
       "auctionValue": 0.0,
-      "percentOwned": 37.74,
+      "percentOwned": 37.6,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653145",
@@ -19783,26 +19735,26 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR68",
       "auctionValue": 0.0,
-      "percentOwned": 2.4,
-      "injuryStatus": "ACTIVE",
+      "percentOwned": 2.39,
+      "injuryStatus": "QUESTIONABLE",
       "injuryReport": {
-        "id": "653361",
-        "status": "Active",
-        "date": "2026-12-15T05:04Z",
-        "headline": "Nailor logged one reception for seven yards on four targets Sunday in a loss to the Chargers.",
+        "id": "653589",
+        "status": "Questionable",
+        "date": "2026-12-16T23:09Z",
+        "headline": "Nailor (knee) was a limited practice participant Wednesday, Paul Gutierrez of the Raiders' official site reports.",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4382466/jalen-nailor",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
+        "type": "Knee",
+        "location": "Leg",
+        "detail": "Not Specified",
+        "side": "Not Specified",
+        "returnDate": "2026-12-20"
       },
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/jalen-nailor/",
         "available": true,
-        "fetchedAt": "2026-12-09T01:20:01.8412074Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "Concussion",
@@ -19876,7 +19828,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB56",
       "auctionValue": 0.0,
-      "percentOwned": 62.17,
+      "percentOwned": 63.19,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653083",
@@ -19945,7 +19897,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB57",
       "auctionValue": 0.0,
-      "percentOwned": 4.43,
+      "percentOwned": 4.3,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653170",
@@ -20034,7 +19986,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "TE20",
       "auctionValue": 0.0,
-      "percentOwned": 12.56,
+      "percentOwned": 12.53,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653153",
@@ -20107,7 +20059,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR69",
       "auctionValue": 0.0,
-      "percentOwned": 5.58,
+      "percentOwned": 5.56,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653576",
@@ -20296,14 +20248,14 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR70",
       "auctionValue": 0.0,
-      "percentOwned": 7.8,
+      "percentOwned": 7.75,
       "injuryStatus": "INJURY_RESERVE",
       "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/dontayvion-wicks/",
         "available": true,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "Ankle Injury",
@@ -20413,7 +20365,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR71",
       "auctionValue": 0.0,
-      "percentOwned": 36.7,
+      "percentOwned": 36.34,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653232",
@@ -20496,14 +20448,14 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR72",
       "auctionValue": 0.0,
-      "percentOwned": 2.73,
+      "percentOwned": 2.72,
       "injuryStatus": "INJURY_RESERVE",
       "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/jaylin-noel/",
         "available": true,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "items": [
           {
             "injury": "Foot Injury",
@@ -20729,7 +20681,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "D/ST1",
       "auctionValue": 1.0,
-      "percentOwned": 72.5,
+      "percentOwned": 71.65,
       "injuryStatus": null,
       "injuryReport": null,
       "injuryHistory": null,
@@ -20769,7 +20721,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "D/ST2",
       "auctionValue": 1.0,
-      "percentOwned": 88.77,
+      "percentOwned": 89.0,
       "injuryStatus": null,
       "injuryReport": null,
       "injuryHistory": null,
@@ -20809,7 +20761,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "D/ST3",
       "auctionValue": 1.0,
-      "percentOwned": 86.03,
+      "percentOwned": 86.38,
       "injuryStatus": null,
       "injuryReport": null,
       "injuryHistory": null,
@@ -20849,7 +20801,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "D/ST4",
       "auctionValue": 1.0,
-      "percentOwned": 95.28,
+      "percentOwned": 95.9,
       "injuryStatus": null,
       "injuryReport": null,
       "injuryHistory": null,
@@ -20889,7 +20841,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "D/ST5",
       "auctionValue": 1.0,
-      "percentOwned": 62.7,
+      "percentOwned": 62.19,
       "injuryStatus": null,
       "injuryReport": null,
       "injuryHistory": null,
@@ -20929,7 +20881,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "D/ST6",
       "auctionValue": 1.0,
-      "percentOwned": 38.37,
+      "percentOwned": 38.35,
       "injuryStatus": null,
       "injuryReport": null,
       "injuryHistory": null,
@@ -20969,7 +20921,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "D/ST7",
       "auctionValue": 1.0,
-      "percentOwned": 38.99,
+      "percentOwned": 37.63,
       "injuryStatus": null,
       "injuryReport": null,
       "injuryHistory": null,
@@ -21009,7 +20961,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "D/ST8",
       "auctionValue": 1.0,
-      "percentOwned": 63.52,
+      "percentOwned": 63.21,
       "injuryStatus": null,
       "injuryReport": null,
       "injuryHistory": null,
@@ -21049,7 +21001,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "D/ST9",
       "auctionValue": 1.0,
-      "percentOwned": 27.07,
+      "percentOwned": 27.01,
       "injuryStatus": null,
       "injuryReport": null,
       "injuryHistory": null,
@@ -21089,7 +21041,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "D/ST10",
       "auctionValue": 1.0,
-      "percentOwned": 44.33,
+      "percentOwned": 44.18,
       "injuryStatus": null,
       "injuryReport": null,
       "injuryHistory": null,
@@ -21129,7 +21081,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "D/ST11",
       "auctionValue": 0.0,
-      "percentOwned": 70.4,
+      "percentOwned": 73.44,
       "injuryStatus": null,
       "injuryReport": null,
       "injuryHistory": null,
@@ -21169,7 +21121,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "D/ST12",
       "auctionValue": 0.0,
-      "percentOwned": 12.34,
+      "percentOwned": 12.2,
       "injuryStatus": null,
       "injuryReport": null,
       "injuryHistory": null,
@@ -21209,7 +21161,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "K1",
       "auctionValue": 1.0,
-      "percentOwned": 83.66,
+      "percentOwned": 83.49,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "652116",
@@ -21228,7 +21180,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/brandon-aubrey/",
         "available": false,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "error": "History unavailable",
         "items": []
       },
@@ -21268,7 +21220,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "K2",
       "auctionValue": 1.0,
-      "percentOwned": 58.57,
+      "percentOwned": 57.94,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653324",
@@ -21287,7 +21239,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/cameron-dicker/",
         "available": false,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "error": "History unavailable",
         "items": []
       },
@@ -21327,7 +21279,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "K3",
       "auctionValue": 1.0,
-      "percentOwned": 53.63,
+      "percentOwned": 53.38,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653314",
@@ -21346,7 +21298,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/jason-myers/",
         "available": false,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "error": "History unavailable",
         "items": []
       },
@@ -21386,14 +21338,14 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "K4",
       "auctionValue": 1.0,
-      "percentOwned": 14.72,
+      "percentOwned": 14.67,
       "injuryStatus": "ACTIVE",
       "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/harrison-mevis/",
         "available": false,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "error": "History unavailable",
         "items": []
       },
@@ -21423,7 +21375,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "K5",
       "auctionValue": 1.0,
-      "percentOwned": 89.93,
+      "percentOwned": 90.04,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653187",
@@ -21442,7 +21394,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/kaimi-fairbairn/",
         "available": false,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "error": "History unavailable",
         "items": []
       },
@@ -21482,7 +21434,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "K6",
       "auctionValue": 1.0,
-      "percentOwned": 30.27,
+      "percentOwned": 30.25,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653226",
@@ -21501,7 +21453,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/eddy-pineiro/",
         "available": false,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "error": "History unavailable",
         "items": []
       },
@@ -21535,13 +21487,13 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "K7",
       "auctionValue": 1.0,
-      "percentOwned": 31.45,
+      "percentOwned": 31.05,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
-        "id": "652910",
+        "id": "653587",
         "status": "Active",
-        "date": "2026-12-13T17:18Z",
-        "headline": "Butker (coach's decision) is inactive for Sunday's game against the Bengals, Matt Derrick of ChiefsDigest.com reports.",
+        "date": "2026-12-16T23:05Z",
+        "headline": "Butker, a healthy scratch the past two weeks, is now joined by Justin Tucker on Kansas City's 53-man roster, Sam McDowell of The Kansas...",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/3055899/harrison-butker",
         "type": null,
@@ -21554,7 +21506,7 @@ window.DRAFT_DATA = {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/harrison-butker/",
         "available": false,
-        "fetchedAt": "2026-12-16T22:39:51.9170279Z",
+        "fetchedAt": "2026-12-17T19:47:18.9881045Z",
         "error": "History unavailable",
         "items": []
       },
@@ -21594,7 +21546,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "K8",
       "auctionValue": 1.0,
-      "percentOwned": 93.94,
+      "percentOwned": 93.75,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653431",
@@ -21653,7 +21605,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "K9",
       "auctionValue": 1.0,
-      "percentOwned": 76.22,
+      "percentOwned": 74.83,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653312",
@@ -21712,13 +21664,13 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "K10",
       "auctionValue": 1.0,
-      "percentOwned": 14.34,
+      "percentOwned": 14.28,
       "injuryStatus": "INJURY_RESERVE",
       "injuryReport": {
         "id": "653540",
         "status": "Injured Reserve",
         "date": "2026-12-16T20:18Z",
-        "headline": "Loop (groin) is ramping up in practice but a decision on his Week 15 status will not be made until later in the week,...",
+        "headline": "Loop (groin) is ramping up in practice, but a decision on his Week 15 status will not be made until later in the week,...",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4697745/tyler-loop",
         "type": "Groin",
@@ -21771,7 +21723,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "K11",
       "auctionValue": 0.0,
-      "percentOwned": 34.7,
+      "percentOwned": 34.47,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653188",
@@ -21830,7 +21782,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "K12",
       "auctionValue": 0.0,
-      "percentOwned": 86.35,
+      "percentOwned": 85.92,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "652744",
@@ -21889,7 +21841,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "TE21",
       "auctionValue": 0.0,
-      "percentOwned": 42.8,
+      "percentOwned": 42.04,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653374",
@@ -21978,7 +21930,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB60",
       "auctionValue": 0.0,
-      "percentOwned": 42.24,
+      "percentOwned": 42.01,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653138",
@@ -22107,21 +22059,9 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB61",
       "auctionValue": 0.0,
-      "percentOwned": 31.27,
+      "percentOwned": 31.46,
       "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "653120",
-        "status": "Active",
-        "date": "2026-12-14T01:51Z",
-        "headline": "Black turned six carries into 54 yards and a touchdown and caught his lone target for six yards during the 49ers' 27-12 win over...",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4696044/kaelon-black",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
+      "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/kaelon-black/",
@@ -22149,7 +22089,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR73",
       "auctionValue": 0.0,
-      "percentOwned": 3.69,
+      "percentOwned": 3.67,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653109",
@@ -22191,7 +22131,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "QB23",
       "auctionValue": 0.0,
-      "percentOwned": 88.18,
+      "percentOwned": 87.65,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653078",
@@ -22290,7 +22230,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "QB24",
       "auctionValue": 0.0,
-      "percentOwned": 39.88,
+      "percentOwned": 40.08,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653111",
@@ -22459,7 +22399,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR74",
       "auctionValue": 0.0,
-      "percentOwned": 1.97,
+      "percentOwned": 1.94,
       "injuryStatus": "ACTIVE",
       "injuryReport": null,
       "injuryHistory": {
@@ -22506,7 +22446,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR75",
       "auctionValue": 0.0,
-      "percentOwned": 35.89,
+      "percentOwned": 34.82,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653233",
@@ -22548,7 +22488,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR76",
       "auctionValue": 0.0,
-      "percentOwned": 25.6,
+      "percentOwned": 25.27,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653419",
@@ -22590,7 +22530,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR77",
       "auctionValue": 0.0,
-      "percentOwned": 2.68,
+      "percentOwned": 2.65,
       "injuryStatus": "QUESTIONABLE",
       "injuryReport": {
         "id": "653566",
@@ -22649,7 +22589,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR78",
       "auctionValue": 0.0,
-      "percentOwned": 20.05,
+      "percentOwned": 19.81,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "652122",
@@ -22722,7 +22662,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "TE22",
       "auctionValue": 0.0,
-      "percentOwned": 40.06,
+      "percentOwned": 40.74,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653366",
@@ -22861,7 +22801,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "TE23",
       "auctionValue": 0.0,
-      "percentOwned": 27.13,
+      "percentOwned": 26.74,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653140",
@@ -23023,7 +22963,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR80",
       "auctionValue": 0.0,
-      "percentOwned": 23.53,
+      "percentOwned": 23.28,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653149",
@@ -23066,20 +23006,20 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR81",
       "auctionValue": 0.0,
-      "percentOwned": 3.21,
-      "injuryStatus": "QUESTIONABLE",
+      "percentOwned": 3.18,
+      "injuryStatus": "ACTIVE",
       "injuryReport": {
-        "id": "-2096977",
-        "status": "Questionable",
-        "date": "2026-12-15T12:03Z",
-        "headline": "questionable",
+        "id": "653602",
+        "status": "Active",
+        "date": "2026-12-17T00:09Z",
+        "headline": "Boutte (hip) was a full practice participant Wednesday.",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4429022/kayshon-boutte",
-        "type": "Hip",
-        "location": "Leg",
-        "detail": "Not Specified",
-        "side": "Not Specified",
-        "returnDate": "2026-12-20"
+        "type": null,
+        "location": null,
+        "detail": null,
+        "side": null,
+        "returnDate": null
       },
       "injuryHistory": {
         "source": "PlayerProfiler",
@@ -23119,7 +23059,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR82",
       "auctionValue": 0.0,
-      "percentOwned": 11.76,
+      "percentOwned": 11.6,
       "injuryStatus": "INJURY_RESERVE",
       "injuryReport": null,
       "injuryHistory": {
@@ -23160,7 +23100,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB62",
       "auctionValue": 0.0,
-      "percentOwned": 5.6,
+      "percentOwned": 5.51,
       "injuryStatus": "OUT",
       "injuryReport": {
         "id": "653567",
@@ -23213,7 +23153,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB63",
       "auctionValue": 0.0,
-      "percentOwned": 23.87,
+      "percentOwned": 22.72,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653141",
@@ -23272,13 +23212,13 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB64",
       "auctionValue": 0.0,
-      "percentOwned": 83.59,
+      "percentOwned": 83.56,
       "injuryStatus": "QUESTIONABLE",
       "injuryReport": {
-        "id": "653516",
+        "id": "653708",
         "status": "Questionable",
-        "date": "2026-12-16T16:39Z",
-        "headline": "Gordon (ankle) won't practice Wednesday, Travis Wingfield of the Dolphins' official site reports.",
+        "date": "2026-12-17T18:28Z",
+        "headline": "Gordon (ankle) was present for Thursday's practice session, according to C. Isaiah Smalls II of the Miami Herald.",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4711533/ollie-gordon-ii",
         "type": "Ankle",
@@ -23330,7 +23270,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "TE24",
       "auctionValue": 0.0,
-      "percentOwned": 2.1,
+      "percentOwned": 2.12,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653122",
@@ -23389,7 +23329,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "TE25",
       "auctionValue": 0.0,
-      "percentOwned": 59.81,
+      "percentOwned": 59.47,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653157",
@@ -23448,7 +23388,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "TE26",
       "auctionValue": 0.0,
-      "percentOwned": 57.28,
+      "percentOwned": 56.04,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653166",
@@ -23506,7 +23446,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "QB25",
       "auctionValue": 0.0,
-      "percentOwned": 75.76,
+      "percentOwned": 75.94,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653062",
@@ -23585,7 +23525,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "QB26",
       "auctionValue": 0.0,
-      "percentOwned": 57.58,
+      "percentOwned": 58.87,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653085",
@@ -23643,7 +23583,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "QB27",
       "auctionValue": 0.0,
-      "percentOwned": 8.94,
+      "percentOwned": 8.89,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653125",
@@ -23702,7 +23642,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB65",
       "auctionValue": 0.0,
-      "percentOwned": 2.91,
+      "percentOwned": 2.88,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653370",
@@ -23761,7 +23701,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB66",
       "auctionValue": 0.0,
-      "percentOwned": 1.38,
+      "percentOwned": 1.39,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653379",
@@ -23814,7 +23754,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR83",
       "auctionValue": 0.0,
-      "percentOwned": 13.08,
+      "percentOwned": 12.91,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653369",
@@ -24093,7 +24033,19 @@ window.DRAFT_DATA = {
       "auctionValue": 0.0,
       "percentOwned": 0.47,
       "injuryStatus": "INJURY_RESERVE",
-      "injuryReport": null,
+      "injuryReport": {
+        "id": "653693",
+        "status": "Injured Reserve",
+        "date": "2026-12-17T17:28Z",
+        "headline": "Legette (knee) isn't eligible to play in Carolina's remaining four games of the regular season after the Panthers used their eighth and final designation...",
+        "source": "RotoWire",
+        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4430034/xavier-legette",
+        "type": "Knee",
+        "location": "Leg",
+        "detail": "Not Specified",
+        "side": "Not Specified",
+        "returnDate": "2027-01-16"
+      },
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/xavier-legette/",
@@ -24138,7 +24090,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR85",
       "auctionValue": 0.0,
-      "percentOwned": 1.95,
+      "percentOwned": 1.93,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653337",
@@ -24191,20 +24143,20 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR86",
       "auctionValue": 0.0,
-      "percentOwned": 25.95,
-      "injuryStatus": "ACTIVE",
+      "percentOwned": 25.87,
+      "injuryStatus": "QUESTIONABLE",
       "injuryReport": {
-        "id": "653090",
-        "status": "Active",
-        "date": "2026-12-14T00:24Z",
-        "headline": "Hutchinson caught six of 10 targets for 47 yards and a touchdown in Sunday's 22-19 overtime loss to the Commanders.",
+        "id": "653593",
+        "status": "Questionable",
+        "date": "2026-12-16T23:33Z",
+        "headline": "Hutchinson (hip) was limited at practice Wednesday.",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4686422/xavier-hutchinson",
-        "type": null,
-        "location": null,
+        "type": "Hip",
+        "location": "Leg",
         "detail": null,
         "side": null,
-        "returnDate": null
+        "returnDate": "2026-12-20"
       },
       "injuryHistory": {
         "source": "PlayerProfiler",
@@ -24297,7 +24249,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR88",
       "auctionValue": 0.0,
-      "percentOwned": 1.02,
+      "percentOwned": 1.03,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653339",
@@ -24340,7 +24292,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR89",
       "auctionValue": 0.0,
-      "percentOwned": 36.89,
+      "percentOwned": 36.46,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "652674",
@@ -24439,13 +24391,13 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR90",
       "auctionValue": 0.0,
-      "percentOwned": 22.46,
+      "percentOwned": 22.19,
       "injuryStatus": "QUESTIONABLE",
       "injuryReport": {
-        "id": "653522",
+        "id": "653692",
         "status": "Questionable",
-        "date": "2026-12-16T18:04Z",
-        "headline": "Coach Dan Quinn said that Williams (knee) will practice Wednesday, Tashan Reed of The Washington Post reports.",
+        "date": "2026-12-17T17:21Z",
+        "headline": "Williams (knee) won't participate in Thursday's practice, Ben Standig of The Team 980 Washington D.C. reports.",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/5081432/antonio-williams",
         "type": "Knee - Meniscus",
@@ -24533,7 +24485,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "D/ST13",
       "auctionValue": 0.0,
-      "percentOwned": 65.44,
+      "percentOwned": 67.18,
       "injuryStatus": null,
       "injuryReport": null,
       "injuryHistory": null,
@@ -24573,7 +24525,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "D/ST14",
       "auctionValue": 0.0,
-      "percentOwned": 43.91,
+      "percentOwned": 46.48,
       "injuryStatus": null,
       "injuryReport": null,
       "injuryHistory": null,
@@ -24613,20 +24565,20 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "K13",
       "auctionValue": 0.0,
-      "percentOwned": 60.61,
-      "injuryStatus": "ACTIVE",
+      "percentOwned": 60.0,
+      "injuryStatus": "QUESTIONABLE",
       "injuryReport": {
-        "id": "653432",
-        "status": "Active",
-        "date": "2026-12-16T00:40Z",
-        "headline": "Boswell went 3-for-3 on field-goal attempts during Monday night's 27-9 loss to the Jaguars.",
+        "id": "653704",
+        "status": "Questionable",
+        "date": "2026-12-17T18:23Z",
+        "headline": "Boswell (back) is practicing Thursday, Chris Adamski of TribLive.com reports.",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/17372/chris-boswell",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
+        "type": "Back",
+        "location": "Torso",
+        "detail": "Not Specified",
+        "side": "Not Specified",
+        "returnDate": "2026-12-20"
       },
       "injuryHistory": {
         "source": "PlayerProfiler",
@@ -24672,7 +24624,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "K14",
       "auctionValue": 0.0,
-      "percentOwned": 29.89,
+      "percentOwned": 29.36,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653331",
@@ -24731,7 +24683,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB69",
       "auctionValue": 0.0,
-      "percentOwned": 73.5,
+      "percentOwned": 72.19,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653167",
@@ -24826,7 +24778,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB71",
       "auctionValue": 0.0,
-      "percentOwned": 0.33,
+      "percentOwned": 0.32,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653473",
@@ -24879,7 +24831,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB72",
       "auctionValue": 0.0,
-      "percentOwned": 0.29,
+      "percentOwned": 0.28,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653501",
@@ -24973,7 +24925,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB74",
       "auctionValue": 0.0,
-      "percentOwned": 4.24,
+      "percentOwned": 4.16,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653150",
@@ -25032,13 +24984,13 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB75",
       "auctionValue": 0.0,
-      "percentOwned": 48.54,
+      "percentOwned": 61.46,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
-        "id": "653173",
+        "id": "653707",
         "status": "Active",
-        "date": "2026-12-14T04:25Z",
-        "headline": "Tucker rushed four times for 24 yards during Sunday's 33-32 win over the Ravens.",
+        "date": "2026-12-17T18:28Z",
+        "headline": "Tucker and Josh Williams are poised to lead Tampa Bay's backfield Sunday against the Saints, as Rock Riley of the Tampa Free Press reports...",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4430871/sean-tucker",
         "type": null,
@@ -25091,13 +25043,13 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB76",
       "auctionValue": 0.0,
-      "percentOwned": 4.86,
+      "percentOwned": 4.78,
       "injuryStatus": "QUESTIONABLE",
       "injuryReport": {
-        "id": "653545",
+        "id": "653696",
         "status": "Questionable",
-        "date": "2026-12-16T20:48Z",
-        "headline": "McGowan (hamstring) was listed as a non-participant on Wednesday's injury report.",
+        "date": "2026-12-17T18:03Z",
+        "headline": "McGowan (hamstring) is participating in Thursday's practice session, James Boyd of The Athletic reports.",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4686468/seth-mcgowan",
         "type": "Hamstring",
@@ -25193,7 +25145,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB78",
       "auctionValue": 0.0,
-      "percentOwned": 2.73,
+      "percentOwned": 2.66,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653344",
@@ -25252,7 +25204,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB79",
       "auctionValue": 0.0,
-      "percentOwned": 29.02,
+      "percentOwned": 28.97,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653139",
@@ -25321,7 +25273,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB80",
       "auctionValue": 0.0,
-      "percentOwned": 2.33,
+      "percentOwned": 2.27,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653486",
@@ -25374,7 +25326,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR92",
       "auctionValue": 0.0,
-      "percentOwned": 10.27,
+      "percentOwned": 10.17,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653223",
@@ -25512,7 +25464,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "D/ST15",
       "auctionValue": 0.0,
-      "percentOwned": 67.56,
+      "percentOwned": 66.48,
       "injuryStatus": null,
       "injuryReport": null,
       "injuryHistory": null,
@@ -25552,7 +25504,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "D/ST16",
       "auctionValue": 0.0,
-      "percentOwned": 3.23,
+      "percentOwned": 3.36,
       "injuryStatus": null,
       "injuryReport": null,
       "injuryHistory": null,
@@ -25592,7 +25544,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "K15",
       "auctionValue": 0.0,
-      "percentOwned": 23.75,
+      "percentOwned": 23.9,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653179",
@@ -25651,7 +25603,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "K16",
       "auctionValue": 0.0,
-      "percentOwned": 1.31,
+      "percentOwned": 1.3,
       "injuryStatus": "ACTIVE",
       "injuryReport": null,
       "injuryHistory": {
@@ -25698,7 +25650,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "TE27",
       "auctionValue": 0.0,
-      "percentOwned": 5.72,
+      "percentOwned": 5.49,
       "injuryStatus": "QUESTIONABLE",
       "injuryReport": {
         "id": "653574",
@@ -25751,7 +25703,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "TE28",
       "auctionValue": 0.0,
-      "percentOwned": 21.1,
+      "percentOwned": 20.72,
       "injuryStatus": "QUESTIONABLE",
       "injuryReport": {
         "id": "653538",
@@ -25810,7 +25762,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "TE29",
       "auctionValue": 0.0,
-      "percentOwned": 41.46,
+      "percentOwned": 45.56,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653136",
@@ -25869,7 +25821,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR94",
       "auctionValue": 0.0,
-      "percentOwned": 54.74,
+      "percentOwned": 57.37,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653053",
@@ -25928,7 +25880,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR95",
       "auctionValue": 0.0,
-      "percentOwned": 0.53,
+      "percentOwned": 0.52,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653477",
@@ -25987,7 +25939,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR96",
       "auctionValue": 0.0,
-      "percentOwned": 2.39,
+      "percentOwned": 2.3,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653465",
@@ -26089,7 +26041,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB81",
       "auctionValue": 0.0,
-      "percentOwned": 2.68,
+      "percentOwned": 2.61,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653488",
@@ -26148,7 +26100,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB82",
       "auctionValue": 0.0,
-      "percentOwned": 0.44,
+      "percentOwned": 0.58,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653468",
@@ -26191,7 +26143,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "QB28",
       "auctionValue": 0.0,
-      "percentOwned": 14.65,
+      "percentOwned": 15.03,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653086",
@@ -26250,7 +26202,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "QB29",
       "auctionValue": 0.0,
-      "percentOwned": 40.45,
+      "percentOwned": 38.92,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653135",
@@ -26292,7 +26244,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "QB30",
       "auctionValue": 0.0,
-      "percentOwned": 8.21,
+      "percentOwned": 8.09,
       "injuryStatus": "ACTIVE",
       "injuryReport": null,
       "injuryHistory": {
@@ -26589,7 +26541,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "QB31",
       "auctionValue": 0.0,
-      "percentOwned": 9.03,
+      "percentOwned": 8.86,
       "injuryStatus": "INJURY_RESERVE",
       "injuryReport": null,
       "injuryHistory": {
@@ -26706,13 +26658,13 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR98",
       "auctionValue": 0.0,
-      "percentOwned": 1.22,
+      "percentOwned": 1.23,
       "injuryStatus": "QUESTIONABLE",
       "injuryReport": {
-        "id": "-2097035",
+        "id": "653627",
         "status": "Questionable",
-        "date": "2026-12-15T12:03Z",
-        "headline": "questionable",
+        "date": "2026-12-17T00:49Z",
+        "headline": "Turpin (toe) did not participate at the Cowboys' practice Wednesday, Tommy Yarrish of the team's official site reports.",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/3676833/kavontae-turpin",
         "type": "Toe",
@@ -26759,13 +26711,13 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR99",
       "auctionValue": 0.0,
-      "percentOwned": 1.68,
+      "percentOwned": 1.61,
       "injuryStatus": "QUESTIONABLE",
       "injuryReport": {
-        "id": "653092",
+        "id": "653588",
         "status": "Questionable",
-        "date": "2026-12-14T00:32Z",
-        "headline": "Bech suffered a concussion during Sunday's 41-18 loss to the Chargers, Sam Warren of The Athletic reports.",
+        "date": "2026-12-16T23:07Z",
+        "headline": "Bech (concussion) didn't practice Wednesday, Paul Gutierrez of the Raiders' official site reports.",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4603186/jack-bech",
         "type": "Concussion",
@@ -26877,7 +26829,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR101",
       "auctionValue": 0.0,
-      "percentOwned": 13.5,
+      "percentOwned": 15.84,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653131",
@@ -26920,7 +26872,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB83",
       "auctionValue": 0.0,
-      "percentOwned": 3.53,
+      "percentOwned": 3.51,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "652166",
@@ -26979,7 +26931,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB84",
       "auctionValue": 0.0,
-      "percentOwned": 0.15,
+      "percentOwned": 0.16,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "652204",
@@ -27110,7 +27062,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB87",
       "auctionValue": 0.0,
-      "percentOwned": 1.03,
+      "percentOwned": 1.06,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653142",
@@ -27212,7 +27164,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB89",
       "auctionValue": 0.0,
-      "percentOwned": 33.08,
+      "percentOwned": 29.33,
       "injuryStatus": "QUESTIONABLE",
       "injuryReport": {
         "id": "653573",
@@ -27306,13 +27258,13 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR102",
       "auctionValue": 0.0,
-      "percentOwned": 1.02,
+      "percentOwned": 1.0,
       "injuryStatus": "QUESTIONABLE",
       "injuryReport": {
-        "id": "653203",
+        "id": "653580",
         "status": "Questionable",
-        "date": "2026-12-14T15:58Z",
-        "headline": "Mooney is scheduled to undergo further testing Monday after sustaining a knee injury in Sunday's 38-10 loss to the Seahawks, Art Stapleton of The...",
+        "date": "2026-12-16T22:27Z",
+        "headline": "Mooney (knee) didn't practice Wednesday, Dan Salomone of the Giants' official site reports.",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4040655/darnell-mooney",
         "type": "Knee",
@@ -27365,7 +27317,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "D/ST17",
       "auctionValue": 0.0,
-      "percentOwned": 23.95,
+      "percentOwned": 27.48,
       "injuryStatus": null,
       "injuryReport": null,
       "injuryHistory": null,
@@ -27405,7 +27357,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "D/ST18",
       "auctionValue": 0.0,
-      "percentOwned": 80.62,
+      "percentOwned": 83.21,
       "injuryStatus": null,
       "injuryReport": null,
       "injuryHistory": null,
@@ -27445,7 +27397,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "K17",
       "auctionValue": 0.0,
-      "percentOwned": 8.31,
+      "percentOwned": 9.0,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653317",
@@ -27488,7 +27440,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "K18",
       "auctionValue": 0.0,
-      "percentOwned": 67.98,
+      "percentOwned": 69.15,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653316",
@@ -27547,7 +27499,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "TE30",
       "auctionValue": 0.0,
-      "percentOwned": 2.32,
+      "percentOwned": 2.3,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653341",
@@ -27606,13 +27558,13 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "TE31",
       "auctionValue": 0.0,
-      "percentOwned": 1.01,
+      "percentOwned": 0.99,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653568",
         "status": "Active",
         "date": "2026-12-16T21:42Z",
-        "headline": "Njoku (shoulder)  is doesn't have an injury designation for Thursday's game against San Francisco.",
+        "headline": "Njoku (shoulder)  doesn't have an injury designation for Thursday's game against San Francisco.",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/3123076/david-njoku",
         "type": null,
@@ -27724,7 +27676,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "TE33",
       "auctionValue": 0.0,
-      "percentOwned": 32.71,
+      "percentOwned": 32.21,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653143",
@@ -27813,7 +27765,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "TE34",
       "auctionValue": 0.0,
-      "percentOwned": 20.35,
+      "percentOwned": 20.09,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653215",
@@ -27872,7 +27824,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR103",
       "auctionValue": 0.0,
-      "percentOwned": 14.03,
+      "percentOwned": 13.78,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "652739",
@@ -27925,7 +27877,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR104",
       "auctionValue": 0.0,
-      "percentOwned": 0.64,
+      "percentOwned": 0.65,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653126",
@@ -28015,7 +27967,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "D/ST19",
       "auctionValue": 0.0,
-      "percentOwned": 6.81,
+      "percentOwned": 6.74,
       "injuryStatus": null,
       "injuryReport": null,
       "injuryHistory": null,
@@ -28055,7 +28007,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "D/ST20",
       "auctionValue": 0.0,
-      "percentOwned": 5.11,
+      "percentOwned": 5.05,
       "injuryStatus": null,
       "injuryReport": null,
       "injuryHistory": null,
@@ -28095,7 +28047,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "D/ST21",
       "auctionValue": 0.0,
-      "percentOwned": 90.63,
+      "percentOwned": 90.34,
       "injuryStatus": null,
       "injuryReport": null,
       "injuryHistory": null,
@@ -28135,7 +28087,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "D/ST22",
       "auctionValue": 0.0,
-      "percentOwned": 31.89,
+      "percentOwned": 31.83,
       "injuryStatus": null,
       "injuryReport": null,
       "injuryHistory": null,
@@ -28175,7 +28127,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "QB33",
       "auctionValue": 0.0,
-      "percentOwned": 27.86,
+      "percentOwned": 28.21,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653065",
@@ -28234,7 +28186,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "QB34",
       "auctionValue": 0.0,
-      "percentOwned": 67.14,
+      "percentOwned": 66.43,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "652577",
@@ -28323,13 +28275,13 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB91",
       "auctionValue": 0.0,
-      "percentOwned": 3.7,
+      "percentOwned": 3.65,
       "injuryStatus": "QUESTIONABLE",
       "injuryReport": {
-        "id": "-2097004",
+        "id": "653601",
         "status": "Questionable",
-        "date": "2026-12-15T12:03Z",
-        "headline": "questionable",
+        "date": "2026-12-17T00:08Z",
+        "headline": "Knight (back) was limited at practice Wednesday, Darren Urban of the Cardinals' official site reports.",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4427728/bam-knight",
         "type": "Back",
@@ -28376,7 +28328,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB92",
       "auctionValue": 0.0,
-      "percentOwned": 0.41,
+      "percentOwned": 0.42,
       "injuryStatus": "ACTIVE",
       "injuryReport": null,
       "injuryHistory": {
@@ -28417,7 +28369,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB93",
       "auctionValue": 0.0,
-      "percentOwned": 0.15,
+      "percentOwned": 0.16,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "652211",
@@ -28470,7 +28422,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB94",
       "auctionValue": 0.0,
-      "percentOwned": 7.86,
+      "percentOwned": 7.41,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653434",
@@ -28566,7 +28518,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "RB96",
       "auctionValue": 0.0,
-      "percentOwned": 1.82,
+      "percentOwned": 1.81,
       "injuryStatus": "INJURY_RESERVE",
       "injuryReport": null,
       "injuryHistory": {
@@ -28656,7 +28608,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "QB35",
       "auctionValue": 0.0,
-      "percentOwned": 5.33,
+      "percentOwned": 5.22,
       "injuryStatus": "INJURY_RESERVE",
       "injuryReport": null,
       "injuryHistory": {
@@ -28744,7 +28696,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "TE36",
       "auctionValue": 0.0,
-      "percentOwned": 6.74,
+      "percentOwned": 6.94,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653367",
@@ -28844,7 +28796,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "TE38",
       "auctionValue": 0.0,
-      "percentOwned": 4.24,
+      "percentOwned": 4.19,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653421",
@@ -28903,7 +28855,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "QB36",
       "auctionValue": 0.0,
-      "percentOwned": 26.34,
+      "percentOwned": 26.02,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653128",
@@ -29012,13 +28964,13 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "QB37",
       "auctionValue": 0.0,
-      "percentOwned": 0.61,
+      "percentOwned": 0.6,
       "injuryStatus": "QUESTIONABLE",
       "injuryReport": {
         "id": "653537",
         "status": "Questionable",
         "date": "2026-12-16T19:51Z",
-        "headline": "Beck (back) is slated to be the backup quarterback to Kedon Slovis on Sunday against the Jets, Darren Urban of the Cardinals' official site...",
+        "headline": "Head coach Mike LaFleur said Wednesday that Beck (back) is slated to serve as the backup to starting quarterback Kedon Slovis in Sunday's game...",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4430841/carson-beck",
         "type": "Back",
@@ -29055,7 +29007,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "QB38",
       "auctionValue": 0.0,
-      "percentOwned": 0.24,
+      "percentOwned": 0.25,
       "injuryStatus": "ACTIVE",
       "injuryReport": null,
       "injuryHistory": {
@@ -29149,13 +29101,13 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "QB40",
       "auctionValue": 0.0,
-      "percentOwned": 2.42,
+      "percentOwned": 2.36,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
-        "id": "653422",
+        "id": "653583",
         "status": "Active",
-        "date": "2026-12-16T00:15Z",
-        "headline": "Jones (ankle) was a limited participant at the 49ers' practice Tuesday, Cam Inman of The San Jose Mercury News reports.",
+        "date": "2026-12-16T22:37Z",
+        "headline": "Jones (ankle) doesn't have an injury designation for Thursday's game against the Chargers, Matt Barrows of The Athletic reports.",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4241464/mac-jones",
         "type": null,
@@ -29317,7 +29269,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "TE39",
       "auctionValue": 0.0,
-      "percentOwned": 2.6,
+      "percentOwned": 2.57,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653371",
@@ -29423,7 +29375,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "TE41",
       "auctionValue": 0.0,
-      "percentOwned": 3.34,
+      "percentOwned": 3.49,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653132",
@@ -29761,7 +29713,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "TE47",
       "auctionValue": 0.0,
-      "percentOwned": 10.98,
+      "percentOwned": 12.46,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653184",
@@ -29910,7 +29862,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "TE50",
       "auctionValue": 0.0,
-      "percentOwned": 5.32,
+      "percentOwned": 5.01,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "652677",
@@ -30043,7 +29995,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "QB43",
       "auctionValue": 0.0,
-      "percentOwned": 38.87,
+      "percentOwned": 44.9,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653011",
@@ -30102,7 +30054,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "QB44",
       "auctionValue": 0.0,
-      "percentOwned": 0.41,
+      "percentOwned": 0.4,
       "injuryStatus": "ACTIVE",
       "injuryReport": null,
       "injuryHistory": {
@@ -30192,13 +30144,13 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "QB46",
       "auctionValue": 0.0,
-      "percentOwned": 2.93,
+      "percentOwned": 2.8,
       "injuryStatus": "QUESTIONABLE",
       "injuryReport": {
-        "id": "653563",
+        "id": "653714",
         "status": "Questionable",
-        "date": "2026-12-16T21:39Z",
-        "headline": "DeVito (ribs) said Wednesday that he is ready to play Monday against the Chiefs, Doug Kyed of the Boston Herald reports. \"I'd go out...",
+        "date": "2026-12-17T19:01Z",
+        "headline": "DeVito (ribs) didn't throw during the portion of Thursday's practice open to reporters, Mike Reiss of ESPN.com reports.",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4240391/tommy-devito",
         "type": "Ribs",
@@ -30251,7 +30203,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "QB47",
       "auctionValue": 0.0,
-      "percentOwned": 0.77,
+      "percentOwned": 0.76,
       "injuryStatus": "ACTIVE",
       "injuryReport": null,
       "injuryHistory": {
@@ -30300,19 +30252,7 @@ window.DRAFT_DATA = {
       "auctionValue": 0.0,
       "percentOwned": 0.26,
       "injuryStatus": "ACTIVE",
-      "injuryReport": {
-        "id": "652899",
-        "status": "Active",
-        "date": "2026-12-13T16:57Z",
-        "headline": "Bagent is active as the Bears' No. 2 quarterback for Sunday's game against the Dolphins.",
-        "source": "RotoWire",
-        "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4434153/tyson-bagent",
-        "type": null,
-        "location": null,
-        "detail": null,
-        "side": null,
-        "returnDate": null
-      },
+      "injuryReport": null,
       "injuryHistory": {
         "source": "PlayerProfiler",
         "sourceUrl": "https://www.playerprofiler.com/nfl/tyson-bagent/",
@@ -30463,7 +30403,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "K19",
       "auctionValue": 0.0,
-      "percentOwned": 5.26,
+      "percentOwned": 5.11,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653329",
@@ -30581,7 +30521,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "K21",
       "auctionValue": 0.0,
-      "percentOwned": 13.06,
+      "percentOwned": 13.07,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653229",
@@ -30640,7 +30580,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "K22",
       "auctionValue": 0.0,
-      "percentOwned": 86.9,
+      "percentOwned": 85.89,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653328",
@@ -30699,7 +30639,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "K23",
       "auctionValue": 0.0,
-      "percentOwned": 37.11,
+      "percentOwned": 34.83,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653542",
@@ -30742,7 +30682,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "K24",
       "auctionValue": 0.0,
-      "percentOwned": 42.57,
+      "percentOwned": 43.18,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653230",
@@ -30844,7 +30784,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "K26",
       "auctionValue": 0.0,
-      "percentOwned": 0.39,
+      "percentOwned": 0.38,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653320",
@@ -30903,7 +30843,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "K27",
       "auctionValue": 0.0,
-      "percentOwned": 21.11,
+      "percentOwned": 21.13,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653194",
@@ -30962,7 +30902,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "K28",
       "auctionValue": 0.0,
-      "percentOwned": 4.92,
+      "percentOwned": 4.88,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653227",
@@ -31021,7 +30961,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "K29",
       "auctionValue": 0.0,
-      "percentOwned": 4.44,
+      "percentOwned": 4.34,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653323",
@@ -31080,7 +31020,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "K30",
       "auctionValue": 0.0,
-      "percentOwned": 7.57,
+      "percentOwned": 7.54,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "652052",
@@ -31139,7 +31079,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "K31",
       "auctionValue": 0.0,
-      "percentOwned": 10.93,
+      "percentOwned": 10.82,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653228",
@@ -31239,7 +31179,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "D/ST23",
       "auctionValue": 0.0,
-      "percentOwned": 14.34,
+      "percentOwned": 14.42,
       "injuryStatus": null,
       "injuryReport": null,
       "injuryHistory": null,
@@ -31279,7 +31219,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "D/ST24",
       "auctionValue": 0.0,
-      "percentOwned": 64.19,
+      "percentOwned": 60.32,
       "injuryStatus": null,
       "injuryReport": null,
       "injuryHistory": null,
@@ -31319,7 +31259,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "D/ST25",
       "auctionValue": 0.0,
-      "percentOwned": 1.84,
+      "percentOwned": 1.85,
       "injuryStatus": null,
       "injuryReport": null,
       "injuryHistory": null,
@@ -31359,7 +31299,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "D/ST26",
       "auctionValue": 0.0,
-      "percentOwned": 19.82,
+      "percentOwned": 18.14,
       "injuryStatus": null,
       "injuryReport": null,
       "injuryHistory": null,
@@ -31399,7 +31339,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "D/ST27",
       "auctionValue": 0.0,
-      "percentOwned": 24.44,
+      "percentOwned": 25.72,
       "injuryStatus": null,
       "injuryReport": null,
       "injuryHistory": null,
@@ -31433,7 +31373,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "D/ST28",
       "auctionValue": 0.0,
-      "percentOwned": 1.52,
+      "percentOwned": 1.48,
       "injuryStatus": null,
       "injuryReport": null,
       "injuryHistory": null,
@@ -31473,7 +31413,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "D/ST29",
       "auctionValue": 0.0,
-      "percentOwned": 55.25,
+      "percentOwned": 53.84,
       "injuryStatus": null,
       "injuryReport": null,
       "injuryHistory": null,
@@ -31513,7 +31453,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "D/ST30",
       "auctionValue": 0.0,
-      "percentOwned": 14.52,
+      "percentOwned": 12.68,
       "injuryStatus": null,
       "injuryReport": null,
       "injuryHistory": null,
@@ -31553,7 +31493,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "D/ST31",
       "auctionValue": 0.0,
-      "percentOwned": 1.82,
+      "percentOwned": 1.78,
       "injuryStatus": null,
       "injuryReport": null,
       "injuryHistory": null,
@@ -31593,7 +31533,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "D/ST32",
       "auctionValue": 0.0,
-      "percentOwned": 1.64,
+      "percentOwned": 1.61,
       "injuryStatus": null,
       "injuryReport": null,
       "injuryHistory": null,
@@ -31877,7 +31817,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR107",
       "auctionValue": 0.0,
-      "percentOwned": 0.41,
+      "percentOwned": 0.4,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "-2096162",
@@ -32054,7 +31994,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR110",
       "auctionValue": 0.0,
-      "percentOwned": 0.57,
+      "percentOwned": 0.56,
       "injuryStatus": "INJURY_RESERVE",
       "injuryReport": null,
       "injuryHistory": {
@@ -32095,7 +32035,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR111",
       "auctionValue": 0.0,
-      "percentOwned": 4.95,
+      "percentOwned": 5.02,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653112",
@@ -32218,7 +32158,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR112",
       "auctionValue": 0.0,
-      "percentOwned": 0.13,
+      "percentOwned": 0.12,
       "injuryStatus": "OUT",
       "injuryReport": {
         "id": "653247",
@@ -32277,7 +32217,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR113",
       "auctionValue": 0.0,
-      "percentOwned": 6.22,
+      "percentOwned": 6.09,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653346",
@@ -32374,10 +32314,10 @@ window.DRAFT_DATA = {
       "percentOwned": 0.14,
       "injuryStatus": "QUESTIONABLE",
       "injuryReport": {
-        "id": "653579",
+        "id": "653709",
         "status": "Questionable",
-        "date": "2026-12-16T22:22Z",
-        "headline": "Walker (knee) didn't practice Wednesday.",
+        "date": "2026-12-17T18:30Z",
+        "headline": "Walker (knee) did not practice Thursday, Jeff Zrebiec of The Athletic reports.",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4696882/devontez-walker",
         "type": "Knee",
@@ -32424,7 +32364,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "TE51",
       "auctionValue": 0.0,
-      "percentOwned": 7.65,
+      "percentOwned": 9.05,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653070",
@@ -32589,7 +32529,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR115",
       "auctionValue": 0.0,
-      "percentOwned": 0.17,
+      "percentOwned": 0.16,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "652922",
@@ -32632,7 +32572,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR116",
       "auctionValue": 0.0,
-      "percentOwned": 0.64,
+      "percentOwned": 0.65,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653380",
@@ -32685,7 +32625,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "TE54",
       "auctionValue": 0.0,
-      "percentOwned": 0.64,
+      "percentOwned": 0.81,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653212",
@@ -32787,7 +32727,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "TE56",
       "auctionValue": 0.0,
-      "percentOwned": 0.2,
+      "percentOwned": 0.19,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653349",
@@ -32846,7 +32786,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR117",
       "auctionValue": 0.0,
-      "percentOwned": 2.41,
+      "percentOwned": 2.35,
       "injuryStatus": "INJURY_RESERVE",
       "injuryReport": null,
       "injuryHistory": {
@@ -33005,7 +32945,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR118",
       "auctionValue": 0.0,
-      "percentOwned": 1.03,
+      "percentOwned": 1.02,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653479",
@@ -33107,7 +33047,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR119",
       "auctionValue": 0.0,
-      "percentOwned": 0.09,
+      "percentOwned": 0.1,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "652893",
@@ -33505,7 +33445,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR125",
       "auctionValue": 0.0,
-      "percentOwned": 3.34,
+      "percentOwned": 3.29,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653220",
@@ -33564,7 +33504,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR126",
       "auctionValue": 0.0,
-      "percentOwned": 0.08,
+      "percentOwned": 0.09,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653333",
@@ -33607,7 +33547,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR127",
       "auctionValue": 0.0,
-      "percentOwned": 3.2,
+      "percentOwned": 3.14,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653504",
@@ -34140,7 +34080,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR131",
       "auctionValue": 0.0,
-      "percentOwned": 10.51,
+      "percentOwned": 10.29,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653204",
@@ -34281,7 +34221,7 @@ window.DRAFT_DATA = {
       "adp": 170.0,
       "positionRank": "WR133",
       "auctionValue": 0.0,
-      "percentOwned": 1.34,
+      "percentOwned": 1.33,
       "injuryStatus": "ACTIVE",
       "injuryReport": {
         "id": "653354",
@@ -34378,10 +34318,10 @@ window.DRAFT_DATA = {
       "percentOwned": 0.2,
       "injuryStatus": "OUT",
       "injuryReport": {
-        "id": "653259",
+        "id": "653632",
         "status": "Out",
-        "date": "2026-12-14T21:35Z",
-        "headline": "Saints head coach Kellen Moore said Monday that Brown (knee) won't play in Week 15, Ross Jackson of WWL-TV reports.",
+        "date": "2026-12-17T00:58Z",
+        "headline": "Brown (knee) did not participate at the Saints' practice Wednesday.",
         "source": "RotoWire",
         "newsUrl": "https://www.espn.com/nfl/player/news/_/id/4698597/barion-brown",
         "type": "Knee",
